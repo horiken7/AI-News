@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T02:17:30.345967+09:00",
-  "generatedLabel": "2026/11/30 02:17",
+  "generatedAt": "2026-11-30T08:29:29.297118+09:00",
+  "generatedLabel": "2026/11/30 08:29",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 53,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 5
+      "items": 10
     },
     {
       "source": "PC Watch",
@@ -63,6 +63,50 @@
   ],
   "articles": [
     {
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "link": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "date": "2026-11-30T06:00:00+09:00",
+      "dateLabel": "11/30 06:00",
+      "desc": "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "link": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+      "date": "2026-11-30T07:00:00+09:00",
+      "dateLabel": "11/30 07:00",
+      "desc": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力",
+      "link": "https://ascii.jp/elem/000/004/455/4455991/?rss",
+      "date": "2026-11-30T07:00:00+09:00",
+      "dateLabel": "11/30 07:00",
+      "desc": "Gemini 4 Neonで動画生成、小説執筆、3DゲームやBlender作品の制作を試す。制作速度や日本語能力、トークン効率を評価しつつ、細部の作り込みやアニメーションの課題、継続利用への懸念も紹介する。",
+      "img": "https://ascii.jp/img/2026/11/30/4558459/s/9cc074ca67b30b21.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "ChatGPTやGeminiで自社がどう語られるかが気になる",
+      "link": "https://ascii.jp/elem/000/004/455/4455740/?rss",
+      "date": "2026-11-30T07:00:00+09:00",
+      "dateLabel": "11/30 07:00",
+      "desc": "UniConvo株式会社は11月23日、生成AIの中で自社や商品がどのように扱われているかを継続的に調べ、分析するサービス「VeReach GEO」の一般提供を始めた。従来の検索順位のような指標がない生成AIの回答傾向を数値化する「GEO（生成エンジン最適化）」の仕組みだ。",
+      "img": "https://ascii.jp/img/2026/11/27/4557882/s/dc8f51f443c68b39.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
       "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
       "link": "https://gigazine.net/news/20261129-ai-shortcut/",
       "date": "2026-11-29T19:30:00+09:00",
@@ -72,6 +116,61 @@
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 42
+    },
+    {
+      "title": "開発者のAIへの関心は「安全性」に移行／世界AI成熟度調査、日本が最上位層に昇格／“SaaSは死なず”今後も高成長予想、ほか",
+      "link": "https://ascii.jp/elem/000/004/455/4455986/?rss",
+      "date": "2026-11-30T08:00:00+09:00",
+      "dateLabel": "11/30 08:00",
+      "desc": "今回（2026年11月21日～11月27日）は、エンジニア投稿記事のテーマから分析する「AIへの関心の変化」、世界的に見えてきたAIによる若手／新入社員の雇用機会の減少、国内ソフトウェア／クラウドサービス市場の動向、75カ国超のAI成熟度調査に基づく日本の位置付けについてのデータをご紹介します。",
+      "img": "https://ascii.jp/img/2026/11/29/4558453/s/ceb262138b17f35f.jpg",
+      "src": "ASCII.jp",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "なぜ日本のスタートアップは「出口」で詰まるのか。ain新ファンドが挑むVCビジネスモデルへの一石",
+      "link": "https://ascii.jp/elem/000/004/455/4455218/?rss",
+      "date": "2026-11-30T07:30:00+09:00",
+      "dateLabel": "11/30 07:30",
+      "desc": "新ファンド「アント・イノベーションズ1号投資事業有限責任組合」が本格始動した。未上場企業の株式を取得し、経営改善や事業再編を通じて企業価値を高めたうえで売却する「プライベート・エクイティ（PE）」の手法をスタートアップ投資に取り入れる。",
+      "img": "https://ascii.jp/img/2026/11/26/4557181/s/e3a4ed1819031ebb.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "AIで米行政機関への開示請求が急増、規制強化で透明性後退の恐れも",
+      "link": "https://ascii.jp/elem/000/004/455/4455995/?rss",
+      "date": "2026-11-30T06:49:46+09:00",
+      "dateLabel": "11/30 06:49",
+      "desc": "公文書を企業の営業向けデータに変えるAIスタートアップが1億ドル以上を調達し、米国の自治体には大量の開示請求が届いている。チャットボットで作られた長大な請求も増える中、一部の州は請求を拒否しやすくする法律を整え始め、透明性が損なわれる懸念が出ている。",
+      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
+      "src": "ASCII.jp",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "date": "2026-11-30T06:30:00+09:00",
+      "dateLabel": "11/30 06:30",
+      "desc": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "米メキシコ国境のAI監視塔、下院議員が廃止を提案 本誌の調査報道受け",
+      "link": "https://ascii.jp/elem/000/004/455/4455992/?rss",
+      "date": "2026-11-30T06:16:48+09:00",
+      "dateLabel": "11/30 06:16",
+      "desc": "デリア・ラミレス米下院議員（民主党）は、米メキシコ国境沿いの監視塔プログラムを終了させる法案を提出する計画を発表した。本誌の調査で、2015年以降に国境で起きた死亡事例のほぼ4件に1件が、監視塔のカバー範囲とされる区域内だったことが明らかになった数日後のことだ。",
+      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "Ryzen 7＆GeForce RTX 5060搭載！ PCゲームを楽しむならレノボの15.6型ゲーミングノート",
@@ -129,17 +228,6 @@
       "score": 28
     },
     {
-      "title": "AnthropicのアモデイCEO、「人間の自由意志をAIに明け渡す」考えを否定 AI企業間で議論",
-      "link": "https://www.itmedia.co.jp/news/article/2611/26/2000003473/",
-      "date": "2026-11-26T11:24:00+09:00",
-      "dateLabel": "11/26 11:24",
-      "desc": "Anthropicのダリオ・アモデイCEOは、超知能AIに人間の意思決定権を委ねるべきだと考えているとしたAxiosの報道をXで否定した。社会の統治と個別タスクの自動化を混同していると反論し、AIは民主的プロセスで管理されるべきだと強調した。超知能時代の主導権を巡っては、OpenAIやMeta幹部も発言しており議論が広がっている。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 28
-    },
-    {
       "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
       "link": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
       "date": "2026-11-26T00:27:15+09:00",
@@ -184,28 +272,6 @@
       "score": 26
     },
     {
-      "title": "【iPad Airが10％オフ】やっぱりタブレットはこれが快適！ ブラックフライデーが買いのチャンス",
-      "link": "https://ascii.jp/elem/000/004/455/4455976/?rss",
-      "date": "2026-11-29T16:30:00+09:00",
-      "dateLabel": "11/29 16:30",
-      "desc": "アプリの充実度とペン操作の利便性で考えると、タブレット界の頂点はやっぱりiPad。中でもAmazonブラックフライデーでは「iPad Air（M4）」のWi-Fiモデルが10％オフで販売中なので買いでしょう。",
-      "img": "https://ascii.jp/img/2026/11/29/4558411/s/bbf35b64b016cc94.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
-      "date": "2026-11-29T08:00:00+09:00",
-      "dateLabel": "11/29 08:00",
-      "desc": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
       "title": "GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求",
       "link": "https://gigazine.net/news/20261127-google-workspace-ai-tools-mcp/",
       "date": "2026-11-27T21:00:00+09:00",
@@ -215,72 +281,6 @@
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 26
-    },
-    {
-      "title": "NVIDIAがシンガポールなど東南アジア4カ国へのサーバー出荷停止をDELLやSupermicroなどに指示",
-      "link": "https://gigazine.net/news/20261127-nvidia-stops-chips-shipments-to-south-east-asia/",
-      "date": "2026-11-27T17:15:00+09:00",
-      "dateLabel": "11/27 17:15",
-      "desc": "NVIDIAがDELLやSupermicroといったメーカーに対し、シンガポール、マレーシア、インドネシア、タイの東南アジア4カ国にNVIDIA製半導体を搭載したサーバーを出荷しないよう指示したことがわかりました。東南アジア諸国が、NVIDIA製半導体を何とかして入手したい中国にとっての中継地になっており、アメリカの商務省が対策に乗り出したためです。 続きを",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "マイクロソフト、クラウドやオンプレミスのデータベースを一元管理する「Database Hub」正式リリース。AIエージェントによる運用監視の自動化も",
-      "link": "https://www.publickey1.jp/blog/26/database_hubai.html",
-      "date": "2026-11-20T00:19:21+09:00",
-      "dateLabel": "11/20 00:19",
-      "desc": "マイクロソフトは日本時間11月18日未明に開幕した年次イベント「Microsoft Ignite 2026」で、Microsoft Azureやオンプレミス、他社クラウドにあるデータベースなど、管理者が権限を持つデータベースを自動的に一覧表...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AIエージェント/業務",
-      "score": 24
-    },
-    {
-      "title": "「Gemini 4 Neon」が実際の標高データからスキーシミュレーターを開発――Google公式が勧める利用例まとめ",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
-      "date": "2026-11-26T18:00:00+09:00",
-      "dateLabel": "11/26 18:00",
-      "desc": "Googleが新発表したAIモデル「Gemini 4 Neon」について、公式ブログで披露されたデモや日常での活用場面をまとめて紹介する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 20
-    },
-    {
-      "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-      "link": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-      "date": "2026-11-26T00:29:05+09:00",
-      "dateLabel": "11/26 00:29",
-      "desc": "AIエージェントと外部ツールを接続する業界標準となっているMCP（Model Context Protocol）に、新機能として「Skills over MCP」がβ版として追加されました。 Skills over MCPを利用することで、...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AIエージェント/業務",
-      "score": 20
-    },
-    {
-      "title": "DHH氏が開発する「Omarchy 4.5」リリース。一般的なマルチウィンドウをサポート。最速7秒で導入、Appleシリコン対応、Webアプリ版MS Office用ランチャーなど新機能",
-      "link": "https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html",
-      "date": "2026-11-24T00:49:45+09:00",
-      "dateLabel": "11/24 00:49",
-      "desc": "Ruby on Railsの作者として知られるDHH氏が主導して開発しているデスクトップ向けのLinux OS「Omarchy」の最新版「Omarchy 4.5」（別名Omarchy Quattro RS）正式版がリリースされました。 Om...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AI全般",
-      "score": 20
-    },
-    {
-      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-      "date": "2026-11-29T08:00:00+09:00",
-      "dateLabel": "11/29 08:00",
-      "desc": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI全般",
-      "score": 18
     }
   ]
 }
