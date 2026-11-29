@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T04:17:43.266259+09:00",
-  "generatedLabel": "2026/11/29 04:17",
+  "generatedAt": "2026-11-29T09:55:09.284997+09:00",
+  "generatedLabel": "2026/11/29 09:55",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 55,
+  "candidates": 54,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 12
+      "items": 11
     },
     {
       "source": "CNET Japan",
@@ -138,6 +138,17 @@
       "src": "Publickey",
       "cat": "AIエージェント/業務",
       "score": 28
+    },
+    {
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "date": "2026-11-29T08:00:00+09:00",
+      "dateLabel": "11/29 08:00",
+      "desc": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 26
     },
     {
       "title": "文句なしの現行最高スペックスマホ Xiaomi 18 Pro Maxは背面ディスプレーに最速スナドラ、ライカカメラと機能もMAX",
@@ -250,6 +261,17 @@
       "score": 20
     },
     {
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "date": "2026-11-29T08:00:00+09:00",
+      "dateLabel": "11/29 08:00",
+      "desc": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI全般",
+      "score": 18
+    },
+    {
       "title": "AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え",
       "link": "https://ainow.ai/2026/11/29/278583/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2581%25a7%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25aa%25e3%2581%258f%25e3%2581%25aa%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2583%25bb%25e6%25ae%258b%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25a8",
       "date": "2026-11-29T03:05:42+09:00",
@@ -257,28 +279,6 @@
       "desc": "「AIで仕事がなくなる」というニュースを見て、自分の職種は大丈夫なのかと不安を感じていないでしょうか。 国際機関の調査を見ると、AIで仕事が丸ごと消えるケースは限られており、多くの仕事は中身が変わると予測されています。変... The post AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え first appeared on AI専門ニュー",
       "img": "",
       "src": "AINOW",
-      "cat": "AI全般",
-      "score": 18
-    },
-    {
-      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
-      "link": "https://gigazine.net/news/20261128-google-fitbit-edge-review/",
-      "date": "2026-11-28T18:35:00+09:00",
-      "dateLabel": "11/28 18:35",
-      "desc": "「Google Fitbit Edge」は多機能スマートウォッチ「Google Pixel Watch」と画面なしスマートトラッカー「Google Fitbit Air」の中間的な立ち位置の製品として開発されたスマートウォッチです。そんなGoogle Fitbit Edgeを1カ月以上にわたって着用し続けたので、使用感をまとめました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 18
-    },
-    {
-      "title": "AI音声による虚偽通報が深刻化",
-      "link": "https://gigazine.net/news/20261128-fake-911-call-ai/",
-      "date": "2026-11-28T08:00:00+09:00",
-      "dateLabel": "11/28 08:00",
-      "desc": "人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
       "cat": "AI全般",
       "score": 18
     }
