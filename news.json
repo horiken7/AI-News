@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T09:55:09.284997+09:00",
-  "generatedLabel": "2026/11/29 09:55",
+  "generatedAt": "2026-11-29T17:07:24.409692+09:00",
+  "generatedLabel": "2026/11/29 17:07",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 54,
+  "candidates": 56,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 3
+      "items": 7
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 11
+      "items": 9
     },
     {
       "source": "CNET Japan",
@@ -63,14 +63,47 @@
   ],
   "articles": [
     {
-      "title": "ゴムマリの業務AIエージェント、『取引先・委託先のセキュリティ管理』を提供開始",
-      "link": "https://ascii.jp/elem/000/004/455/4455919/?rss",
-      "date": "2026-11-28T16:00:00+09:00",
-      "dateLabel": "11/28 16:00",
-      "desc": "ゴムマリの業務AIエージェント、『取引先・委託先のセキュリティ管理』を提供開始",
+      "title": "【資料を無料公開】「資料・スライドづくり AIプロンプト集 50」を公開。提案書の骨子から図解・発表の準備・数字の確認まで、そのまま貼れる50本",
+      "link": "https://ascii.jp/elem/000/004/455/4455971/?rss",
+      "date": "2026-11-29T14:00:00+09:00",
+      "dateLabel": "11/29 14:00",
+      "desc": "【資料を無料公開】「資料・スライドづくり AIプロンプト集 50」を公開。提案書の骨子から図解・発表の準備・数字の確認まで、そのまま貼れる50本",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 42
+    },
+    {
+      "title": "ゴムマリ、大手企業の文書チェックAIエージェントで『出荷書類の一式』を1台ずつ点検する事例を公開",
+      "link": "https://ascii.jp/elem/000/004/455/4455963/?rss",
+      "date": "2026-11-29T13:00:00+09:00",
+      "dateLabel": "11/29 13:00",
+      "desc": "ゴムマリ、大手企業の文書チェックAIエージェントで『出荷書類の一式』を1台ずつ点検する事例を公開",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "ゴムマリの業務AIエージェント、『検査記録電子化』を提供開始",
+      "link": "https://ascii.jp/elem/000/004/455/4455961/?rss",
+      "date": "2026-11-29T12:00:00+09:00",
+      "dateLabel": "11/29 12:00",
+      "desc": "ゴムマリの業務AIエージェント、『検査記録電子化』を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "グーグルのスマートウォッチ「Pixel Watch 5」はGemini連携が便利！ 賢くなったAI機能を総チェック",
+      "link": "https://ascii.jp/elem/000/004/455/4455938/?rss",
+      "date": "2026-11-29T12:00:00+09:00",
+      "dateLabel": "11/29 12:00",
+      "desc": "Pixel Watchシリーズは、前モデルの4から「Gemini」に対応しました。Pixel Watch 5では、プロセッサー、RAMなどの基本性能の向上により、さらに使い勝手が向上しています。そんなAI機能に焦点を絞って、詳しく紹介します。",
+      "img": "https://ascii.jp/img/2026/11/29/4558378/s/238e7f41a50636f9.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
       "score": 42
     },
     {
@@ -83,17 +116,6 @@
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 42
-    },
-    {
-      "title": "高価だからゲーミングPCには堅牢性も欲しい！ ならRTX 5060搭載「TUF Gaming F16」が狙い目【Amazonブラックフライデー先行セール】",
-      "link": "https://ascii.jp/elem/000/004/455/4455887/?rss",
-      "date": "2026-11-28T19:00:00+09:00",
-      "dateLabel": "11/28 19:00",
-      "desc": "Amazon.co.jpでASUSのゲーミングノートパソコン「TUF Gaming F16」がブラックフライデー先行セール中。Core i7とRTX 5060 Laptop GPUを搭載する高耐久ゲーミングノートPCが2万3000円引きです。",
-      "img": "https://ascii.jp/img/2026/11/28/4558210/s/bd0d7bb6cf1fefad.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
     },
     {
       "title": "AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選",
@@ -115,7 +137,7 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 34
+      "score": 28
     },
     {
       "title": "AnthropicのアモデイCEO、「人間の自由意志をAIに明け渡す」考えを否定 AI企業間で議論",
@@ -126,7 +148,7 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 34
+      "score": 28
     },
     {
       "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
@@ -140,6 +162,39 @@
       "score": 28
     },
     {
+      "title": "【iPad Airが10％オフ】やっぱりタブレットはこれが快適！ ブラックフライデーが買いのチャンス",
+      "link": "https://ascii.jp/elem/000/004/455/4455976/?rss",
+      "date": "2026-11-29T16:30:00+09:00",
+      "dateLabel": "11/29 16:30",
+      "desc": "アプリの充実度とペン操作の利便性で考えると、タブレット界の頂点はやっぱりiPad。中でもAmazonブラックフライデーでは「iPad Air（M4）」のWi-Fiモデルが10％オフで販売中なので買いでしょう。",
+      "img": "https://ascii.jp/img/2026/11/29/4558411/s/bbf35b64b016cc94.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "「どうせなら良いものを」派はこれ。FPSガチ勢向けコントローラーがブラックフライデー先行セールで15％オフ",
+      "link": "https://ascii.jp/elem/000/004/455/4455886/?rss",
+      "date": "2026-11-29T13:30:00+09:00",
+      "dateLabel": "11/29 13:30",
+      "desc": "Amazon.co.jpにて、GameSirのワイヤレスゲーミングコントローラー「GameSir G7 Pro 8K Aimlabs PC」が販売中だ。参考価格は1万5999円だが、ブラックフライデー先行セールにより15％オフの1万3599円で購入できる（11月28日時点）。",
+      "img": "https://ascii.jp/img/2026/11/28/4558206/s/c2909196e404f908.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "高校1年生の息子が発案！父親と協力して新商品化！親子のアイデアから生まれたAI搭載の名刺管理サービス「I-AME」紙の名刺を管理する時代から誰もが持っているスマホを活用して、名刺を営業につなげる時代へ",
+      "link": "https://ascii.jp/elem/000/004/455/4455964/?rss",
+      "date": "2026-11-29T12:00:00+09:00",
+      "dateLabel": "11/29 12:00",
+      "desc": "高校1年生の息子が発案！父親と協力して新商品化！親子のアイデアから生まれたAI搭載の名刺管理サービス「I-AME」紙の名刺を管理する時代から誰もが持っているスマホを活用して、名刺を営業につなげる時代へ",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
       "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
       "date": "2026-11-29T08:00:00+09:00",
@@ -148,17 +203,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "文句なしの現行最高スペックスマホ Xiaomi 18 Pro Maxは背面ディスプレーに最速スナドラ、ライカカメラと機能もMAX",
-      "link": "https://ascii.jp/elem/000/004/455/4455856/?rss",
-      "date": "2026-11-28T17:00:00+09:00",
-      "dateLabel": "11/28 17:00",
-      "desc": "シャオミの最上位スマホ「Xiaomi 18 Pro Max」を徹底解説。スマホ初の5GHz駆動スナドラや2億画素×2のライカカメラに加え、AIでミニアプリを作れる背面画面を搭載。FeliCaやn79にも対応し、約24万円〜と高価ながら遊び心満載の1台です。",
-      "img": "https://ascii.jp/img/2026/11/27/4558010/s/ecb7e6afa964e572.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 26
     },
     {
@@ -189,17 +233,6 @@
       "date": "2026-11-27T12:40:00+09:00",
       "dateLabel": "11/27 12:40",
       "desc": "NVIDIAが画像生成AIモデル「Nemotron-Labs-Image-30B-A3B」をオープンウェイトモデルとして無償公開しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "中国への過度なハイテク輸出規制は「国内開発体制の加速につながる」と半導体露光装置メーカー・ASMLのフーケCEOが警告",
-      "link": "https://gigazine.net/news/20261127-asml-ceo-warn-to-export-ban/",
-      "date": "2026-11-27T12:35:00+09:00",
-      "dateLabel": "11/27 12:35",
-      "desc": "世界最大の半導体露光装置メーカーとして知られるオランダ・ASMLのクリストフ・フーケCEOが、半導体などの最先端技術を守るための輸出規制はある程度必要だと認めた一方で、過度な規制は中国の国内開発体制の強化につながるだけだと警告しています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
@@ -248,39 +281,6 @@
       "src": "Publickey",
       "cat": "AIエージェント/業務",
       "score": 20
-    },
-    {
-      "title": "DHH氏が開発する「Omarchy 4.5」リリース。一般的なマルチウィンドウをサポート。最速7秒で導入、Appleシリコン対応、Webアプリ版MS Office用ランチャーなど新機能",
-      "link": "https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html",
-      "date": "2026-11-24T00:49:45+09:00",
-      "dateLabel": "11/24 00:49",
-      "desc": "Ruby on Railsの作者として知られるDHH氏が主導して開発しているデスクトップ向けのLinux OS「Omarchy」の最新版「Omarchy 4.5」（別名Omarchy Quattro RS）正式版がリリースされました。 Om...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AI全般",
-      "score": 20
-    },
-    {
-      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-      "date": "2026-11-29T08:00:00+09:00",
-      "dateLabel": "11/29 08:00",
-      "desc": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI全般",
-      "score": 18
-    },
-    {
-      "title": "AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え",
-      "link": "https://ainow.ai/2026/11/29/278583/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2581%25a7%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25aa%25e3%2581%258f%25e3%2581%25aa%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2583%25bb%25e6%25ae%258b%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25a8",
-      "date": "2026-11-29T03:05:42+09:00",
-      "dateLabel": "11/29 03:05",
-      "desc": "「AIで仕事がなくなる」というニュースを見て、自分の職種は大丈夫なのかと不安を感じていないでしょうか。 国際機関の調査を見ると、AIで仕事が丸ごと消えるケースは限られており、多くの仕事は中身が変わると予測されています。変... The post AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え first appeared on AI専門ニュー",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AI全般",
-      "score": 18
     }
   ]
 }
