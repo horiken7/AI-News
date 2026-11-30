@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:04:01.816832+09:00",
-  "generatedLabel": "2026/11/30 14:04",
+  "generatedAt": "2026-12-01T02:45:10.264922+09:00",
+  "generatedLabel": "2026/12/01 02:45",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 62,
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 8
+      "items": 3
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 19
     },
     {
       "source": "CNET Japan",
@@ -63,26 +63,26 @@
   ],
   "articles": [
     {
-      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
-      "link": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
-      "date": "2026-11-30T06:00:00+09:00",
-      "dateLabel": "11/30 06:00",
-      "desc": "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。 続きを読む...",
+      "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる",
+      "link": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/",
+      "date": "2026-11-30T20:00:00+09:00",
+      "dateLabel": "11/30 20:00",
+      "desc": "アメリカは国家安全保障上の懸念から中国への高性能AIチップの輸出を規制していますが、規制対象となっているNVIDIA製GPUが中国に流入し続けています。AI関連メディアのAi Latelyがアメリカ司法省の発表した4件の密輸事件を分析し、各事件の規模や密輸に共通する特徴をまとめています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 50
+      "cat": "半導体/GPU",
+      "score": 58
     },
     {
-      "title": "Stella AI、「GPT-6.2 Sol」「Gemini 4 Neon」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/456/4456206/?rss",
-      "date": "2026-11-30T12:06:02+09:00",
-      "dateLabel": "11/30 12:06",
-      "desc": "Stella AI、「GPT-6.2 Sol」「Gemini 4 Neon」を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 42
+      "title": "NVIDIAの高性能半導体がアリス・フアンとMegaspeedに関連する上海のデータセンターに搭載されていたことが判明",
+      "link": "https://gigazine.net/news/20261130-chinese-company-nvidia/",
+      "date": "2026-11-30T14:33:00+09:00",
+      "dateLabel": "11/30 14:33",
+      "desc": "中国への輸出が規制されているはずのNVIDIA製品が、上海のデータセンターに設置されているとBloombergが報じました。この製品を手配した企業はNVIDIAのジェンスン・フアンCEOの不倫相手だったアリス・フアン氏と関わりがあると伝えられています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 58
     },
     {
       "title": "キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは",
@@ -93,17 +93,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成",
-      "link": "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
-      "date": "2026-11-30T11:35:00+09:00",
-      "dateLabel": "11/30 11:35",
-      "desc": "AIによる数学上の難問の解決が相次ぐ中、コンピューター科学者のスコット・アーロンソン氏が「OpenAIやAnthropicなどのAI開発企業が暗号解析に関する重大な研究成果を未公表のまま抱えている可能性がある」と述べました。これを受けて、科学誌のNatureがAIによってインターネットの安全性を支える暗号技術が脅かされる可能性について報じています。 続きを読",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
       "score": 42
     },
     {
@@ -118,15 +107,48 @@
       "score": 42
     },
     {
-      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
-      "link": "https://gigazine.net/news/20261129-ai-shortcut/",
-      "date": "2026-11-29T19:30:00+09:00",
-      "dateLabel": "11/29 19:30",
-      "desc": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」",
+      "title": "アップル「iPhone Air 2」カメラが2眼に？ ダミーモデルの画像が公開",
+      "link": "https://ascii.jp/elem/000/004/456/4456391/?rss",
+      "date": "2026-11-30T20:00:00+09:00",
+      "dateLabel": "11/30 20:00",
+      "desc": "アップルが来春に発売するとうわさの「iPhone Air 2」は、2つのカメラを横に並べたデュアルカメラを搭載する可能性がある。",
+      "img": "https://ascii.jp/img/2026/11/30/4558966/s/66bdf1c66546e2ef.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "981gでRyzen AI 7搭載。毎日持ち歩きたいマウスの12.2型ノートPCが3万5000円引き！",
+      "link": "https://ascii.jp/elem/000/004/456/4456399/?rss",
+      "date": "2026-11-30T19:00:00+09:00",
+      "dateLabel": "11/30 19:00",
+      "desc": "マウスコンピューターの「mouse K5-I7G50BK-A」は、Core i7とGeForce RTX 3050 Laptop GPUを搭載する15.6型ノートPC。普段使いやビジネスはもちろん、写真・動画編集やカジュアルなゲームにも活用できる1台だ。",
+      "img": "https://ascii.jp/img/2026/11/30/4558985/s/33314e143cb7547c.png",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "NVIDIAが中国向けゲーミングGPUの供給量をさらに20～30％削減するとの報道、グラフィックボードの品薄が深刻化する可能性",
+      "link": "https://gigazine.net/news/20261130-nvidia-cut-gaming-gpu/",
+      "date": "2026-11-30T17:15:00+09:00",
+      "dateLabel": "11/30 17:15",
+      "desc": "NVIDIAがグラフィックボードメーカーに対し、2026年11月から2027年1月までの第4四半期に中国向けゲーミングGPUの供給量をさらに20～30％削減すると通知したことが報じられています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "意思決定AI「d1.3-ultra」が登場、再帰的な改善でベンチマーク首位を獲得",
+      "link": "https://gigazine.net/news/20261130-liquid-ai-d1-3-ultra/",
+      "date": "2026-11-30T15:15:00+09:00",
+      "dateLabel": "11/30 15:15",
+      "desc": "AI企業のLiquid AIが日本時間の2026年11月28日に意思決定モデル「d1.3-ultra」をリリースしました。d1.3-ultraは2026年10月に登場した意思決定モデル「d1-ultra」を再帰的に改善したモデルで、判断精度が向上したほか、選択肢の順位付けや画像・音声からの数値の読み取りにも対応しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "OpenAIの内部文書によるとChatGPTのチャットの約15％は人生相談、そのうち約50％は「人間関係の悩み」に関するもの",
@@ -137,39 +159,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "AnchorX、生成AIの社内ガイドラインひな形とAIガバナンス運用シートを無料公開",
-      "link": "https://ascii.jp/elem/000/004/456/4456228/?rss",
-      "date": "2026-11-30T12:50:00+09:00",
-      "dateLabel": "11/30 12:50",
-      "desc": "AnchorX、生成AIの社内ガイドラインひな形とAIガバナンス運用シートを無料公開",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "【提供開始】WEBサイトの情報漏洩・改ざんリスクを「PC1台・外部送信ゼロ」で即点検。Windows PC完結型の自己診断ツール「AIS LeakCheck」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/456/4456205/?rss",
-      "date": "2026-11-30T12:30:00+09:00",
-      "dateLabel": "11/30 12:30",
-      "desc": "【提供開始】WEBサイトの情報漏洩・改ざんリスクを「PC1台・外部送信ゼロ」で即点検。Windows PC完結型の自己診断ツール「AIS LeakCheck」を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "2026年モデルのM6搭載「Mac mini」がもう1万6000円引き。ブラックフライデーはMacも安い",
-      "link": "https://ascii.jp/elem/000/004/456/4456004/?rss",
-      "date": "2026-11-30T12:30:00+09:00",
-      "dateLabel": "11/30 12:30",
-      "desc": "Appleの2026年モデル「Mac mini」がAmazonのブラックフライデーの対象に。過去価格149,800円から11％オフの133,800円で販売中。12.7cm四方のコンパクトな本体にM6チップと16GBユニファイドメモリ、256GB SSDを搭載。デュアル16コアNeural Engineを備え、巨大なLLMの実行など、負荷の高いAIワークフロー",
-      "img": "https://ascii.jp/img/2026/11/30/4558566/s/2130125845a18d36.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -184,28 +173,6 @@
       "score": 34
     },
     {
-      "title": "【50％オフ】キズナアイとコラボした有線ゲーミングキーボードが油断できない性能！ ブラックフライデーセールで9990円",
-      "link": "https://ascii.jp/elem/000/004/455/4455978/?rss",
-      "date": "2026-11-30T12:15:00+09:00",
-      "dateLabel": "11/30 12:15",
-      "desc": "Amazon.co.jpにて、Akkoの有線ゲーミングキーボード「FUN87 KizunaAI Premium Edition」が販売中だ。過去価格は1万9980円だが、ブラックフライデーセールにより50％オフの9990円で購入できる（11月29日時点）。",
-      "img": "https://ascii.jp/img/2026/11/29/4558414/s/ad183991304b7e12.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AIエンジニア向け勉強会「専門用語の誤認識は学習で直すか、推論で直すか」を12/10にオンライン開催。Nishika AI Product Lab #4",
-      "link": "https://ascii.jp/elem/000/004/456/4456242/?rss",
-      "date": "2026-11-30T12:00:00+09:00",
-      "dateLabel": "11/30 12:00",
-      "desc": "AIエンジニア向け勉強会「専門用語の誤認識は学習で直すか、推論で直すか」を12/10にオンライン開催。Nishika AI Product Lab #4",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
       "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
       "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
       "date": "2026-11-30T06:30:00+09:00",
@@ -214,17 +181,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "ローカルでAIを実行するためのllama.cppをAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」",
-      "link": "https://gigazine.net/news/20261129-llama-cpp-rdna-boosts/",
-      "date": "2026-11-29T18:43:00+09:00",
-      "dateLabel": "11/29 18:43",
-      "desc": "AI推論エンジン「llama.cpp」をAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」が話題となっています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -250,6 +206,72 @@
       "score": 28
     },
     {
+      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+      "link": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+      "date": "2026-12-01T00:38:48+09:00",
+      "dateLabel": "12/01 00:38",
+      "desc": "Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しま...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+      "date": "2026-11-30T21:07:52+09:00",
+      "dateLabel": "11/30 21:07",
+      "desc": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI実装",
+      "score": 26
+    },
+    {
+      "title": "Claudeを使ってアマチュア天文家が「準惑星候補の天体」を発見",
+      "link": "https://gigazine.net/news/20261130-amateur-astronomers-ai-dwarf-planet/",
+      "date": "2026-11-30T21:00:00+09:00",
+      "dateLabel": "11/30 21:00",
+      "desc": "準惑星とは、太陽をめぐる軌道を周回しておりそれ自身の重力で球形になっているものの、他の天体の軌道を変えるほどの重力はない天体の総称です。Googleマップのデザイナーでありアマチュア天文家のジョシュア・ウォーク氏が、「AIモデルのClaudeを使って準惑星候補の天体を発見した」と報告しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "5万円引きはデカい！ ブラックフライデーでiPhone Airが17万2900円、しかも容量は512GB",
+      "link": "https://ascii.jp/elem/000/004/455/4455732/?rss",
+      "date": "2026-11-30T20:50:00+09:00",
+      "dateLabel": "11/30 20:50",
+      "desc": "Appleのスマートフォン「iPhone Air」の512GBモデルがAmazonのブラックフライデーの対象に。参考価格224,800円から23％オフの172,900円で販売中。厚さわずか5.64mm、重量165gのボディーに、A19 Proチップと最大120Hzの6.5インチディスプレーを搭載する。5万1900円引きなら、ストレージ容量を妥協せずに選ぶいい",
+      "img": "https://ascii.jp/img/2026/11/27/4557853/s/daa334cf82a5389e.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
+      "link": "https://gigazine.net/news/20261130-heretic-end/",
+      "date": "2026-11-30T16:40:00+09:00",
+      "dateLabel": "11/30 16:40",
+      "desc": "AIモデルの検閲解除ツール「Heretic」の開発停止が日本時間の2026年11月28日に発表されました。同日にGitHubリポジトリがアーカイブ状態に移行しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？ ServiceNow Japan社長に聞いた",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
+      "date": "2026-11-30T14:55:00+09:00",
+      "dateLabel": "11/30 14:55",
+      "desc": "AIエージェントの活用は広がり始めたが、日本企業ではサイロ化した業務やシステムが壁となり、部分最適にとどまる懸念がある。全体最適に広げ、ROIを出すための勘所はどこにあるのか。ServiceNow Japan社長に聞いた。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
       "title": "日本語の「うん」「ええ」などの相づちも正しく文字起こしできるAIをDeNAが無償公開、既存の文字起こしAIに追加学習を施したモデル",
       "link": "https://gigazine.net/news/20261130-dena-ai-asr/",
       "date": "2026-11-30T13:01:00+09:00",
@@ -257,28 +279,6 @@
       "desc": "日本のテクノロジー企業であるDeNAが3種類の文字起こしAIモデルをオープンウェイトモデルとして公開しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html",
-      "date": "2026-11-30T13:00:00+09:00",
-      "dateLabel": "11/30 13:00",
-      "desc": "AIONAは、製造業向け設計支援AIエージェント「REVY」に関連する技術で特許を取得した。3D CADモデルの形状や部位と技術文書に蓄積された知見を結び付け、設計上のリスクがある箇所とその根拠を提示する技術だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "八千代ソリューションズ COO 山口 修平、フィジカルAI時代の現場データ活用をテーマとしたオンラインセミナーに登壇 AI活用の土台となる、設備保全の記録の蓄積・活用方法を解説",
-      "link": "https://ascii.jp/elem/000/004/456/4456202/?rss",
-      "date": "2026-11-30T13:00:00+09:00",
-      "dateLabel": "11/30 13:00",
-      "desc": "八千代ソリューションズ COO 山口 修平、フィジカルAI時代の現場データ活用をテーマとしたオンラインセミナーに登壇 AI活用の土台となる、設備保全の記録の蓄積・活用方法を解説",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     }
