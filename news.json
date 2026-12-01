@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T02:45:10.264922+09:00",
-  "generatedLabel": "2026/12/01 02:45",
+  "generatedAt": "2026-12-01T17:05:00.802716+09:00",
+  "generatedLabel": "2026/12/01 17:05",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 62,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 19
+      "items": 15
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,28 @@
   ],
   "articles": [
     {
+      "title": "Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示",
+      "link": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
+      "date": "2026-12-01T14:05:00+09:00",
+      "dateLabel": "12/01 14:05",
+      "desc": "AI「Claude」の開発元であるAnthropicのダリオ・アモデイCEOが2026年11月30日にAIの安全性を確保するための法規制に盛り込むべき5つの原則を発表しました。アモデイCEOはAIを用いた次世代AIの性能向上に速度制限を設けるべきと主張しているほか、Anthropicが安全性の向上を目的に次世代AIモデルの学習を延期したことも明かしています。",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 66
+    },
+    {
+      "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
+      "link": "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/",
+      "date": "2026-12-01T12:19:00+09:00",
+      "dateLabel": "12/01 12:19",
+      "desc": "Anthropicは2026年11月30日、将来の量子コンピューターによる攻撃にも耐えられると期待されている「格子暗号」に関する複数の理論的な研究成果を公開しました。著名な暗号学者らによって結成された独立検証組織「Cryptography Incident Review Group(CIRG)」も声明を発表し、現時点では実用化されている耐量子計算機暗号の安全",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 58
+    },
+    {
       "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる",
       "link": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/",
       "date": "2026-11-30T20:00:00+09:00",
@@ -74,15 +96,114 @@
       "score": 58
     },
     {
-      "title": "NVIDIAの高性能半導体がアリス・フアンとMegaspeedに関連する上海のデータセンターに搭載されていたことが判明",
-      "link": "https://gigazine.net/news/20261130-chinese-company-nvidia/",
-      "date": "2026-11-30T14:33:00+09:00",
-      "dateLabel": "11/30 14:33",
-      "desc": "中国への輸出が規制されているはずのNVIDIA製品が、上海のデータセンターに設置されているとBloombergが報じました。この製品を手配した企業はNVIDIAのジェンスン・フアンCEOの不倫相手だったアリス・フアン氏と関わりがあると伝えられています。 続きを読む...",
+      "title": "スレッドワーク、Chatworkの返信先をAIが自動で推定し、ChatGPT・ClaudeからMCPでスレッドを検索・要約できる「AIプラン」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/456/4456824/?rss",
+      "date": "2026-12-01T13:00:00+09:00",
+      "dateLabel": "12/01 13:00",
+      "desc": "スレッドワーク、Chatworkの返信先をAIが自動で推定し、ChatGPT・ClaudeからMCPでスレッドを検索・要約できる「AIプラン」を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明",
+      "link": "https://gigazine.net/news/20261201-nvidia-expand-security-program/",
+      "date": "2026-12-01T12:37:00+09:00",
+      "dateLabel": "12/01 12:37",
+      "desc": "NVIDIAの製品が意図せずアメリカの敵対国に渡っている問題に対応するため、NVIDIAが国家安全保障および輸出規制順守プログラムの拡充を発表しました。密輸や転用を防ぐために位置情報を可視化する機能の搭載を義務付けるなど、より厳格なルールが敷かれます。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 58
+      "score": 50
+    },
+    {
+      "title": "NVIDIAがイスラエルのAIインフラを大幅に拡充へ、2030年までに20万基以上の最先端GPUを導入",
+      "link": "https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/",
+      "date": "2026-12-01T12:10:00+09:00",
+      "dateLabel": "12/01 12:10",
+      "desc": "NVIDIAが2026年11月30日にイスラエルでの大規模なAIインフラ拡充計画を発表しました。NVIDIAはイスラエル国内外のパートナー企業4社と協力してAIインフラを拡充する計画で、4社は2030年までに合計20万基以上のNVIDIA製GPUを導入する予定です。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 42
+    },
+    {
+      "title": "OpenAIのサム・アルトマンCEOが「人類は高性能AIがどれだけ賢くなれるか決める必要がある」「AI開発に共通の制限基準を設ける必要がある」とする声明を発表",
+      "link": "https://gigazine.net/news/20261201-openai-ai-control/",
+      "date": "2026-12-01T11:25:00+09:00",
+      "dateLabel": "12/01 11:25",
+      "desc": "OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長が連名で「People must remain in control of the future(人類は未来をコントロールし続けるべきだ)」と題した声明を発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加",
+      "link": "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/",
+      "date": "2026-12-01T10:58:00+09:00",
+      "dateLabel": "12/01 10:58",
+      "desc": "Amazon Web Services(AWS)がビジネス向けAIワークスペース「AWS Quick」の新機能として、文書作成アプリ「Quick Docs」、表計算アプリ「Quick Sheets」、プレゼンテーション作成アプリ「Quick Slides」を2026年11月30日に発表しました。いずれも人間とAIエージェントが共同で作業することを前提に設計さ",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+      "date": "2026-12-01T06:45:54+09:00",
+      "dateLabel": "12/01 06:45",
+      "desc": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
+      "title": "Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ",
+      "link": "https://gigazine.net/news/20261201-apple-news-siri/",
+      "date": "2026-12-01T15:15:00+09:00",
+      "dateLabel": "12/01 15:15",
+      "desc": "AppleはSiri AIの応答にニュースコンテンツを提供するため、幅広いニュース出版社と商業パートナーシップを締結することを発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "link": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+      "date": "2026-12-01T15:09:38+09:00",
+      "dateLabel": "12/01 15:09",
+      "desc": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "GeForce RTXを2基搭載、59万9800円から！ ユニットコム、ローカルAI向けワークステーション発売",
+      "link": "https://ascii.jp/elem/000/004/456/4456606/?rss",
+      "date": "2026-12-01T13:15:00+09:00",
+      "dateLabel": "12/01 13:15",
+      "desc": "ユニットコムは、GeForce RTXを2基搭載する「SOLUTION∞ Workstation」を11月30日に発売。RTX 3060からRTX 5080までの構成を用意し、ローカルLLM、生成AI開発、3Dレンダリングなどに対応する。Ryzen 7 7700、32GBメモリ、Windows 11 Proを搭載。価格は59万9800円から、標準3年保証付き",
+      "img": "https://ascii.jp/img/2026/12/01/4559308/s/0f20de0dd0e47f53.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+      "date": "2026-12-01T08:31:38+09:00",
+      "dateLabel": "12/01 08:31",
+      "desc": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは",
@@ -93,7 +214,7 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "半導体/GPU",
-      "score": 42
+      "score": 34
     },
     {
       "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
@@ -101,83 +222,6 @@
       "date": "2026-11-30T07:00:00+09:00",
       "dateLabel": "11/30 07:00",
       "desc": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "アップル「iPhone Air 2」カメラが2眼に？ ダミーモデルの画像が公開",
-      "link": "https://ascii.jp/elem/000/004/456/4456391/?rss",
-      "date": "2026-11-30T20:00:00+09:00",
-      "dateLabel": "11/30 20:00",
-      "desc": "アップルが来春に発売するとうわさの「iPhone Air 2」は、2つのカメラを横に並べたデュアルカメラを搭載する可能性がある。",
-      "img": "https://ascii.jp/img/2026/11/30/4558966/s/66bdf1c66546e2ef.png",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "981gでRyzen AI 7搭載。毎日持ち歩きたいマウスの12.2型ノートPCが3万5000円引き！",
-      "link": "https://ascii.jp/elem/000/004/456/4456399/?rss",
-      "date": "2026-11-30T19:00:00+09:00",
-      "dateLabel": "11/30 19:00",
-      "desc": "マウスコンピューターの「mouse K5-I7G50BK-A」は、Core i7とGeForce RTX 3050 Laptop GPUを搭載する15.6型ノートPC。普段使いやビジネスはもちろん、写真・動画編集やカジュアルなゲームにも活用できる1台だ。",
-      "img": "https://ascii.jp/img/2026/11/30/4558985/s/33314e143cb7547c.png",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "NVIDIAが中国向けゲーミングGPUの供給量をさらに20～30％削減するとの報道、グラフィックボードの品薄が深刻化する可能性",
-      "link": "https://gigazine.net/news/20261130-nvidia-cut-gaming-gpu/",
-      "date": "2026-11-30T17:15:00+09:00",
-      "dateLabel": "11/30 17:15",
-      "desc": "NVIDIAがグラフィックボードメーカーに対し、2026年11月から2027年1月までの第4四半期に中国向けゲーミングGPUの供給量をさらに20～30％削減すると通知したことが報じられています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "意思決定AI「d1.3-ultra」が登場、再帰的な改善でベンチマーク首位を獲得",
-      "link": "https://gigazine.net/news/20261130-liquid-ai-d1-3-ultra/",
-      "date": "2026-11-30T15:15:00+09:00",
-      "dateLabel": "11/30 15:15",
-      "desc": "AI企業のLiquid AIが日本時間の2026年11月28日に意思決定モデル「d1.3-ultra」をリリースしました。d1.3-ultraは2026年10月に登場した意思決定モデル「d1-ultra」を再帰的に改善したモデルで、判断精度が向上したほか、選択肢の順位付けや画像・音声からの数値の読み取りにも対応しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "OpenAIの内部文書によるとChatGPTのチャットの約15％は人生相談、そのうち約50％は「人間関係の悩み」に関するもの",
-      "link": "https://gigazine.net/news/20261130-ai-chatbot-life-consultation/",
-      "date": "2026-11-30T13:20:00+09:00",
-      "dateLabel": "11/30 13:20",
-      "desc": "AIチャットボットを恋愛や夫婦関係などの相談相手として利用する人が増えています。The New York Timesが入手したOpenAIの内部文書によると、ChatGPTにおける会話の約15％は人生相談であり、そのうち約半数が人間関係の悩みに関するものだったことが明らかになりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "Claudeが特定のタスクを拒否・妨害しているとの指摘、Anthropicは「過剰な慎重さ」が原因で妨害しているわけではないと説明",
-      "link": "https://gigazine.net/news/20261130-claude-users-claim-ai-sabotaging-work/",
-      "date": "2026-11-30T12:19:00+09:00",
-      "dateLabel": "11/30 12:19",
-      "desc": "AnthropicのAIチャットボットであるClaudeが、特定のタスクの実行を拒否したり、要求を間違えて実行したりするという苦情が一部のユーザーから上がっています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-      "date": "2026-11-30T06:30:00+09:00",
-      "dateLabel": "11/30 06:30",
-      "desc": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
@@ -206,80 +250,36 @@
       "score": 28
     },
     {
-      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
-      "link": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
-      "date": "2026-12-01T00:38:48+09:00",
-      "dateLabel": "12/01 00:38",
-      "desc": "Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しま...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
-      "date": "2026-11-30T21:07:52+09:00",
-      "dateLabel": "11/30 21:07",
-      "desc": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI実装",
-      "score": 26
-    },
-    {
-      "title": "Claudeを使ってアマチュア天文家が「準惑星候補の天体」を発見",
-      "link": "https://gigazine.net/news/20261130-amateur-astronomers-ai-dwarf-planet/",
-      "date": "2026-11-30T21:00:00+09:00",
-      "dateLabel": "11/30 21:00",
-      "desc": "準惑星とは、太陽をめぐる軌道を周回しておりそれ自身の重力で球形になっているものの、他の天体の軌道を変えるほどの重力はない天体の総称です。Googleマップのデザイナーでありアマチュア天文家のジョシュア・ウォーク氏が、「AIモデルのClaudeを使って準惑星候補の天体を発見した」と報告しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "5万円引きはデカい！ ブラックフライデーでiPhone Airが17万2900円、しかも容量は512GB",
-      "link": "https://ascii.jp/elem/000/004/455/4455732/?rss",
-      "date": "2026-11-30T20:50:00+09:00",
-      "dateLabel": "11/30 20:50",
-      "desc": "Appleのスマートフォン「iPhone Air」の512GBモデルがAmazonのブラックフライデーの対象に。参考価格224,800円から23％オフの172,900円で販売中。厚さわずか5.64mm、重量165gのボディーに、A19 Proチップと最大120Hzの6.5インチディスプレーを搭載する。5万1900円引きなら、ストレージ容量を妥協せずに選ぶいい",
-      "img": "https://ascii.jp/img/2026/11/27/4557853/s/daa334cf82a5389e.jpg",
+      "title": "これってサイボウズ製品？ 新サービス「Orito」とは何者だ",
+      "link": "https://ascii.jp/elem/000/004/456/4456817/?rss",
+      "date": "2026-12-01T17:00:00+09:00",
+      "dateLabel": "12/01 17:00",
+      "desc": "11月12・13日に開催された「CYBOZU DAYS JAPAN 2026」でひときわ異彩を放っていたのが、サイボウズが久しぶりの新サービスとして投入した「Orito（オリト）」だ。ID管理サービスでもあり、AIマネジメントツールでもあるOritoとは果たして何者か？ 取材と関係者とのコメントを通して、深掘りしてみたい。",
+      "img": "https://ascii.jp/img/2026/12/01/4559460/s/2f0fb96193cedcd0.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
-      "link": "https://gigazine.net/news/20261130-heretic-end/",
-      "date": "2026-11-30T16:40:00+09:00",
-      "dateLabel": "11/30 16:40",
-      "desc": "AIモデルの検閲解除ツール「Heretic」の開発停止が日本時間の2026年11月28日に発表されました。同日にGitHubリポジトリがアーカイブ状態に移行しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？ ServiceNow Japan社長に聞いた",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
-      "date": "2026-11-30T14:55:00+09:00",
-      "dateLabel": "11/30 14:55",
-      "desc": "AIエージェントの活用は広がり始めたが、日本企業ではサイロ化した業務やシステムが壁となり、部分最適にとどまる懸念がある。全体最適に広げ、ROIを出すための勘所はどこにあるのか。ServiceNow Japan社長に聞いた。",
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "date": "2026-12-01T16:00:00+09:00",
+      "dateLabel": "12/01 16:00",
+      "desc": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
+      "cat": "生成AI/マルチモーダル",
       "score": 26
     },
     {
-      "title": "日本語の「うん」「ええ」などの相づちも正しく文字起こしできるAIをDeNAが無償公開、既存の文字起こしAIに追加学習を施したモデル",
-      "link": "https://gigazine.net/news/20261130-dena-ai-asr/",
-      "date": "2026-11-30T13:01:00+09:00",
-      "dateLabel": "11/30 13:01",
-      "desc": "日本のテクノロジー企業であるDeNAが3種類の文字起こしAIモデルをオープンウェイトモデルとして公開しました。 続きを読む...",
+      "title": "Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張",
+      "link": "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/",
+      "date": "2026-12-01T15:00:00+09:00",
+      "dateLabel": "12/01 15:00",
+      "desc": "OpenAIで働くAppleの元従業員が、Appleの機密情報を盗んだとして両社は法廷闘争を繰り広げています。新たに、OpenAIのハードウェア担当最高責任者であるタン・タン氏は、Appleから退職する直前に社用PCや機密ファイルを私用PCにコピーしていたとAppleが主張したことが分かりました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AI全般",
+      "cat": "LLM/モデル",
       "score": 26
     }
   ]
