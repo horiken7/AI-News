@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T17:05:00.802716+09:00",
-  "generatedLabel": "2026/12/01 17:05",
+  "generatedAt": "2026-12-02T15:18:23.942962+09:00",
+  "generatedLabel": "2026/12/02 15:18",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 58,
+  "candidates": 62,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 20
+      "items": 18
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 3
+      "items": 7
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 18
     },
     {
       "source": "CNET Japan",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 10
+      "items": 9
     },
     {
       "source": "AINOW",
@@ -63,224 +63,224 @@
   ],
   "articles": [
     {
-      "title": "Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示",
-      "link": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
-      "date": "2026-12-01T14:05:00+09:00",
-      "dateLabel": "12/01 14:05",
-      "desc": "AI「Claude」の開発元であるAnthropicのダリオ・アモデイCEOが2026年11月30日にAIの安全性を確保するための法規制に盛り込むべき5つの原則を発表しました。アモデイCEOはAIを用いた次世代AIの性能向上に速度制限を設けるべきと主張しているほか、Anthropicが安全性の向上を目的に次世代AIモデルの学習を延期したことも明かしています。",
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "date": "2026-12-02T12:00:00+09:00",
+      "dateLabel": "12/02 12:00",
+      "desc": "パスワード管理ツール「1Password」のセキュリティ研究チーム「Off-by-1 Labs」が8月に発表した論文「LLM-Generated Patches for Complex, Novel Vulnerabilities are Often F.L.A.W.E.D.」は、AIが生成する修正パッチが、脆弱性をどこまで正しく塞げるかを検証した研究報告だ",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 66
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 50
     },
     {
-      "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
-      "link": "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/",
-      "date": "2026-12-01T12:19:00+09:00",
-      "dateLabel": "12/01 12:19",
-      "desc": "Anthropicは2026年11月30日、将来の量子コンピューターによる攻撃にも耐えられると期待されている「格子暗号」に関する複数の理論的な研究成果を公開しました。著名な暗号学者らによって結成された独立検証組織「Cryptography Incident Review Group(CIRG)」も声明を発表し、現時点では実用化されている耐量子計算機暗号の安全",
+      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+      "link": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+      "date": "2026-12-01T19:00:00+09:00",
+      "dateLabel": "12/01 19:00",
+      "desc": "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 58
+      "cat": "LLM/モデル",
+      "score": 50
     },
     {
-      "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる",
-      "link": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/",
-      "date": "2026-11-30T20:00:00+09:00",
-      "dateLabel": "11/30 20:00",
-      "desc": "アメリカは国家安全保障上の懸念から中国への高性能AIチップの輸出を規制していますが、規制対象となっているNVIDIA製GPUが中国に流入し続けています。AI関連メディアのAi Latelyがアメリカ司法省の発表した4件の密輸事件を分析し、各事件の規模や密輸に共通する特徴をまとめています。 続きを読む...",
+      "title": "Megaspeedが輸出規制対象のNVIDIA製ハードウェアに関する110件の契約承認で約2兆円を計上していたことが内部文書から判明、Alibabaも関与か",
+      "link": "https://gigazine.net/news/20261202-megaspeed-internal-documents/",
+      "date": "2026-12-02T15:10:00+09:00",
+      "dateLabel": "12/02 15:10",
+      "desc": "NVIDIAのジェンスン・フアンCEOの不倫相手で、アメリカ当局に中国のスパイだと断定されたアリス・フアン氏の所属先とみられるシンガポールのデータセンター企業・Megaspeedが、NVIDIA製チップ関連の契約・取引・その他の合意で約133億ドル(約2兆円)を計上していたことが内部文書から明らかになりました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 58
+      "score": 42
     },
     {
-      "title": "スレッドワーク、Chatworkの返信先をAIが自動で推定し、ChatGPT・ClaudeからMCPでスレッドを検索・要約できる「AIプラン」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/456/4456824/?rss",
-      "date": "2026-12-01T13:00:00+09:00",
-      "dateLabel": "12/01 13:00",
-      "desc": "スレッドワーク、Chatworkの返信先をAIが自動で推定し、ChatGPT・ClaudeからMCPでスレッドを検索・要約できる「AIプラン」を提供開始",
+      "title": "【資料を無料公開】「生成AI・AIエージェント 社内利用ガイドライン 2026年版」を公開。全20条の規程テンプレートに、AIエージェントをつなぐ時の申請・承認・記録を入れました",
+      "link": "https://ascii.jp/elem/000/004/457/4457272/?rss",
+      "date": "2026-12-02T14:00:00+09:00",
+      "dateLabel": "12/02 14:00",
+      "desc": "【資料を無料公開】「生成AI・AIエージェント 社内利用ガイドライン 2026年版」を公開。全20条の規程テンプレートに、AIエージェントをつなぐ時の申請・承認・記録を入れました",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 50
+      "cat": "AIエージェント/業務",
+      "score": 42
     },
     {
-      "title": "NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明",
-      "link": "https://gigazine.net/news/20261201-nvidia-expand-security-program/",
-      "date": "2026-12-01T12:37:00+09:00",
-      "dateLabel": "12/01 12:37",
-      "desc": "NVIDIAの製品が意図せずアメリカの敵対国に渡っている問題に対応するため、NVIDIAが国家安全保障および輸出規制順守プログラムの拡充を発表しました。密輸や転用を防ぐために位置情報を可視化する機能の搭載を義務付けるなど、より厳格なルールが敷かれます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 50
-    },
-    {
-      "title": "NVIDIAがイスラエルのAIインフラを大幅に拡充へ、2030年までに20万基以上の最先端GPUを導入",
-      "link": "https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/",
-      "date": "2026-12-01T12:10:00+09:00",
-      "dateLabel": "12/01 12:10",
-      "desc": "NVIDIAが2026年11月30日にイスラエルでの大規模なAIインフラ拡充計画を発表しました。NVIDIAはイスラエル国内外のパートナー企業4社と協力してAIインフラを拡充する計画で、4社は2030年までに合計20万基以上のNVIDIA製GPUを導入する予定です。 続きを読む...",
+      "title": "NVIDIAが処理速度5倍の次世代オープンウェイトAIモデル「Nemotron 4 Super」発表、さらに初の意思決定モデル「Nemotron 3.5 Decision」や表形式データの予測を行う「NVIDIA Kumo」などローカルAIモデルを続々発表",
+      "link": "https://gigazine.net/news/20261202-nvidia-nemotron-4-super/",
+      "date": "2026-12-02T13:50:00+09:00",
+      "dateLabel": "12/02 13:50",
+      "desc": "NVIDIAがアメリカで現地時間の2026年12月1日に開催した「GTC Washington, D.C.」で、最先端のオープンウェイトAIモデル「NVIDIA Nemotron 4 Super」を発表しました。さらに、AIエージェントの意思決定に特化した「NVIDIA Nemotron 3.5 Decision」や表形式のデータから予測を行う「NVIDIA",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 42
     },
     {
-      "title": "OpenAIのサム・アルトマンCEOが「人類は高性能AIがどれだけ賢くなれるか決める必要がある」「AI開発に共通の制限基準を設ける必要がある」とする声明を発表",
-      "link": "https://gigazine.net/news/20261201-openai-ai-control/",
-      "date": "2026-12-01T11:25:00+09:00",
-      "dateLabel": "12/01 11:25",
-      "desc": "OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長が連名で「People must remain in control of the future(人類は未来をコントロールし続けるべきだ)」と題した声明を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加",
-      "link": "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/",
-      "date": "2026-12-01T10:58:00+09:00",
-      "dateLabel": "12/01 10:58",
-      "desc": "Amazon Web Services(AWS)がビジネス向けAIワークスペース「AWS Quick」の新機能として、文書作成アプリ「Quick Docs」、表計算アプリ「Quick Sheets」、プレゼンテーション作成アプリ「Quick Slides」を2026年11月30日に発表しました。いずれも人間とAIエージェントが共同で作業することを前提に設計さ",
+      "title": "AWSがAIエージェントの不正を自動で阻止する「AWS Greenlight」のプレビュー版をリリース",
+      "link": "https://gigazine.net/news/20261202-aws-greenlight/",
+      "date": "2026-12-02T12:42:00+09:00",
+      "dateLabel": "12/02 12:42",
+      "desc": "Amazonのクラウドコンピューティングサービス「AWS」が、AIエージェントの行動を全て監視して規範を逸脱した動作を抑制するサービス「AWS Greenlight」を発表しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
-      "date": "2026-12-01T06:45:54+09:00",
-      "dateLabel": "12/01 06:45",
-      "desc": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
+      "title": "NVIDIAがSpaceXと共同で宇宙データセンター向けのAIコンピューティング基盤「Kyber Galaxy」を発表",
+      "link": "https://gigazine.net/news/20261202-nvidia-space-computing-kyber-galaxy/",
+      "date": "2026-12-02T12:23:00+09:00",
+      "dateLabel": "12/02 12:23",
+      "desc": "NVIDIAが宇宙空間でAIの演算処理を行うためのプラットフォーム「NVIDIA Space Computing」を2026年12月1日に発表しました。プラットフォームの中核となる「NVIDIA Kyber Galaxy」はSpaceXと共同で設計されたもので、AIコンピューティングシステム「Vera Rubin NVL72」を宇宙空間で運用できるようにした",
       "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
       "score": 42
     },
     {
-      "title": "Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ",
-      "link": "https://gigazine.net/news/20261201-apple-news-siri/",
-      "date": "2026-12-01T15:15:00+09:00",
-      "dateLabel": "12/01 15:15",
-      "desc": "AppleはSiri AIの応答にニュースコンテンツを提供するため、幅広いニュース出版社と商業パートナーシップを締結することを発表しました。 続きを読む...",
+      "title": "Amazonが1兆1000億パラメーターのオープンウェイトAIモデル「Ergo」を発表、毎秒2200トークンの高速生成も可能",
+      "link": "https://gigazine.net/news/20261202-amazon-ergo/",
+      "date": "2026-12-02T12:15:00+09:00",
+      "dateLabel": "12/02 12:15",
+      "desc": "日本時間の2026年12月2日にAmazonがソフトウェア開発やAIエージェントによる業務の自動化に特化したAIモデル「Amazon Ergo」を発表しました。Ergoは1兆1000億個のパラメーターを備えたオープンウェイトモデルで、処理速度とコストパフォーマンスに優れているとのことです。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
+      "cat": "AIエージェント/業務",
+      "score": 42
     },
     {
-      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-      "link": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-      "date": "2026-12-01T15:09:38+09:00",
-      "dateLabel": "12/01 15:09",
-      "desc": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...",
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "date": "2026-12-02T11:40:52+09:00",
+      "dateLabel": "12/02 11:40",
+      "desc": "Amazonは、総パラメータ数1.1兆のオープンウェイトAIモデル「Ergo」を発表した。コーディングやAIエージェント向けで、Hugging Faceで重みを公開しており、商用利用も可能だ。Amazon Bedrockでは独自チップ「Trainium3」で毎秒400トークン以上を出力し、入力1ドル／出力3ドル（100万トークン当たり）で提供する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+      "date": "2026-12-02T08:43:53+09:00",
+      "dateLabel": "12/02 08:43",
+      "desc": "AWSは、AIエージェントが企業の定めたルールに従って動作するよう制御する新サービス「AWS Greenlight」をプレビュー公開した。数理論理を用いる自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする。自然言語でルールを記述でき、Salesforceなどが検証や導入を進めている。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "date": "2026-12-02T05:43:56+09:00",
+      "dateLabel": "12/02 05:43",
+      "desc": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAI...",
       "img": "",
       "src": "Publickey",
       "cat": "AIエージェント/業務",
-      "score": 34
+      "score": 42
     },
     {
-      "title": "GeForce RTXを2基搭載、59万9800円から！ ユニットコム、ローカルAI向けワークステーション発売",
-      "link": "https://ascii.jp/elem/000/004/456/4456606/?rss",
-      "date": "2026-12-01T13:15:00+09:00",
-      "dateLabel": "12/01 13:15",
-      "desc": "ユニットコムは、GeForce RTXを2基搭載する「SOLUTION∞ Workstation」を11月30日に発売。RTX 3060からRTX 5080までの構成を用意し、ローカルLLM、生成AI開発、3Dレンダリングなどに対応する。Ryzen 7 7700、32GBメモリ、Windows 11 Proを搭載。価格は59万9800円から、標準3年保証付き",
-      "img": "https://ascii.jp/img/2026/12/01/4559308/s/0f20de0dd0e47f53.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
-      "date": "2026-12-01T08:31:38+09:00",
-      "dateLabel": "12/01 08:31",
-      "desc": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
+      "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
+      "link": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
+      "date": "2026-12-01T17:23:00+09:00",
+      "dateLabel": "12/01 17:23",
+      "desc": "フランスに拠点を置くAI開発企業のMistralが埋め込みモデル「Mistral Multimodal Embed(別名：Clipstral)」を2026年11月30日にリリースしました。無償で使えるオープンウェイトモデルとして公開されており、強力な検索システムなどを構築できます。 続きを読む...",
       "img": "",
-      "src": "ITmedia AI+",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "GoogleがFavorites(お気に入り)機能を発表、検索の優先ソースとDiscoverのフォローを統合＆Google Search ConsoleでAI検索経由のクリック数も確認可能に",
+      "link": "https://gigazine.net/news/20261202-google-search-favorite/",
+      "date": "2026-12-02T14:55:00+09:00",
+      "dateLabel": "12/02 14:55",
+      "desc": "GoogleがGoogle検索における新機能「Favorites(お気に入り)」を2026年12月1日に発表しました。ユーザーが好みのウェブサイトやクリエイターを登録することで、通常の検索結果やAIによる回答などで登録したサイトのコンテンツが表示されやすくなります。また、ウェブサイト運営者向けの分析ツール「Google Search Console」にも、A",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは",
-      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
-      "date": "2026-11-30T12:00:00+09:00",
-      "dateLabel": "11/30 12:00",
-      "desc": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
+      "title": "手持ちのポケカはいくら？ メルカリ、写真で相場を調べられるAIサービスをベータ公開",
+      "link": "https://ascii.jp/elem/000/004/457/4457194/?rss",
+      "date": "2026-12-02T13:25:00+09:00",
+      "dateLabel": "12/02 13:25",
+      "desc": "メルカリは12月2日、新しいAIサービスを試せる「mercari0（メルカリゼロ）」を始動した。",
+      "img": "https://ascii.jp/img/2026/12/02/4559838/s/407752675bb59b49.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "NVIDIAのジェンスン・フアンCEOが中国のスパイとされるアリス・フアン氏に機密情報を提供していないと非公開の下院公聴会に出席し準備書面で証言",
+      "link": "https://gigazine.net/news/20261202-nvidia-jensen-huang-statement/",
+      "date": "2026-12-02T13:25:00+09:00",
+      "dateLabel": "12/02 13:25",
+      "desc": "NVIDIAのジェンスン・フアンCEOは、アメリカ当局が中国のスパイだと考えていたアリス・フアン氏との不倫が原因で、一度は同社のCEOを辞任せざるを得ない状況に追い込まれました。そんなフアンCEOが、非公開の下院公聴会に出席し準備書面で証言した全文が公開されています。 続きを読む...",
       "img": "",
-      "src": "ITmedia AI+",
+      "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
-      "link": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
-      "date": "2026-11-30T07:00:00+09:00",
-      "dateLabel": "11/30 07:00",
-      "desc": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が",
+      "title": "爆速でAIモデルを動かす専用システム「Trainium3SR」をAmazonが発表、AIモデル「Ergo」で毎秒最大2200トークンの処理能力を実現",
+      "link": "https://gigazine.net/news/20261202-amazon-trainium-3sr/",
+      "date": "2026-12-02T13:22:00+09:00",
+      "dateLabel": "12/02 13:22",
+      "desc": "AmazonがAIの推論処理を高速化する新システム「Trainium3SR」を2026年12月1日に発表しました。既存のAI向けチップ「Trainium3」とSRAMをベースとした新開発のチップを組み合わせることで、同日に発表されたAIモデル「Ergo」の出力速度を最大毎秒2200トークンにまで高めています。また、次世代AI向けチップ「Trainium4」の",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "株式会社ヘイジョブ、株式会社UZUZと業務提携 ― AI面接「HR-LENS」の導入検討する企業に、若手人材の母集団形成・採用代行をご提案",
+      "link": "https://ascii.jp/elem/000/004/457/4457274/?rss",
+      "date": "2026-12-02T13:00:00+09:00",
+      "dateLabel": "12/02 13:00",
+      "desc": "株式会社ヘイジョブ、株式会社UZUZと業務提携 ― AI面接「HR-LENS」の導入検討する企業に、若手人材の母集団形成・採用代行をご提案",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+      "date": "2026-12-02T12:45:00+09:00",
+      "dateLabel": "12/02 12:45",
+      "desc": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 34
     },
     {
-      "title": "AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選",
-      "link": "https://ainow.ai/2026/11/27/278565/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e5%258e%259f%25e7%25a8%25bf%25e4%25bd%259c%25e6%2588%2590%25e3%2581%25ae%25e3%2582%2584%25e3%2582%258a%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e7%25a8%25ae%25e9%25a1%259e%25e5%2588%25a5%25e3%2583%2597%25e3%2583%25ad%25e3%2583%25b3%25e3%2583%2597%25e3%2583%2588%25e4%25be%258b%25e3%2581%25a8",
-      "date": "2026-11-27T01:02:20+09:00",
-      "dateLabel": "11/27 01:02",
-      "desc": "発表資料やプレスリリースの締め切りが重なり、原稿をゼロから書く時間が足りないと感じている方は多いでしょう。ChatGPTに頼んでみたものの、硬い文章しか出てこず書き直した経験がある方もいるのではないでしょうか。 AIで原... The post AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選 first appeared on AI専門ニ",
-      "img": "",
-      "src": "AINOW",
-      "cat": "LLM/モデル",
-      "score": 28
-    },
-    {
-      "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
-      "link": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
-      "date": "2026-11-26T00:27:15+09:00",
-      "dateLabel": "11/26 00:27",
-      "desc": "Googleは、Google WorkspaceをAIエージェントが操作するためのインターフェイスとして「Google Workspace MCP Server」と「Google Workspace CLI」が正式版になったことを発表しまし...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AIエージェント/業務",
-      "score": 28
-    },
-    {
-      "title": "これってサイボウズ製品？ 新サービス「Orito」とは何者だ",
-      "link": "https://ascii.jp/elem/000/004/456/4456817/?rss",
-      "date": "2026-12-01T17:00:00+09:00",
-      "dateLabel": "12/01 17:00",
-      "desc": "11月12・13日に開催された「CYBOZU DAYS JAPAN 2026」でひときわ異彩を放っていたのが、サイボウズが久しぶりの新サービスとして投入した「Orito（オリト）」だ。ID管理サービスでもあり、AIマネジメントツールでもあるOritoとは果たして何者か？ 取材と関係者とのコメントを通して、深掘りしてみたい。",
-      "img": "https://ascii.jp/img/2026/12/01/4559460/s/2f0fb96193cedcd0.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-      "date": "2026-12-01T16:00:00+09:00",
-      "dateLabel": "12/01 16:00",
-      "desc": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。",
+      "title": "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
+      "date": "2026-12-02T09:00:00+09:00",
+      "dateLabel": "12/02 09:00",
+      "desc": "AWSはAIワークスペース「AWS Quick」のアップデートを発表した。「AIエージェントとの共同編集」ができる「Quick Docs」といったオフィスツール群や7業界向け特化型カタログ、HPと連携したオフラインAI機能などを追加する。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "生成AI/マルチモーダル",
-      "score": 26
+      "cat": "AIエージェント/業務",
+      "score": 34
     },
     {
-      "title": "Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張",
-      "link": "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/",
-      "date": "2026-12-01T15:00:00+09:00",
-      "dateLabel": "12/01 15:00",
-      "desc": "OpenAIで働くAppleの元従業員が、Appleの機密情報を盗んだとして両社は法廷闘争を繰り広げています。新たに、OpenAIのハードウェア担当最高責任者であるタン・タン氏は、Appleから退職する直前に社用PCや機密ファイルを私用PCにコピーしていたとAppleが主張したことが分かりました。 続きを読む...",
+      "title": "NVIDIA GPU用のRust製Linuxカーネルドライバー「nvdriver」",
+      "link": "https://gigazine.net/news/20261202-nvdriver/",
+      "date": "2026-12-02T06:00:00+09:00",
+      "dateLabel": "12/02 06:00",
+      "desc": "「nvdriver」はNVIDIA製GPU向けにクリーンルームで開発されたオープンソースのLinuxカーネルドライバーです。NVIDIAのプロプライエタリなドライバーに代わる完全互換品として機能し、ユーザーが所有するNVIDIA製GPUを完全に制御することを目的としています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
+      "cat": "半導体/GPU",
+      "score": 34
     }
   ]
 }
