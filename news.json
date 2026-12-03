@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T15:18:23.942962+09:00",
-  "generatedLabel": "2026/12/02 15:18",
+  "generatedAt": "2026-12-03T17:26:49.132966+09:00",
+  "generatedLabel": "2026/12/03 17:26",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 62,
@@ -13,7 +13,7 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 18
+      "items": 19
     },
     {
       "source": "ASCII.jp",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 18
+      "items": 15
     },
     {
       "source": "CNET Japan",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 9
+      "items": 11
     },
     {
       "source": "AINOW",
@@ -63,222 +63,222 @@
   ],
   "articles": [
     {
-      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
-      "date": "2026-12-02T12:00:00+09:00",
-      "dateLabel": "12/02 12:00",
-      "desc": "パスワード管理ツール「1Password」のセキュリティ研究チーム「Off-by-1 Labs」が8月に発表した論文「LLM-Generated Patches for Complex, Novel Vulnerabilities are Often F.L.A.W.E.D.」は、AIが生成する修正パッチが、脆弱性をどこまで正しく塞げるかを検証した研究報告だ",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
-      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
-      "link": "https://gigazine.net/news/20261201-aa-3d-explorer/",
-      "date": "2026-12-01T19:00:00+09:00",
-      "dateLabel": "12/01 19:00",
-      "desc": "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
-      "title": "Megaspeedが輸出規制対象のNVIDIA製ハードウェアに関する110件の契約承認で約2兆円を計上していたことが内部文書から判明、Alibabaも関与か",
-      "link": "https://gigazine.net/news/20261202-megaspeed-internal-documents/",
-      "date": "2026-12-02T15:10:00+09:00",
-      "dateLabel": "12/02 15:10",
-      "desc": "NVIDIAのジェンスン・フアンCEOの不倫相手で、アメリカ当局に中国のスパイだと断定されたアリス・フアン氏の所属先とみられるシンガポールのデータセンター企業・Megaspeedが、NVIDIA製チップ関連の契約・取引・その他の合意で約133億ドル(約2兆円)を計上していたことが内部文書から明らかになりました。 続きを読む...",
+      "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
+      "link": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
+      "date": "2026-12-03T12:31:00+09:00",
+      "dateLabel": "12/03 12:31",
+      "desc": "Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 42
+      "score": 66
     },
     {
-      "title": "【資料を無料公開】「生成AI・AIエージェント 社内利用ガイドライン 2026年版」を公開。全20条の規程テンプレートに、AIエージェントをつなぐ時の申請・承認・記録を入れました",
-      "link": "https://ascii.jp/elem/000/004/457/4457272/?rss",
-      "date": "2026-12-02T14:00:00+09:00",
-      "dateLabel": "12/02 14:00",
-      "desc": "【資料を無料公開】「生成AI・AIエージェント 社内利用ガイドライン 2026年版」を公開。全20条の規程テンプレートに、AIエージェントをつなぐ時の申請・承認・記録を入れました",
+      "title": "OpenAIが常時稼働型AIエージェント「Dots」をChatGPT Plusユーザーにも提供開始",
+      "link": "https://gigazine.net/news/20261203-openai-dots-for-chatgpt-plus/",
+      "date": "2026-12-03T11:15:00+09:00",
+      "dateLabel": "12/03 11:15",
+      "desc": "OpenAIは2026年12月2日、ユーザーがChatGPTを使っていない間も自律的に作業を進めるAIエージェント「Dots」の提供対象をChatGPT Plusに拡大すると発表しました。日本のChatGPT Plusユーザーも追加料金なしでDotsを利用できるようになります。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 58
+    },
+    {
+      "title": "Skill作りからClaude Codeの自動化まで半日単位で──株式会社if、「単発研修 Claude・Claude Code編」5コースを提供開始、ツール別14コースが出そろう",
+      "link": "https://ascii.jp/elem/000/004/457/4457746/?rss",
+      "date": "2026-12-03T14:10:00+09:00",
+      "dateLabel": "12/03 14:10",
+      "desc": "Skill作りからClaude Codeの自動化まで半日単位で──株式会社if、「単発研修 Claude・Claude Code編」5コースを提供開始、ツール別14コースが出そろう",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？ 第三者機関が評価を公開",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
+      "date": "2026-12-03T08:00:00+09:00",
+      "dateLabel": "12/03 08:00",
+      "desc": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 50
+    },
+    {
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "date": "2026-12-02T17:30:00+09:00",
+      "dateLabel": "12/02 17:30",
+      "desc": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+      "date": "2026-12-03T13:01:53+09:00",
+      "dateLabel": "12/03 13:01",
+      "desc": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
       "score": 42
     },
     {
-      "title": "NVIDIAが処理速度5倍の次世代オープンウェイトAIモデル「Nemotron 4 Super」発表、さらに初の意思決定モデル「Nemotron 3.5 Decision」や表形式データの予測を行う「NVIDIA Kumo」などローカルAIモデルを続々発表",
-      "link": "https://gigazine.net/news/20261202-nvidia-nemotron-4-super/",
-      "date": "2026-12-02T13:50:00+09:00",
-      "dateLabel": "12/02 13:50",
-      "desc": "NVIDIAがアメリカで現地時間の2026年12月1日に開催した「GTC Washington, D.C.」で、最先端のオープンウェイトAIモデル「NVIDIA Nemotron 4 Super」を発表しました。さらに、AIエージェントの意思決定に特化した「NVIDIA Nemotron 3.5 Decision」や表形式のデータから予測を行う「NVIDIA",
+      "title": "リーマン予想を解いた者に100万ドルを約束していたクレイ数学研究所はAnthropicのアルポゲ氏に賞金を授与するかどうか検討中",
+      "link": "https://gigazine.net/news/20261203-riemann-hypothesis-prize/",
+      "date": "2026-12-03T12:50:00+09:00",
+      "dateLabel": "12/03 12:50",
+      "desc": "AI開発企業Anthropicの研究者であるレベント・アルポゲ氏は、AnthropicのAIモデルであるClaudeとともに数学の未解決問題であるリーマン予想を証明したと2026年11月20日に発表しました。「リーマン予想を証明したら100万ドル(約1億6000万円)」の賞金を約束していたクレイ数学研究所は、アルポゲ氏に賞金を授与するかどうかを決定しかねてい",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "半導体/GPU",
+      "cat": "LLM/モデル",
       "score": 42
     },
     {
-      "title": "AWSがAIエージェントの不正を自動で阻止する「AWS Greenlight」のプレビュー版をリリース",
-      "link": "https://gigazine.net/news/20261202-aws-greenlight/",
-      "date": "2026-12-02T12:42:00+09:00",
-      "dateLabel": "12/02 12:42",
-      "desc": "Amazonのクラウドコンピューティングサービス「AWS」が、AIエージェントの行動を全て監視して規範を逸脱した動作を抑制するサービス「AWS Greenlight」を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "NVIDIAがSpaceXと共同で宇宙データセンター向けのAIコンピューティング基盤「Kyber Galaxy」を発表",
-      "link": "https://gigazine.net/news/20261202-nvidia-space-computing-kyber-galaxy/",
-      "date": "2026-12-02T12:23:00+09:00",
-      "dateLabel": "12/02 12:23",
-      "desc": "NVIDIAが宇宙空間でAIの演算処理を行うためのプラットフォーム「NVIDIA Space Computing」を2026年12月1日に発表しました。プラットフォームの中核となる「NVIDIA Kyber Galaxy」はSpaceXと共同で設計されたもので、AIコンピューティングシステム「Vera Rubin NVL72」を宇宙空間で運用できるようにした",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "Amazonが1兆1000億パラメーターのオープンウェイトAIモデル「Ergo」を発表、毎秒2200トークンの高速生成も可能",
-      "link": "https://gigazine.net/news/20261202-amazon-ergo/",
-      "date": "2026-12-02T12:15:00+09:00",
-      "dateLabel": "12/02 12:15",
-      "desc": "日本時間の2026年12月2日にAmazonがソフトウェア開発やAIエージェントによる業務の自動化に特化したAIモデル「Amazon Ergo」を発表しました。Ergoは1兆1000億個のパラメーターを備えたオープンウェイトモデルで、処理速度とコストパフォーマンスに優れているとのことです。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
-      "date": "2026-12-02T11:40:52+09:00",
-      "dateLabel": "12/02 11:40",
-      "desc": "Amazonは、総パラメータ数1.1兆のオープンウェイトAIモデル「Ergo」を発表した。コーディングやAIエージェント向けで、Hugging Faceで重みを公開しており、商用利用も可能だ。Amazon Bedrockでは独自チップ「Trainium3」で毎秒400トークン以上を出力し、入力1ドル／出力3ドル（100万トークン当たり）で提供する。",
+      "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "date": "2026-12-03T10:17:23+09:00",
+      "dateLabel": "12/03 10:17",
+      "desc": "OpenAIは常時稼働エージェント機能「dots」を全ての「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
-      "date": "2026-12-02T08:43:53+09:00",
-      "dateLabel": "12/02 08:43",
-      "desc": "AWSは、AIエージェントが企業の定めたルールに従って動作するよう制御する新サービス「AWS Greenlight」をプレビュー公開した。数理論理を用いる自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする。自然言語でルールを記述でき、Salesforceなどが検証や導入を進めている。",
+      "title": "ゴムマリの専門業務AI-BPO、『ホワイトペーパー制作』を提供開始",
+      "link": "https://ascii.jp/elem/000/004/457/4457737/?rss",
+      "date": "2026-12-03T15:00:00+09:00",
+      "dateLabel": "12/03 15:00",
+      "desc": "ゴムマリの専門業務AI-BPO、『ホワイトペーパー制作』を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "OrcaRouter、Amazonのオープンウェイト推論モデル「Amazon Ergo 1.0」の提供を開始",
+      "link": "https://ascii.jp/elem/000/004/457/4457733/?rss",
+      "date": "2026-12-03T15:00:00+09:00",
+      "dateLabel": "12/03 15:00",
+      "desc": "OrcaRouter、Amazonのオープンウェイト推論モデル「Amazon Ergo 1.0」の提供を開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "【西日本200社AI検索調査】大阪・福岡・熊本・広島の中小企業62.0%がChatGPTで未出現",
+      "link": "https://ascii.jp/elem/000/004/457/4457739/?rss",
+      "date": "2026-12-03T14:51:11+09:00",
+      "dateLabel": "12/03 14:51",
+      "desc": "【西日本200社AI検索調査】大阪・福岡・熊本・広島の中小企業62.0%がChatGPTで未出現",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "AI生成のリアルな画像をInstagramが規制対象に、「AIラベル付けがないリアルなAIコンテンツ」はおすすめに表示されなくなる",
+      "link": "https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/",
+      "date": "2026-12-03T14:36:00+09:00",
+      "dateLabel": "12/03 14:36",
+      "desc": "現地時間の2026年12月2日、Instagramがプラットフォームに投稿されるAI生成コンテンツへのラベル付け方法をアップデートすると発表しました。InstagramはAIであることをラベル付けしていないリアルなAIコンテンツや、そのようなコンテンツを投稿するプロフィールを「おすすめ」に表示しないようにすると発表しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
+      "link": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
+      "date": "2026-12-03T14:30:00+09:00",
+      "dateLabel": "12/03 14:30",
+      "desc": "アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモデルに匹敵する調査能力を有しており、学習時の検索コストも大幅に削減されています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "date": "2026-12-03T13:06:27+09:00",
+      "dateLabel": "12/03 13:06",
+      "desc": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
+      "link": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+      "date": "2026-12-03T12:46:00+09:00",
+      "dateLabel": "12/03 12:46",
+      "desc": "Googleがリアルタイムでユーザーと会話できる音声会話AI「Gemini 4 Live」と、リアルタイムで音声を翻訳可能な通訳AI「Gemini 4 Live Translate」をリリースしました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "「Creo」と「Onshape」はどう進化する？ PTCが設計支援AI機能を拡充",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
+      "date": "2026-12-03T10:00:00+09:00",
+      "dateLabel": "12/03 10:00",
+      "desc": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
-      "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
-      "date": "2026-12-02T05:43:56+09:00",
-      "dateLabel": "12/02 05:43",
-      "desc": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAI...",
+      "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
+      "date": "2026-12-03T08:00:00+09:00",
+      "dateLabel": "12/03 08:00",
+      "desc": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI実装",
+      "score": 34
+    },
+    {
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "link": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "date": "2026-12-03T00:53:35+09:00",
+      "dateLabel": "12/03 00:53",
+      "desc": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...",
       "img": "",
       "src": "Publickey",
       "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
-      "link": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
-      "date": "2026-12-01T17:23:00+09:00",
-      "dateLabel": "12/01 17:23",
-      "desc": "フランスに拠点を置くAI開発企業のMistralが埋め込みモデル「Mistral Multimodal Embed(別名：Clipstral)」を2026年11月30日にリリースしました。無償で使えるオープンウェイトモデルとして公開されており、強力な検索システムなどを構築できます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "GoogleがFavorites(お気に入り)機能を発表、検索の優先ソースとDiscoverのフォローを統合＆Google Search ConsoleでAI検索経由のクリック数も確認可能に",
-      "link": "https://gigazine.net/news/20261202-google-search-favorite/",
-      "date": "2026-12-02T14:55:00+09:00",
-      "dateLabel": "12/02 14:55",
-      "desc": "GoogleがGoogle検索における新機能「Favorites(お気に入り)」を2026年12月1日に発表しました。ユーザーが好みのウェブサイトやクリエイターを登録することで、通常の検索結果やAIによる回答などで登録したサイトのコンテンツが表示されやすくなります。また、ウェブサイト運営者向けの分析ツール「Google Search Console」にも、A",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "手持ちのポケカはいくら？ メルカリ、写真で相場を調べられるAIサービスをベータ公開",
-      "link": "https://ascii.jp/elem/000/004/457/4457194/?rss",
-      "date": "2026-12-02T13:25:00+09:00",
-      "dateLabel": "12/02 13:25",
-      "desc": "メルカリは12月2日、新しいAIサービスを試せる「mercari0（メルカリゼロ）」を始動した。",
-      "img": "https://ascii.jp/img/2026/12/02/4559838/s/407752675bb59b49.png",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "NVIDIAのジェンスン・フアンCEOが中国のスパイとされるアリス・フアン氏に機密情報を提供していないと非公開の下院公聴会に出席し準備書面で証言",
-      "link": "https://gigazine.net/news/20261202-nvidia-jensen-huang-statement/",
-      "date": "2026-12-02T13:25:00+09:00",
-      "dateLabel": "12/02 13:25",
-      "desc": "NVIDIAのジェンスン・フアンCEOは、アメリカ当局が中国のスパイだと考えていたアリス・フアン氏との不倫が原因で、一度は同社のCEOを辞任せざるを得ない状況に追い込まれました。そんなフアンCEOが、非公開の下院公聴会に出席し準備書面で証言した全文が公開されています。 続きを読む...",
+      "title": "高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた",
+      "link": "https://gigazine.net/news/20261202-open-webui-multi-user/",
+      "date": "2026-12-02T22:25:00+09:00",
+      "dateLabel": "12/02 22:25",
+      "desc": "1回目の記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールしてローカルAIを使える環境を構築し、2回目の記事では外部のPCからもローカルAIを利用できるようにしました。今回はOpen WebUIにユーザーアカウントを追加し、1台のPCで動作しているAIモデルを複数人で同時に利用できるようにしてみます。 続き",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "爆速でAIモデルを動かす専用システム「Trainium3SR」をAmazonが発表、AIモデル「Ergo」で毎秒最大2200トークンの処理能力を実現",
-      "link": "https://gigazine.net/news/20261202-amazon-trainium-3sr/",
-      "date": "2026-12-02T13:22:00+09:00",
-      "dateLabel": "12/02 13:22",
-      "desc": "AmazonがAIの推論処理を高速化する新システム「Trainium3SR」を2026年12月1日に発表しました。既存のAI向けチップ「Trainium3」とSRAMをベースとした新開発のチップを組み合わせることで、同日に発表されたAIモデル「Ergo」の出力速度を最大毎秒2200トークンにまで高めています。また、次世代AI向けチップ「Trainium4」の",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "株式会社ヘイジョブ、株式会社UZUZと業務提携 ― AI面接「HR-LENS」の導入検討する企業に、若手人材の母集団形成・採用代行をご提案",
-      "link": "https://ascii.jp/elem/000/004/457/4457274/?rss",
-      "date": "2026-12-02T13:00:00+09:00",
-      "dateLabel": "12/02 13:00",
-      "desc": "株式会社ヘイジョブ、株式会社UZUZと業務提携 ― AI面接「HR-LENS」の導入検討する企業に、若手人材の母集団形成・採用代行をご提案",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
-      "date": "2026-12-02T12:45:00+09:00",
-      "dateLabel": "12/02 12:45",
-      "desc": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "date": "2026-12-02T16:56:09+09:00",
+      "dateLabel": "12/02 16:56",
+      "desc": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
-      "date": "2026-12-02T09:00:00+09:00",
-      "dateLabel": "12/02 09:00",
-      "desc": "AWSはAIワークスペース「AWS Quick」のアップデートを発表した。「AIエージェントとの共同編集」ができる「Quick Docs」といったオフィスツール群や7業界向け特化型カタログ、HPと連携したオフラインAI機能などを追加する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "NVIDIA GPU用のRust製Linuxカーネルドライバー「nvdriver」",
-      "link": "https://gigazine.net/news/20261202-nvdriver/",
-      "date": "2026-12-02T06:00:00+09:00",
-      "dateLabel": "12/02 06:00",
-      "desc": "「nvdriver」はNVIDIA製GPU向けにクリーンルームで開発されたオープンソースのLinuxカーネルドライバーです。NVIDIAのプロプライエタリなドライバーに代わる完全互換品として機能し、ユーザーが所有するNVIDIA製GPUを完全に制御することを目的としています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 34
     }
