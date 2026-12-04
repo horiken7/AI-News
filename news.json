@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T00:30:48.774419+09:00",
-  "generatedLabel": "2026/12/05 00:30",
+  "generatedAt": "2026-12-05T07:52:51.869975+09:00",
+  "generatedLabel": "2026/12/05 07:52",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 64,
@@ -74,17 +74,6 @@
       "score": 66
     },
     {
-      "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
-      "date": "2026-12-04T07:00:00+09:00",
-      "dateLabel": "12/04 07:00",
-      "desc": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 58
-    },
-    {
       "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
       "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
       "date": "2026-12-04T00:29:28+09:00",
@@ -129,6 +118,17 @@
       "score": 50
     },
     {
+      "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
+      "date": "2026-12-04T07:00:00+09:00",
+      "dateLabel": "12/04 07:00",
+      "desc": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
       "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
       "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
       "date": "2026-12-04T19:00:00+09:00",
@@ -162,15 +162,15 @@
       "score": 42
     },
     {
-      "title": "雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
-      "date": "2026-12-04T07:00:00+09:00",
-      "dateLabel": "12/04 07:00",
-      "desc": "2026年は「OpenAI Dots」「Claude Duet」「Meta Muse」など、秘書型のAIエージェントが相次いで登場したが、まだ業務には使えない場合が多いだろう。そこで注目したいのが開発用AIエージェントの「Claude Code」だ。開発用のAIに日常業務の処理を任せる方法を解説する。",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "date": "2026-12-05T07:00:00+09:00",
+      "dateLabel": "12/05 07:00",
+      "desc": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
+      "cat": "LLM/モデル",
+      "score": 34
     },
     {
       "title": "RTX 5070搭載で21万9800円、しかも17.3型の大画面！ レノボのゲーミングノートPC「LOQ」",
