@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T12:58:01.822366+09:00",
-  "generatedLabel": "2026/12/05 12:58",
+  "generatedAt": "2026-12-05T21:55:01.683424+09:00",
+  "generatedLabel": "2026/12/05 21:55",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 62,
+  "candidates": 64,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 4
+      "items": 7
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 18
+      "items": 17
     },
     {
       "source": "CNET Japan",
@@ -85,17 +85,6 @@
       "score": 58
     },
     {
-      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-      "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-      "date": "2026-12-04T19:30:00+09:00",
-      "dateLabel": "12/04 19:30",
-      "desc": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
       "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
       "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
       "date": "2026-12-04T07:00:00+09:00",
@@ -107,11 +96,11 @@
       "score": 50
     },
     {
-      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
-      "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
-      "date": "2026-12-04T19:00:00+09:00",
-      "dateLabel": "12/04 19:00",
-      "desc": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しま",
+      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+      "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
+      "date": "2026-12-04T19:30:00+09:00",
+      "dateLabel": "12/04 19:30",
+      "desc": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
@@ -129,14 +118,58 @@
       "score": 42
     },
     {
-      "title": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ",
-      "link": "https://ascii.jp/elem/000/004/457/4457026/?rss",
-      "date": "2026-12-05T10:00:00+09:00",
-      "dateLabel": "12/05 10:00",
-      "desc": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。",
-      "img": "https://ascii.jp/img/2026/12/02/4559725/s/c70a6f13ec8f3587.jpg",
+      "title": "ゲーミングPCではおなじみの水冷システムをタブレットにも！ REDMAGIC「Astra 2」が約7000円引き",
+      "link": "https://ascii.jp/elem/000/004/458/4458215/?rss",
+      "date": "2026-12-05T21:00:00+09:00",
+      "dateLabel": "12/05 21:00",
+      "desc": "REDMAGICのゲーミングタブレット「Astra 2」がAmazonのブラックフライデーセールの対象に。過去価格139,800円から5％オフの132,810円で販売中。Snapdragon 8 Elite Gen 5を搭載し、水冷システムなどを組み合わせた12層の冷却構造で、ゲーム中の熱による性能低下を抑える設計だ。",
+      "img": "https://ascii.jp/img/2026/12/05/4561023/s/a615cb877e2337f1.jpg",
       "src": "ASCII.jp",
-      "cat": "LLM/モデル",
+      "cat": "AI実装",
+      "score": 34
+    },
+    {
+      "title": "16型・RTX 5060搭載なのに、厚さ2cm未満、重さ2kg切り！ GIGABYTEのゲーミングノートPCが約8万5000円引き",
+      "link": "https://ascii.jp/elem/000/004/458/4458214/?rss",
+      "date": "2026-12-05T20:00:00+09:00",
+      "dateLabel": "12/05 20:00",
+      "desc": "GIGABYTEのゲーミングノートPC「AERO X16（1VH93JPC94AH）」がAmazonのブラックフライデーセールの対象に。過去価格340,000円から25％オフの254,800円で販売中。GeForce RTX 5060 Laptop GPUを搭載し、16型ディスプレーは2560×1600ドット、リフレッシュレート165Hzに対応する。持ち歩く",
+      "img": "https://ascii.jp/img/2026/12/05/4561020/s/5f3f516cedc05e46.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "SnapdragonでOKなら、32GBの900gアンダーのノートPCが20万円切り！ ASUS「Zenbook SORA」が買い",
+      "link": "https://ascii.jp/elem/000/004/458/4458261/?rss",
+      "date": "2026-12-05T17:20:00+09:00",
+      "dateLabel": "12/05 17:20",
+      "desc": "ASUSの900g切り14型モバイルノート「Zenbook SORA」がAmazonブラックフライデーで大幅割引中。CPUがSnapdragonではあるものの、32GBメモリー搭載で20万円切りの19万9800円です！",
+      "img": "https://ascii.jp/img/2026/12/05/4561119/s/3c16555074a52414.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 34
+    },
+    {
+      "title": "ORICO 最大110TB対応5ベイHDD/SSDケースを発表-8種RAIDモード・150W内蔵電源・USB 3.0 230MB/s転送・アルミ＋80mm静音ファン冷却で大容量ワークステーションを構築",
+      "link": "https://ascii.jp/elem/000/004/458/4458264/?rss",
+      "date": "2026-12-05T16:55:22+09:00",
+      "dateLabel": "12/05 16:55",
+      "desc": "ORICO 最大110TB対応5ベイHDD/SSDケースを発表-8種RAIDモード・150W内蔵電源・USB 3.0 230MB/s転送・アルミ＋80mm静音ファン冷却で大容量ワークステーションを構築",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "そろそろ決断のタイミング!? CORSAIRのDDR5-6000 32GB（16GB×2）が約6万7000円は今だとお買い得",
+      "link": "https://ascii.jp/elem/000/004/458/4458255/?rss",
+      "date": "2026-12-05T16:35:00+09:00",
+      "dateLabel": "12/05 16:35",
+      "desc": "AIデータセンターの需要が一段落して、メモリー価格の下落を待っている人は多いはず。でも、それが2年以内に起きるか、起きたところで今より大幅に価格が下がるか……正直わからないんですよね。というわけで、そろそろDDR5メモリー購入の決断するタイミングかも。",
+      "img": "https://ascii.jp/img/2026/12/05/4561106/s/798e8b41bb693132.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -151,124 +184,14 @@
       "score": 34
     },
     {
-      "title": "RTX 5070搭載で21万9800円、しかも17.3型の大画面！ レノボのゲーミングノートPC「LOQ」",
-      "link": "https://ascii.jp/elem/000/004/457/4457643/?rss",
-      "date": "2026-12-04T22:50:00+09:00",
-      "dateLabel": "12/04 22:50",
-      "desc": "レノボのゲーミングノートPC「LOQ 17IRX10（83JH00EWJP）」がAmazonのブラックフライデーセールの対象に。過去価格248,000円から11％オフの219,800円で販売中。GeForce RTX 5070 Laptop GPUを搭載し、17.3型の大画面はリフレッシュレート165Hzにも対応する。ノートPCだけでゲームを楽しむなら、17",
-      "img": "https://ascii.jp/img/2026/12/03/4560324/s/bc244f893672f9f8.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」",
-      "link": "https://gigazine.net/news/20261204-artexpot-honeypots/",
-      "date": "2026-12-04T21:32:00+09:00",
-      "dateLabel": "12/04 21:32",
-      "desc": "サイバーセキュリティ企業のNebuSecが、自律的にハッキングを行うAIエージェントを逆にハッキングするハニーポット「ArtexPot」を2026年11月28日に公開しました。NebuSecが実施した初期実験では、約92％のケースでAIエージェントの実行環境を乗っ取ることに成功しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-      "date": "2026-12-04T16:36:58+09:00",
-      "dateLabel": "12/04 16:36",
-      "desc": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める",
-      "link": "https://gigazine.net/news/20261204-google-parents-lawsuit/",
-      "date": "2026-12-04T15:55:00+09:00",
-      "dateLabel": "12/04 15:55",
-      "desc": "テキサス州の保護者グループが、Googleが有害なAIを生徒に強制的に使わせていると主張して、Googleに対し集団訴訟を起こしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
-      "link": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
-      "date": "2026-12-04T15:30:00+09:00",
-      "dateLabel": "12/04 15:30",
-      "desc": "AIモデルの性能評価を行う独立機関のArtificial Analysisが、複数のAIモデルを用途に応じて使い分けるためのオープンソースのAIルーティングシステム「Tokedex」を発表しました。TokedexではArtificial Analysisが蓄積してきたAIモデルの性能や応答速度、利用料金などのデータを基に、条件に合ったAIモデルを自動で選択す",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-      "date": "2026-12-04T15:00:00+09:00",
-      "dateLabel": "12/04 15:00",
-      "desc": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表",
-      "link": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
-      "date": "2026-12-04T14:53:00+09:00",
-      "dateLabel": "12/04 14:53",
-      "desc": "EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です。そんなOpenEuroLLMが、初のオープンモデルとなる「Prelude 9B」を発表しました。 続きを読む...",
+      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
+      "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
+      "date": "2026-12-04T19:00:00+09:00",
+      "dateLabel": "12/04 19:00",
+      "desc": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しま",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "NVIDIA製半導体の中国への不正輸出に関する調査をラトニック商務長官らが妨害していたと商務省捜査官が内部告発",
-      "link": "https://gigazine.net/news/20261204-lutnick-interfered-nvidia-case/",
-      "date": "2026-12-04T14:50:00+09:00",
-      "dateLabel": "12/04 14:50",
-      "desc": "NVIDIA製半導体が中国に不正に輸出されている問題について、商務省・産業安全保障局(BIS)の捜査官から、調査は行っていたもののハワード・ラトニック商務長官やジェフリー・ケスラー副長官による妨害があったという旨の内部告発が行われています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "OpenAIがAIの安全性測定方法を解説",
-      "link": "https://gigazine.net/news/20261204-measure-alignment/",
-      "date": "2026-12-04T14:30:00+09:00",
-      "dateLabel": "12/04 14:30",
-      "desc": "AIの振る舞いや目標を、人間の意図や安全性に沿うように調整することを「アライメント」と呼びます。このアライメントについて、OpenAIが社内で実施しているアライメントの効果の測定方法を解説しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
-      "link": "https://gigazine.net/news/20261204-flux-3-1-image/",
-      "date": "2026-12-04T14:05:00+09:00",
-      "dateLabel": "12/04 14:05",
-      "desc": "AI開発企業のBlack Forest Labsが画像生成AI「FLUX 3.1 Image」を現地時間の2026年12月3日にリリースしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "生成AI/マルチモーダル",
-      "score": 34
-    },
-    {
-      "title": "NVIDIAの顧問弁護士が「アリス・フアンはNVIDIAでの職を求めてきた」と証言",
-      "link": "https://gigazine.net/news/20261204-alice-huang-job-hunting-nvidia/",
-      "date": "2026-12-04T13:00:00+09:00",
-      "dateLabel": "12/04 13:00",
-      "desc": "NVIDIAのジェンスン・フアンCEOの不倫相手で、中国への違法な半導体輸出に関わった疑いがかけられているアリス・フアン氏について、NVIDIAの法務顧問が新たに「アリス・フアン氏から入社の希望があった」と証言したことが分かりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -281,6 +204,83 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
+    },
+    {
+      "title": "「無視してはならない」――Cloudflare CEOが警鐘 OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/",
+      "date": "2026-12-04T08:00:00+09:00",
+      "dateLabel": "12/04 08:00",
+      "desc": "OpenAIやAnthropic、Googleなど米テック大手8社は、ポスト量子暗号への早期移行を促す米政府の指針を支持する共同声明を発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
+      "date": "2026-12-04T07:00:00+09:00",
+      "dateLabel": "12/04 07:00",
+      "desc": "2026年は「OpenAI Dots」「Claude Duet」「Meta Muse」など、秘書型のAIエージェントが相次いで登場したが、まだ業務には使えない場合が多いだろう。そこで注目したいのが開発用AIエージェントの「Claude Code」だ。開発用のAIに日常業務の処理を任せる方法を解説する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "date": "2026-12-03T17:44:05+09:00",
+      "dateLabel": "12/03 17:44",
+      "desc": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "date": "2026-12-02T05:43:56+09:00",
+      "dateLabel": "12/02 05:43",
+      "desc": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AIエージェント/業務",
+      "score": 28
+    },
+    {
+      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "link": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+      "date": "2026-12-05T18:33:00+09:00",
+      "dateLabel": "12/05 18:33",
+      "desc": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "会議が終わったあとの仕事はAIにお任せ！ 議事録からメール作成までこなせる「Plaud Note Pro Flow Edition」が20％オフ",
+      "link": "https://ascii.jp/elem/000/004/458/4458249/?rss",
+      "date": "2026-12-05T18:00:00+09:00",
+      "dateLabel": "12/05 18:00",
+      "desc": "文字起こしや議事録作成に加え、メールやレポートの作成にもAIを活用できる「Plaud Note Pro Flow Edition」が20％オフに。ウェアラブル型の「Plaud NotePin S」もお買い得です。",
+      "img": "https://ascii.jp/img/2026/11/25/4556677/s/533bf1bc14bff2da.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "RTX 5070でメモリ16GBか、RTX 5060でメモリ24GBか。どちらも21万9800円のレノボ「LOQ」",
+      "link": "https://ascii.jp/elem/000/004/458/4458097/?rss",
+      "date": "2026-12-05T17:00:00+09:00",
+      "dateLabel": "12/05 17:00",
+      "desc": "レノボのゲーミングノートPC「LOQ」2モデルがAmazonのブラックフライデーセールの対象に。RTX 5070搭載モデルは過去価格248,000円から11％オフ、RTX 5060搭載モデルは参考価格338,800円から35％オフとなり、どちらも219,800円で販売中。前者は17.3型の大画面に16GBメモリ・512GB SSD、後者は15.3型の画面に2",
+      "img": "https://ascii.jp/img/2026/12/04/4560774/s/9b0823e745d49c08.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 26
     }
   ]
 }
