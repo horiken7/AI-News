@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T21:55:01.683424+09:00",
-  "generatedLabel": "2026/12/05 21:55",
+  "generatedAt": "2026-12-06T06:01:42.731827+09:00",
+  "generatedLabel": "2026/12/06 06:01",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 64,
@@ -62,6 +62,17 @@
     }
   ],
   "articles": [
+    {
+      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+      "link": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+      "date": "2026-12-06T05:00:00+09:00",
+      "dateLabel": "12/06 05:00",
+      "desc": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 58
+    },
     {
       "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
       "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
@@ -269,17 +280,6 @@
       "img": "https://ascii.jp/img/2026/11/25/4556677/s/533bf1bc14bff2da.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "RTX 5070でメモリ16GBか、RTX 5060でメモリ24GBか。どちらも21万9800円のレノボ「LOQ」",
-      "link": "https://ascii.jp/elem/000/004/458/4458097/?rss",
-      "date": "2026-12-05T17:00:00+09:00",
-      "dateLabel": "12/05 17:00",
-      "desc": "レノボのゲーミングノートPC「LOQ」2モデルがAmazonのブラックフライデーセールの対象に。RTX 5070搭載モデルは過去価格248,000円から11％オフ、RTX 5060搭載モデルは参考価格338,800円から35％オフとなり、どちらも219,800円で販売中。前者は17.3型の大画面に16GBメモリ・512GB SSD、後者は15.3型の画面に2",
-      "img": "https://ascii.jp/img/2026/12/04/4560774/s/9b0823e745d49c08.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
       "score": 26
     }
   ]
