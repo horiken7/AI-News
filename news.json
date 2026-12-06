@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T11:52:25.462107+09:00",
-  "generatedLabel": "2026/12/06 11:52",
+  "generatedAt": "2026-12-06T20:08:53.694970+09:00",
+  "generatedLabel": "2026/12/06 20:08",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 13
     },
     {
       "source": "CNET Japan",
@@ -118,6 +118,17 @@
       "score": 50
     },
     {
+      "title": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27.8%）【2026年11月調査】",
+      "link": "https://ascii.jp/elem/000/004/458/4458292/?rss",
+      "date": "2026-12-06T12:00:00+09:00",
+      "dateLabel": "12/06 12:00",
+      "desc": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27.8%）【2026年11月調査】",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
       "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
       "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
       "date": "2026-12-04T19:30:00+09:00",
@@ -140,36 +151,47 @@
       "score": 42
     },
     {
-      "title": "ゲーミングPCではおなじみの水冷システムをタブレットにも！ REDMAGIC「Astra 2」が約7000円引き",
-      "link": "https://ascii.jp/elem/000/004/458/4458215/?rss",
-      "date": "2026-12-05T21:00:00+09:00",
-      "dateLabel": "12/05 21:00",
-      "desc": "REDMAGICのゲーミングタブレット「Astra 2」がAmazonのブラックフライデーセールの対象に。過去価格139,800円から5％オフの132,810円で販売中。Snapdragon 8 Elite Gen 5を搭載し、水冷システムなどを組み合わせた12層の冷却構造で、ゲーム中の熱による性能低下を抑える設計だ。",
-      "img": "https://ascii.jp/img/2026/12/05/4561023/s/a615cb877e2337f1.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
+      "title": "1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳",
+      "link": "https://gigazine.net/news/20261206-lyra-326m/",
+      "date": "2026-12-06T18:56:00+09:00",
+      "dateLabel": "12/06 18:56",
+      "desc": "NVIDIAのGeForce RTX 3060Tiを1個だけ使って学習した言語モデル「Lyra-326M」が公開されました。開発者のLuka氏はセルビア在住の14歳とのことです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "16型・RTX 5060搭載なのに、厚さ2cm未満、重さ2kg切り！ GIGABYTEのゲーミングノートPCが約8万5000円引き",
-      "link": "https://ascii.jp/elem/000/004/458/4458214/?rss",
-      "date": "2026-12-05T20:00:00+09:00",
-      "dateLabel": "12/05 20:00",
-      "desc": "GIGABYTEのゲーミングノートPC「AERO X16（1VH93JPC94AH）」がAmazonのブラックフライデーセールの対象に。過去価格340,000円から25％オフの254,800円で販売中。GeForce RTX 5060 Laptop GPUを搭載し、16型ディスプレーは2560×1600ドット、リフレッシュレート165Hzに対応する。持ち歩く",
-      "img": "https://ascii.jp/img/2026/12/05/4561020/s/5f3f516cedc05e46.jpg",
+      "title": "RTX 5070にメモリ24GB、SSDも1TB！ レノボのゲーミングノートPC「LOQ」が25万円切り",
+      "link": "https://ascii.jp/elem/000/004/458/4458245/?rss",
+      "date": "2026-12-06T18:00:00+09:00",
+      "dateLabel": "12/06 18:00",
+      "desc": "レノボのゲーミングノートPC「LOQ 15AHP11（83TN00GRJP）」がAmazonのブラックフライデーセールの対象に。参考価格349,800円から29％オフの249,280円で販売中。GeForce RTX 5070 Laptop GPUに加え、24GBメモリと1TB SSDを搭載するモデルだ。",
+      "img": "https://ascii.jp/img/2026/12/05/4561079/s/b537882dcfb722c5.jpg",
       "src": "ASCII.jp",
       "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "SnapdragonでOKなら、32GBの900gアンダーのノートPCが20万円切り！ ASUS「Zenbook SORA」が買い",
-      "link": "https://ascii.jp/elem/000/004/458/4458261/?rss",
-      "date": "2026-12-05T17:20:00+09:00",
-      "dateLabel": "12/05 17:20",
-      "desc": "ASUSの900g切り14型モバイルノート「Zenbook SORA」がAmazonブラックフライデーで大幅割引中。CPUがSnapdragonではあるものの、32GBメモリー搭載で20万円切りの19万9800円です！",
-      "img": "https://ascii.jp/img/2026/12/05/4561119/s/3c16555074a52414.jpg",
+      "title": "16万円台でRTX 50シリーズ搭載という超コスパのゲーミングノート発見！【ブラックフライデーセール】",
+      "link": "https://ascii.jp/elem/000/004/458/4458272/?rss",
+      "date": "2026-12-06T17:00:00+09:00",
+      "dateLabel": "12/06 17:00",
+      "desc": "MSIのゲーミングノートPC「MSI Cyborg 15 C13W」がブラックフライデーセール対象。現在、参考価格19万9800円のところ、15％オフの16万9800円で販売中。GPUにRTX5050を搭載するAmazon限定モデル仕様。",
+      "img": "https://ascii.jp/img/2026/12/06/4561140/s/eec51522f3a2fe8a.png",
       "src": "ASCII.jp",
-      "cat": "生成AI/マルチモーダル",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "話すだけで、絵コンテが完成。声・テキスト・動画からAIで絵コンテを作るアプリ「MetAI Ekonte」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/458/4458295/?rss",
+      "date": "2026-12-06T11:40:00+09:00",
+      "dateLabel": "12/06 11:40",
+      "desc": "話すだけで、絵コンテが完成。声・テキスト・動画からAIで絵コンテを作るアプリ「MetAI Ekonte」を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
       "score": 34
     },
     {
@@ -206,17 +228,6 @@
       "score": 34
     },
     {
-      "title": "雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
-      "date": "2026-12-04T07:00:00+09:00",
-      "dateLabel": "12/04 07:00",
-      "desc": "2026年は「OpenAI Dots」「Claude Duet」「Meta Muse」など、秘書型のAIエージェントが相次いで登場したが、まだ業務には使えない場合が多いだろう。そこで注目したいのが開発用AIエージェントの「Claude Code」だ。開発用のAIに日常業務の処理を任せる方法を解説する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
       "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
       "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
       "date": "2026-12-02T05:43:56+09:00",
@@ -228,6 +239,39 @@
       "score": 28
     },
     {
+      "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
+      "link": "https://gigazine.net/news/20261206-anything-frontend-art-direction/",
+      "date": "2026-12-06T18:00:00+09:00",
+      "dateLabel": "12/06 18:00",
+      "desc": "AIコーディングエージェントにウェブページの制作を任せると、配置は整っていても配色・書体・枠線が毎回似たような仕上がりになりがちです。そこで247作品の調査データと単体HTMLの映画祭作例を収録し、題材の主役や利用目的から配色・書体・余白・構図を決められる無料の日本語フロントエンドデザインスキル「Anything Frontend Art Direction",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "date": "2026-12-06T15:38:32+09:00",
+      "dateLabel": "12/06 15:38",
+      "desc": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
+      "link": "https://ascii.jp/elem/000/004/458/4458293/?rss",
+      "date": "2026-12-06T12:00:00+09:00",
+      "dateLabel": "12/06 12:00",
+      "desc": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 26
+    },
+    {
       "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
       "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
       "date": "2026-12-06T09:00:00+09:00",
@@ -236,50 +280,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
-      "link": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
-      "date": "2026-12-05T18:33:00+09:00",
-      "dateLabel": "12/05 18:33",
-      "desc": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "会議が終わったあとの仕事はAIにお任せ！ 議事録からメール作成までこなせる「Plaud Note Pro Flow Edition」が20％オフ",
-      "link": "https://ascii.jp/elem/000/004/458/4458249/?rss",
-      "date": "2026-12-05T18:00:00+09:00",
-      "dateLabel": "12/05 18:00",
-      "desc": "文字起こしや議事録作成に加え、メールやレポートの作成にもAIを活用できる「Plaud Note Pro Flow Edition」が20％オフに。ウェアラブル型の「Plaud NotePin S」もお買い得です。",
-      "img": "https://ascii.jp/img/2026/11/25/4556677/s/533bf1bc14bff2da.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "RTX 5070でメモリ16GBか、RTX 5060でメモリ24GBか。どちらも21万9800円のレノボ「LOQ」",
-      "link": "https://ascii.jp/elem/000/004/458/4458097/?rss",
-      "date": "2026-12-05T17:00:00+09:00",
-      "dateLabel": "12/05 17:00",
-      "desc": "レノボのゲーミングノートPC「LOQ」2モデルがAmazonのブラックフライデーセールの対象に。RTX 5070搭載モデルは過去価格248,000円から11％オフ、RTX 5060搭載モデルは参考価格338,800円から35％オフとなり、どちらも219,800円で販売中。前者は17.3型の大画面に16GBメモリ・512GB SSD、後者は15.3型の画面に2",
-      "img": "https://ascii.jp/img/2026/12/04/4560774/s/9b0823e745d49c08.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-      "date": "2026-12-05T07:00:00+09:00",
-      "dateLabel": "12/05 07:00",
-      "desc": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
       "score": 26
     }
   ]
