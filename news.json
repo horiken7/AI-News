@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T20:08:53.694970+09:00",
-  "generatedLabel": "2026/12/06 20:08",
+  "generatedAt": "2026-12-07T04:39:36.379676+09:00",
+  "generatedLabel": "2026/12/07 04:39",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 58,
+  "candidates": 56,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 5
+      "items": 4
     },
     {
       "source": "PC Watch",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 10
+      "items": 9
     },
     {
       "source": "AINOW",
@@ -93,7 +93,7 @@
       "img": "",
       "src": "Publickey",
       "cat": "半導体/GPU",
-      "score": 58
+      "score": 52
     },
     {
       "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
@@ -118,17 +118,6 @@
       "score": 50
     },
     {
-      "title": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27.8%）【2026年11月調査】",
-      "link": "https://ascii.jp/elem/000/004/458/4458292/?rss",
-      "date": "2026-12-06T12:00:00+09:00",
-      "dateLabel": "12/06 12:00",
-      "desc": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27.8%）【2026年11月調査】",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
       "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
       "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
       "date": "2026-12-04T19:30:00+09:00",
@@ -149,6 +138,17 @@
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 42
+    },
+    {
+      "title": "やっぱり次のPCもSurfaceかな。第12世代のSurface Proがキーボード込みで約5万8000円引き",
+      "link": "https://ascii.jp/elem/000/004/458/4458246/?rss",
+      "date": "2026-12-06T20:30:00+09:00",
+      "dateLabel": "12/06 20:30",
+      "desc": "マイクロソフトの「Surface Pro（第12世代）」とキーボードの公式ストア限定セットがAmazonのブラックフライデーセールの対象に。参考価格321,200円から18％オフの262,976円で販売中。Snapdragon X2 Plusを搭載したCopilot+ PCで、独自のキックスタンドと着脱式キーボードにより、ノートPCとしてもタブレットとしても",
+      "img": "https://ascii.jp/img/2026/12/05/4561094/s/456e23d85726c85a.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
     },
     {
       "title": "1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳",
@@ -181,17 +181,6 @@
       "img": "https://ascii.jp/img/2026/12/06/4561140/s/eec51522f3a2fe8a.png",
       "src": "ASCII.jp",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "話すだけで、絵コンテが完成。声・テキスト・動画からAIで絵コンテを作るアプリ「MetAI Ekonte」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/458/4458295/?rss",
-      "date": "2026-12-06T11:40:00+09:00",
-      "dateLabel": "12/06 11:40",
-      "desc": "話すだけで、絵コンテが完成。声・テキスト・動画からAIで絵コンテを作るアプリ「MetAI Ekonte」を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -239,6 +228,28 @@
       "score": 28
     },
     {
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "link": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "date": "2026-12-07T00:58:21+09:00",
+      "dateLabel": "12/07 00:58",
+      "desc": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "3万円の差はやっぱり大きい。ブラックフライデーセール終盤、M5搭載MacBook Airが20万円切り",
+      "link": "https://ascii.jp/elem/000/004/458/4458250/?rss",
+      "date": "2026-12-06T21:30:00+09:00",
+      "dateLabel": "12/06 21:30",
+      "desc": "Appleの13インチノートPC「MacBook Air（M5）」がAmazonの厳選目玉商品に。参考価格224,800円から13％オフの194,800円で販売中。M5チップを搭載し、16GBのユニファイドメモリと512GBのSSDを備える。ブラックフライデーセールも12月7日(月)23時59分で終了となるだけに、この3万円引きは見逃せない。",
+      "img": "https://ascii.jp/img/2026/12/05/4561099/s/a847889e0d30dd8c.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
       "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
       "link": "https://gigazine.net/news/20261206-anything-frontend-art-direction/",
       "date": "2026-12-06T18:00:00+09:00",
@@ -258,17 +269,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
-      "link": "https://ascii.jp/elem/000/004/458/4458293/?rss",
-      "date": "2026-12-06T12:00:00+09:00",
-      "dateLabel": "12/06 12:00",
-      "desc": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "生成AI/マルチモーダル",
       "score": 26
     },
     {
