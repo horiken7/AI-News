@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T06:01:42.731827+09:00",
-  "generatedLabel": "2026/12/06 06:01",
+  "generatedAt": "2026-12-06T11:52:25.462107+09:00",
+  "generatedLabel": "2026/12/06 11:52",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 64,
+  "candidates": 60,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 7
+      "items": 5
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 17
+      "items": 15
     },
     {
       "source": "CNET Japan",
@@ -94,6 +94,17 @@
       "src": "Publickey",
       "cat": "半導体/GPU",
       "score": 58
+    },
+    {
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "date": "2026-12-06T07:42:25+09:00",
+      "dateLabel": "12/06 07:42",
+      "desc": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 50
     },
     {
       "title": "ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？",
@@ -162,39 +173,6 @@
       "score": 34
     },
     {
-      "title": "ORICO 最大110TB対応5ベイHDD/SSDケースを発表-8種RAIDモード・150W内蔵電源・USB 3.0 230MB/s転送・アルミ＋80mm静音ファン冷却で大容量ワークステーションを構築",
-      "link": "https://ascii.jp/elem/000/004/458/4458264/?rss",
-      "date": "2026-12-05T16:55:22+09:00",
-      "dateLabel": "12/05 16:55",
-      "desc": "ORICO 最大110TB対応5ベイHDD/SSDケースを発表-8種RAIDモード・150W内蔵電源・USB 3.0 230MB/s転送・アルミ＋80mm静音ファン冷却で大容量ワークステーションを構築",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "そろそろ決断のタイミング!? CORSAIRのDDR5-6000 32GB（16GB×2）が約6万7000円は今だとお買い得",
-      "link": "https://ascii.jp/elem/000/004/458/4458255/?rss",
-      "date": "2026-12-05T16:35:00+09:00",
-      "dateLabel": "12/05 16:35",
-      "desc": "AIデータセンターの需要が一段落して、メモリー価格の下落を待っている人は多いはず。でも、それが2年以内に起きるか、起きたところで今より大幅に価格が下がるか……正直わからないんですよね。というわけで、そろそろDDR5メモリー購入の決断するタイミングかも。",
-      "img": "https://ascii.jp/img/2026/12/05/4561106/s/798e8b41bb693132.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-      "date": "2026-12-05T07:00:00+09:00",
-      "dateLabel": "12/05 07:00",
-      "desc": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
       "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
       "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
       "date": "2026-12-04T19:00:00+09:00",
@@ -239,17 +217,6 @@
       "score": 34
     },
     {
-      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-      "date": "2026-12-03T17:44:05+09:00",
-      "dateLabel": "12/03 17:44",
-      "desc": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
       "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
       "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
       "date": "2026-12-02T05:43:56+09:00",
@@ -259,6 +226,17 @@
       "src": "Publickey",
       "cat": "AIエージェント/業務",
       "score": 28
+    },
+    {
+      "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+      "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+      "date": "2026-12-06T09:00:00+09:00",
+      "dateLabel": "12/06 09:00",
+      "desc": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
     },
     {
       "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
@@ -280,6 +258,28 @@
       "img": "https://ascii.jp/img/2026/11/25/4556677/s/533bf1bc14bff2da.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "RTX 5070でメモリ16GBか、RTX 5060でメモリ24GBか。どちらも21万9800円のレノボ「LOQ」",
+      "link": "https://ascii.jp/elem/000/004/458/4458097/?rss",
+      "date": "2026-12-05T17:00:00+09:00",
+      "dateLabel": "12/05 17:00",
+      "desc": "レノボのゲーミングノートPC「LOQ」2モデルがAmazonのブラックフライデーセールの対象に。RTX 5070搭載モデルは過去価格248,000円から11％オフ、RTX 5060搭載モデルは参考価格338,800円から35％オフとなり、どちらも219,800円で販売中。前者は17.3型の大画面に16GBメモリ・512GB SSD、後者は15.3型の画面に2",
+      "img": "https://ascii.jp/img/2026/12/04/4560774/s/9b0823e745d49c08.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "date": "2026-12-05T07:00:00+09:00",
+      "dateLabel": "12/05 07:00",
+      "desc": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
       "score": 26
     }
   ]
