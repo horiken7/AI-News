@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T10:35:51.676535+09:00",
-  "generatedLabel": "2026/12/07 10:35",
+  "generatedAt": "2026-12-07T19:43:53.839356+09:00",
+  "generatedLabel": "2026/12/07 19:43",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 63,
+  "candidates": 55,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 20
+      "items": 19
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 12
+      "items": 5
     },
     {
       "source": "PC Watch",
@@ -74,14 +74,25 @@
       "score": 52
     },
     {
-      "title": "約1.3LでローカルLLMを運用！ MSI、最大128GBメモリー搭載AI PC「EdgeMesa N AI+」発売へ",
-      "link": "https://ascii.jp/elem/000/004/458/4458336/?rss",
-      "date": "2026-12-07T10:00:00+09:00",
-      "dateLabel": "12/07 10:00",
-      "desc": "MSIはNVIDIA RTX Spark搭載の小型AI PC「EdgeMesa N AI+」2モデルを12月11日に発売。最大128GBのユニファイドメモリーと4TB SSDを備え、ローカルLLMやAIエージェント運用に対応する。約1.3Lの筐体にWindows 11 Proを搭載し、画像生成や動画編集、最大4画面出力にも対応。",
-      "img": "https://ascii.jp/img/2026/12/07/4561648/s/1fefbcc2115c47c3.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
+      "title": "NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中",
+      "link": "https://gigazine.net/news/20261207-nsa-ai-cryptography/",
+      "date": "2026-12-07T13:20:00+09:00",
+      "dateLabel": "12/07 13:20",
+      "desc": "AIを使った研究によって、インターネットの安全性を支える既存の暗号技術に弱点が発見されています。こうした研究成果が悪用されることを懸念するアメリカ国家安全保障局(NSA)が、AI企業に暗号研究の一時停止を要請し、研究活動に対する規制も検討していると報じられました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 50
+    },
+    {
+      "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘",
+      "link": "https://gigazine.net/news/20261207-anthropic-perplexity-pretraining-loss/",
+      "date": "2026-12-07T11:55:00+09:00",
+      "dateLabel": "12/07 11:55",
+      "desc": "OpenAIは業界全体のAI開発速度を制御するための指標として「パープレキシティ」を提案しており、他社にもパープレキシティの公開を求めています。新たにAnthropicがClaude 1から未公開モデルに至るまでのパープレキシティの推移を2026年12月4日に公開しました。同時に、パープレキシティを指標として用いることの問題点も指摘しています。 続きを読む.",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
       "score": 50
     },
     {
@@ -96,15 +107,15 @@
       "score": 50
     },
     {
-      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
-      "link": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
-      "date": "2026-12-06T05:00:00+09:00",
-      "dateLabel": "12/06 05:00",
-      "desc": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強",
+      "title": "日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保",
+      "link": "https://gigazine.net/news/20261207-airtrunk-invest-3t-yen-japan/",
+      "date": "2026-12-07T12:51:00+09:00",
+      "dateLabel": "12/07 12:51",
+      "desc": "アジア太平洋・中東地域向けにデータセンターを提供するAirTrunkが、日本国内の新たなデータセンター開発に約200億ドル(約3兆円)を投資する計画を発表しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
+      "cat": "半導体/GPU",
+      "score": 42
     },
     {
       "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
@@ -129,110 +140,55 @@
       "score": 42
     },
     {
-      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-      "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-      "date": "2026-12-04T19:30:00+09:00",
-      "dateLabel": "12/04 19:30",
-      "desc": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-      "date": "2026-12-04T10:47:40+09:00",
-      "dateLabel": "12/04 10:47",
-      "desc": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "ASRock製AIO水冷CPUクーラーがLGA1954に対応！ LGA1700・LGA1851環境からの移行を支援",
-      "link": "https://ascii.jp/elem/000/004/458/4458333/?rss",
-      "date": "2026-12-07T09:15:00+09:00",
-      "dateLabel": "12/07 09:15",
-      "desc": "ASRockは、AIO水冷CPUクーラーの次世代インテルLGA1954ソケットへの完全対応を発表。Taichi、Phantom Gaming、Steel Legend、Challenger、Pro、Rockなどが対象となる。LGA1700・LGA1851環境から移行する際も、使用中の対応クーラーを引き続き利用できる。",
-      "img": "https://ascii.jp/img/2026/12/07/4561635/s/8089b50f8041b8b8.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AI動画は「ガチャ」から演出へ 2人のクリエイターに学ぶ最新制作術",
-      "link": "https://ascii.jp/elem/000/004/458/4458325/?rss",
-      "date": "2026-12-07T07:00:00+09:00",
-      "dateLabel": "12/07 07:00",
-      "desc": "AI映像クリエイターの松丸彗吾さんとNOBUさんによる、プリビズを活用した対照的な制作手法を紹介。作品の完成度を高める手法と、制作を自動化してシリーズ展開を目指す手法を比較する。",
-      "img": "https://ascii.jp/img/2026/12/07/4561603/s/612fdf92d7c8694a.png",
+      "title": "AI機能も充実したレノボの14型ノートPCが48％オフ……48％オフゥ!?",
+      "link": "https://ascii.jp/elem/000/004/458/4458492/?rss",
+      "date": "2026-12-07T19:00:00+09:00",
+      "dateLabel": "12/07 19:00",
+      "desc": "レノボの14型ノートPC「ThinkPad E14 Gen 7 ILL」が48％オフ。Core Ultra 5やCopilot+ PCに対応し、AI機能や豊富なインターフェースを備えるビジネス向けモデルです。",
+      "img": "https://ascii.jp/img/2026/12/07/4561816/s/9de8861430b5bd31.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
       "score": 34
     },
     {
-      "title": "アップルのAIが親の目や耳に 楽しくも大変な子育てを支えてほしい",
-      "link": "https://ascii.jp/elem/000/004/457/4457930/?rss",
-      "date": "2026-12-07T07:00:00+09:00",
-      "dateLabel": "12/07 07:00",
-      "desc": "アップルは国際障がい者デーに合わせて新作フィルム「All Day Long」を公開した。",
-      "img": "https://ascii.jp/img/2026/12/07/4561622/s/e6165f9615d2829c.jpg",
+      "title": "ブラックフライデーもいよいよ最終日。RTX 5060搭載のMSIゲーミングノートPCがまだ18万4800円で買える！",
+      "link": "https://ascii.jp/elem/000/004/458/4458390/?rss",
+      "date": "2026-12-07T18:00:00+09:00",
+      "dateLabel": "12/07 18:00",
+      "desc": "MSIのゲーミングノートPC「Cyborg 15（B13WFKG-1172JP）」がAmazonのブラックフライデーセールの対象に。参考価格222,800円から17％オフの184,800円で販売中。GeForce RTX 5060 Laptop GPUを搭載し、15.6型ディスプレーはリフレッシュレート144Hzに対応する。ブラックフライデーセールも12月7",
+      "img": "https://ascii.jp/img/2026/12/07/4561722/s/b7b939a499366b77.jpg",
       "src": "ASCII.jp",
-      "cat": "AI全般",
+      "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "オムロン デジタルと協業、製造業の現場データとAIでスマートファクトリー化",
-      "link": "https://ascii.jp/elem/000/004/457/4457792/?rss",
-      "date": "2026-12-07T07:00:00+09:00",
-      "dateLabel": "12/07 07:00",
-      "desc": "株式会社Smart Craftとオムロン デジタル株式会社は11月30日、製造業のスマートファクトリー化に向けた協業を11月に開始したと発表した。第一弾としてオムロン デジタル株式会社がクラウド製造実行システム（MES）「Smart Craft」の販売と、導入から運用定着・データ活用までの一貫した支援に乗り出す。",
-      "img": "https://ascii.jp/img/2026/12/03/4560549/s/323dee77f60680a1.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 34
-    },
-    {
-      "title": "やっぱり次のPCもSurfaceかな。第12世代のSurface Proがキーボード込みで約5万8000円引き",
-      "link": "https://ascii.jp/elem/000/004/458/4458246/?rss",
-      "date": "2026-12-06T20:30:00+09:00",
-      "dateLabel": "12/06 20:30",
-      "desc": "マイクロソフトの「Surface Pro（第12世代）」とキーボードの公式ストア限定セットがAmazonのブラックフライデーセールの対象に。参考価格321,200円から18％オフの262,976円で販売中。Snapdragon X2 Plusを搭載したCopilot+ PCで、独自のキックスタンドと着脱式キーボードにより、ノートPCとしてもタブレットとしても",
-      "img": "https://ascii.jp/img/2026/12/05/4561094/s/456e23d85726c85a.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳",
-      "link": "https://gigazine.net/news/20261206-lyra-326m/",
-      "date": "2026-12-06T18:56:00+09:00",
-      "dateLabel": "12/06 18:56",
-      "desc": "NVIDIAのGeForce RTX 3060Tiを1個だけ使って学習した言語モデル「Lyra-326M」が公開されました。開発者のLuka氏はセルビア在住の14歳とのことです。 続きを読む...",
+      "title": "NVIDIAのジェンスン・フアンCEOは「覚えていない」を138回、「わからない」を122回も言っていることが公開された議事録で判明",
+      "link": "https://gigazine.net/news/20261207-complete-transcript-jensen-huang-transcribed-interview/",
+      "date": "2026-12-07T15:41:00+09:00",
+      "dateLabel": "12/07 15:41",
+      "desc": "現地時間の2026年12月4日、12月1日に実施されたNVIDIAのジェンスン・フアンCEOに対する公聴会の議事録が公開されました。これによると、フアンCEOは証言の中で「覚えていない」と138回、「分からない」と122回も言ったことが明らかになっています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
-      "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
-      "date": "2026-12-04T19:00:00+09:00",
-      "dateLabel": "12/04 19:00",
-      "desc": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しま",
+      "title": "Androidを自動操作するAIモデル「Sico-GUI」をMicrosoftが公開、操作経験を学習データに変えて性能を向上",
+      "link": "https://gigazine.net/news/20261207-microsoft-sico-gui/",
+      "date": "2026-12-07T15:30:00+09:00",
+      "dateLabel": "12/07 15:30",
+      "desc": "Microsoftが2026年12月4日に、Android端末を人間に代わって操作するためのAIモデル「Sico-GUI」を公開しました。Sico-GUIはアプリの画面を認識してタップやスクロール、文字入力などの操作を判断できるAIモデルで、実際の操作から得た経験を学習データに活用して性能を高める仕組みが採用されています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
+      "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
-      "date": "2026-12-04T12:49:26+09:00",
-      "dateLabel": "12/04 12:49",
-      "desc": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。",
+      "title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
+      "date": "2026-12-07T15:08:25+09:00",
+      "dateLabel": "12/07 15:08",
+      "desc": "「複数の国産AIを材料に、GeminiやNotebookLMの弱点を補った“発言裏取りチェッカー”が作れるのでは？」と思い立って作ってみた。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
@@ -250,36 +206,80 @@
       "score": 28
     },
     {
-      "title": "アンソロピックとオープンAIに「爆弾級」発見の中身／沖縄・OISTでの1日",
-      "link": "https://ascii.jp/elem/000/004/458/4458244/?rss",
-      "date": "2026-12-07T10:10:00+09:00",
-      "dateLabel": "12/07 10:10",
-      "desc": "世界最先端のテクノロジー情報をお届けするグローバルメディア「MITテクノロジーレビュー」から、ビジネスに役立つ注目のテック企業の最新動向、イノベーションにつながる最新の研究内容をピックアップして紹介します。",
-      "img": "https://ascii.jp/img/2026/12/05/4561078/s/43ff21fe3f7cff05.jpg",
+      "title": "【本日最終日】会議が終わったあとの仕事はAIにお任せ！ 議事録からメール作成までこなせる「Plaud Note Pro Flow Edition」が20％オフ",
+      "link": "https://ascii.jp/elem/000/004/458/4458586/?rss",
+      "date": "2026-12-07T19:30:00+09:00",
+      "dateLabel": "12/07 19:30",
+      "desc": "文字起こしや議事録作成に加え、メールやレポートの作成にもAIを活用できる「Plaud Note Pro Flow Edition」が20％オフに。ウェアラブル型の「Plaud NotePin S」もお買い得です。",
+      "img": "https://ascii.jp/img/2026/11/25/4556677/s/533bf1bc14bff2da.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "最新のM5搭載MacBook AirにM6搭載Mac miniも！ まだ買える！ 超お買い得製品【オールMac編】",
-      "link": "https://ascii.jp/elem/000/004/458/4458324/?rss",
-      "date": "2026-12-07T10:00:00+09:00",
-      "dateLabel": "12/07 10:00",
-      "desc": "本日最終日のAmazonブラックフライデーで大きな話題になった製品の1つが最新のMac。M5搭載の13インチMacBook Airが20万円切り、M6搭載のMac miniも11％オフ。Macが欲しいなら、要注目です！",
-      "img": "https://ascii.jp/img/2026/12/07/4561602/s/25de1dbfaf477be8.jpg",
+      "title": "せっかくVAIOを買うなら32GBメモリーに！ 年末年始キャンペーンで最大3万5000円引き",
+      "link": "https://ascii.jp/elem/000/004/457/4457676/?rss",
+      "date": "2026-12-07T18:00:00+09:00",
+      "dateLabel": "12/07 18:00",
+      "desc": "VAIOストアでは現在、「VAIOストア 年末年始キャンペーン」を開催中。「VAIO SX14」「VAIO SX12」は本体価格やCPU、メモリーの選択に応じて最大35,000円引き、「VAIO SX14-R」は最大10,000円引きとなる。キャンペーン期間は2027年1月28日(木)9時59分まで。",
+      "img": "https://ascii.jp/img/2026/12/03/4560433/s/26f477fe6feee381.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "【ブラックフライデー最終日】まだ買える！ 超お買い得製品【オールiPhone編】",
-      "link": "https://ascii.jp/elem/000/004/458/4458323/?rss",
-      "date": "2026-12-07T09:00:00+09:00",
-      "dateLabel": "12/07 09:00",
-      "desc": "Amazonブラックフライデーも本日最終日。でも、目玉商品含めて、購入可能な製品はまだまだあり！ 本記事は人気の【オールiPhone編】。約4万5000円引きのiPhone Airはまだ買えます！",
-      "img": "https://ascii.jp/img/2026/12/07/4561601/s/6e456a8a3b44d87e.jpg",
+      "title": "【DDR5メモリーの価格はこの後どうなる？】CORSAIR製DDR5-6000 16GB×2の約6万7000円がまだあった",
+      "link": "https://ascii.jp/elem/000/004/458/4458653/?rss",
+      "date": "2026-12-07T17:55:00+09:00",
+      "dateLabel": "12/07 17:55",
+      "desc": "Amazonブラックフライデーも最終日。開始当初から注目していたDDR5メモリーがまだ残っていたので紹介します。",
+      "img": "https://ascii.jp/img/2026/12/07/4562072/s/9a1a7465e1605cfa.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+      "date": "2026-12-07T15:30:00+09:00",
+      "dateLabel": "12/07 15:30",
+      "desc": "マルチベンダーの業務ソフトウェアを利用する企業にとっては、AIエージェントもマルチベンダーに対応していないと全社の業務に適用できない。その障壁は何か。業務ソフトウェア市場で影響力の大きいSAPに聞いた。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "AppleがAIエージェント向けのApp Storeを検討中との報道",
+      "link": "https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/",
+      "date": "2026-12-07T14:02:00+09:00",
+      "dateLabel": "12/07 14:02",
+      "desc": "Apple関連のリーク情報でおなじみのBloombergのマーク・ガーマン記者が、AppleがAI時代に向けてAIエージェント向けのApp Storeの開発を検討していると報じました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "ビル・ゲイツが「AIは前例のないチャンスであり脅威」として議会が取るべき7つの施策を提案",
+      "link": "https://gigazine.net/news/20261207-bill-gates-open-letter-congress-ai/",
+      "date": "2026-12-07T12:25:00+09:00",
+      "dateLabel": "12/07 12:25",
+      "desc": "Microsoftの創業者であり、1994年から2006年まで13年連続でフォーブズの世界長者番付で世界一となったビル・ゲイツ氏が、AIをすべてのアメリカ人の利益と安全のために活用できるよう、7つの施策をまとめた書簡を議会に提出したと発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "date": "2026-12-07T12:00:00+09:00",
+      "dateLabel": "12/07 12:00",
+      "desc": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "生成AI/マルチモーダル",
       "score": 26
     }
   ]
