@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T19:43:53.839356+09:00",
-  "generatedLabel": "2026/12/07 19:43",
+  "generatedAt": "2026-12-08T09:10:25.063439+09:00",
+  "generatedLabel": "2026/12/08 09:10",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 55,
+  "candidates": 61,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 18
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 5
+      "items": 8
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 12
+      "items": 15
     },
     {
       "source": "CNET Japan",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 9
+      "items": 10
     },
     {
       "source": "AINOW",
@@ -74,6 +74,17 @@
       "score": 52
     },
     {
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "date": "2026-12-08T00:16:33+09:00",
+      "dateLabel": "12/08 00:16",
+      "desc": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
       "title": "NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中",
       "link": "https://gigazine.net/news/20261207-nsa-ai-cryptography/",
       "date": "2026-12-07T13:20:00+09:00",
@@ -96,15 +107,15 @@
       "score": 50
     },
     {
-      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
-      "date": "2026-12-07T07:00:00+09:00",
-      "dateLabel": "12/07 07:00",
-      "desc": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
+      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+      "date": "2026-12-08T07:00:00+09:00",
+      "dateLabel": "12/08 07:00",
+      "desc": "米ナスダック上場を果たした生成AI大手Anthropicで、日本と韓国の広報を1人で担う寒田美緒氏。ZoomやSlackでも1人広報を立ち上げた経験を持つ同氏に、少人数チームでのClaude実践術を聞いた。3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウや、「アイデア出しの拡張より苦手業務の自動化から始めるべき」という鉄則、AI時代でも人間が担",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 50
+      "cat": "AIエージェント/業務",
+      "score": 42
     },
     {
       "title": "日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保",
@@ -118,26 +129,92 @@
       "score": 42
     },
     {
-      "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
-      "date": "2026-12-07T05:00:00+09:00",
-      "dateLabel": "12/07 05:00",
-      "desc": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存されるのか、なぜ外部から見つかるのか、そして今できる対策を整理する。",
+      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "date": "2026-12-07T07:00:00+09:00",
+      "dateLabel": "12/07 07:00",
+      "desc": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
+      "cat": "半導体/GPU",
       "score": 42
     },
     {
-      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-      "date": "2026-12-06T07:42:25+09:00",
-      "dateLabel": "12/06 07:42",
-      "desc": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "title": "サステナビリティ・建設・エネルギー領域の採用代行サービス",
+      "link": "https://ascii.jp/elem/000/004/458/4458619/?rss",
+      "date": "2026-12-08T08:30:00+09:00",
+      "dateLabel": "12/08 08:30",
+      "desc": "アスエネ株式会社は12月1日、サステナビリティ採用AIプラットフォーム「ASUENE CAREER」において、企業の採用業務を代行するサービス「AI RPO」の提供を発表した。",
+      "img": "https://ascii.jp/img/2026/12/07/4561969/s/54b071a4e795473c.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+      "date": "2026-12-08T08:00:00+09:00",
+      "dateLabel": "12/08 08:00",
+      "desc": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。",
       "img": "",
       "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "オープンAI科学トップ、異例の「指標公開」の裏にある強烈な危機感",
+      "link": "https://ascii.jp/elem/000/004/458/4458708/?rss",
+      "date": "2026-12-08T06:31:17+09:00",
+      "dateLabel": "12/08 06:31",
+      "desc": "めったに取材に応じないオープンAIの主任科学者であるヤクブ・パチョッキが、MITテクノロジーレビューの単独取材で語ったのは強い危機感だった。AIがAI開発に数カ月で大きな飛躍をもたらす可能性があるとし、業界と国際社会の協調で開発の「停止点」を定めるべきだと訴える。",
+      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+      "link": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+      "date": "2026-12-08T00:14:26+09:00",
+      "dateLabel": "12/08 00:14",
+      "desc": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "普段使っているAIエージェントにブラウザ操作を丸投げできる無料＆オープンソースの「BrowserOS neo」を使ってみた",
+      "link": "https://gigazine.net/news/20261207-browseros-neo/",
+      "date": "2026-12-07T22:00:00+09:00",
+      "dateLabel": "12/07 22:00",
+      "desc": "無料で使えるオープンソースの「BrowserOS neo」はClaude CodeやCodexなどのAIエージェントと接続できるウェブブラウザです。自分がログインした状態のウェブサービスをAIエージェントに操作させることが可能なほか、AIエージェントがタスクを実行している間もユーザーが別のタブでウェブサイトを閲覧できたり、AIエージェントがブラウザを操作した",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "OpenAIが「滑らかな4次元ポアンカレ予想」の反証を主張する未査読論文を公開、数学者が何十年も解決できなかった問題",
+      "link": "https://gigazine.net/news/20261207-openai-khovanov-homology/",
+      "date": "2026-12-07T21:19:00+09:00",
+      "dateLabel": "12/07 21:19",
+      "desc": "OpenAIがAIを用いて「滑らかな4次元ポアンカレ予想」を反証したとする未査読論文を公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
+    },
+    {
+      "title": "ブラックフライデー最終日、M5搭載MacBook Airの24GBメモリ・1TB SSDモデルも3万円引き",
+      "link": "https://ascii.jp/elem/000/004/458/4458397/?rss",
+      "date": "2026-12-07T20:00:00+09:00",
+      "dateLabel": "12/07 20:00",
+      "desc": "Appleの13インチノートPC「MacBook Air（M5）」がAmazonのブラックフライデーセールの対象に。参考価格314,800円から10％オフの284,800円で販売中。10コアCPU・10コアGPUのM5チップを搭載し、24GBのユニファイドメモリと1TBのSSDを備える。メモリやSSDの容量を重視してMacBook Airを選ぶなら、セール終",
+      "img": "https://ascii.jp/img/2026/12/07/4561757/s/dc1182919dd16445.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
     },
     {
       "title": "AI機能も充実したレノボの14型ノートPCが48％オフ……48％オフゥ!?",
@@ -148,17 +225,6 @@
       "img": "https://ascii.jp/img/2026/12/07/4561816/s/9de8861430b5bd31.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "ブラックフライデーもいよいよ最終日。RTX 5060搭載のMSIゲーミングノートPCがまだ18万4800円で買える！",
-      "link": "https://ascii.jp/elem/000/004/458/4458390/?rss",
-      "date": "2026-12-07T18:00:00+09:00",
-      "dateLabel": "12/07 18:00",
-      "desc": "MSIのゲーミングノートPC「Cyborg 15（B13WFKG-1172JP）」がAmazonのブラックフライデーセールの対象に。参考価格222,800円から17％オフの184,800円で販売中。GeForce RTX 5060 Laptop GPUを搭載し、15.6型ディスプレーはリフレッシュレート144Hzに対応する。ブラックフライデーセールも12月7",
-      "img": "https://ascii.jp/img/2026/12/07/4561722/s/b7b939a499366b77.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -206,80 +272,14 @@
       "score": 28
     },
     {
-      "title": "【本日最終日】会議が終わったあとの仕事はAIにお任せ！ 議事録からメール作成までこなせる「Plaud Note Pro Flow Edition」が20％オフ",
-      "link": "https://ascii.jp/elem/000/004/458/4458586/?rss",
-      "date": "2026-12-07T19:30:00+09:00",
-      "dateLabel": "12/07 19:30",
-      "desc": "文字起こしや議事録作成に加え、メールやレポートの作成にもAIを活用できる「Plaud Note Pro Flow Edition」が20％オフに。ウェアラブル型の「Plaud NotePin S」もお買い得です。",
-      "img": "https://ascii.jp/img/2026/11/25/4556677/s/533bf1bc14bff2da.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "せっかくVAIOを買うなら32GBメモリーに！ 年末年始キャンペーンで最大3万5000円引き",
-      "link": "https://ascii.jp/elem/000/004/457/4457676/?rss",
-      "date": "2026-12-07T18:00:00+09:00",
-      "dateLabel": "12/07 18:00",
-      "desc": "VAIOストアでは現在、「VAIOストア 年末年始キャンペーン」を開催中。「VAIO SX14」「VAIO SX12」は本体価格やCPU、メモリーの選択に応じて最大35,000円引き、「VAIO SX14-R」は最大10,000円引きとなる。キャンペーン期間は2027年1月28日(木)9時59分まで。",
-      "img": "https://ascii.jp/img/2026/12/03/4560433/s/26f477fe6feee381.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "【DDR5メモリーの価格はこの後どうなる？】CORSAIR製DDR5-6000 16GB×2の約6万7000円がまだあった",
-      "link": "https://ascii.jp/elem/000/004/458/4458653/?rss",
-      "date": "2026-12-07T17:55:00+09:00",
-      "dateLabel": "12/07 17:55",
-      "desc": "Amazonブラックフライデーも最終日。開始当初から注目していたDDR5メモリーがまだ残っていたので紹介します。",
-      "img": "https://ascii.jp/img/2026/12/07/4562072/s/9a1a7465e1605cfa.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
-      "date": "2026-12-07T15:30:00+09:00",
-      "dateLabel": "12/07 15:30",
-      "desc": "マルチベンダーの業務ソフトウェアを利用する企業にとっては、AIエージェントもマルチベンダーに対応していないと全社の業務に適用できない。その障壁は何か。業務ソフトウェア市場で影響力の大きいSAPに聞いた。",
+      "title": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
+      "date": "2026-12-08T07:00:00+09:00",
+      "dateLabel": "12/08 07:00",
+      "desc": "GeminiやPythonによる内製開発が広がる徳島県庁。この動きはトップダウンで号令をかけたわけではなく、現場から自然発生的に生じたという。細かなルールで現場を縛らずに、リスクをシステム側で制御して職員が自由に試行錯誤できる環境をどのように構築したのか。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "AppleがAIエージェント向けのApp Storeを検討中との報道",
-      "link": "https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/",
-      "date": "2026-12-07T14:02:00+09:00",
-      "dateLabel": "12/07 14:02",
-      "desc": "Apple関連のリーク情報でおなじみのBloombergのマーク・ガーマン記者が、AppleがAI時代に向けてAIエージェント向けのApp Storeの開発を検討していると報じました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "ビル・ゲイツが「AIは前例のないチャンスであり脅威」として議会が取るべき7つの施策を提案",
-      "link": "https://gigazine.net/news/20261207-bill-gates-open-letter-congress-ai/",
-      "date": "2026-12-07T12:25:00+09:00",
-      "dateLabel": "12/07 12:25",
-      "desc": "Microsoftの創業者であり、1994年から2006年まで13年連続でフォーブズの世界長者番付で世界一となったビル・ゲイツ氏が、AIをすべてのアメリカ人の利益と安全のために活用できるよう、7つの施策をまとめた書簡を議会に提出したと発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
-      "date": "2026-12-07T12:00:00+09:00",
-      "dateLabel": "12/07 12:00",
-      "desc": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "生成AI/マルチモーダル",
+      "cat": "LLM/モデル",
       "score": 26
     }
   ]
