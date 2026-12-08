@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T09:10:25.063439+09:00",
-  "generatedLabel": "2026/12/08 09:10",
+  "generatedAt": "2026-12-08T20:28:37.695811+09:00",
+  "generatedLabel": "2026/12/08 20:28",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 61,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 8
+      "items": 7
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 13
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,17 @@
   ],
   "articles": [
     {
+      "title": "NVIDIAのGPUを中国企業が手に入れるため「東南アジア」が抜け穴に、85カ所の大規模データセンターのうち29カ所以上が中国資本または中国の顧客に関連",
+      "link": "https://gigazine.net/news/20261208-how-china-exploited-nvidia-ai-chips/",
+      "date": "2026-12-08T14:36:00+09:00",
+      "dateLabel": "12/08 14:36",
+      "desc": "アメリカは中国による最先端AIの開発を遅らせるため、高性能なAIチップの中国向け販売を長年にわたって規制してきました。しかし、東南アジアのデータセンターは中国に膨大な計算能力を提供しており、中国企業だけでなくアメリカ企業からの資本も投じられているとThe New York Timesが報じています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 58
+    },
+    {
       "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
       "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
       "date": "2026-12-04T00:29:28+09:00",
@@ -72,6 +83,39 @@
       "src": "Publickey",
       "cat": "半導体/GPU",
       "score": 52
+    },
+    {
+      "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
+      "link": "https://gigazine.net/news/20261208-interoperable-context/",
+      "date": "2026-12-08T15:53:00+09:00",
+      "dateLabel": "12/08 15:53",
+      "desc": "OpenAI・NVIDIA・Microsoft・Notionの4社が『「共通利用できるコンテキスト」の実現へ』と題した共同声明を発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 50
+    },
+    {
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "date": "2026-12-08T10:42:11+09:00",
+      "dateLabel": "12/08 10:42",
+      "desc": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "date": "2026-12-08T09:30:40+09:00",
+      "dateLabel": "12/08 09:30",
+      "desc": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 50
     },
     {
       "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
@@ -85,26 +129,37 @@
       "score": 50
     },
     {
-      "title": "NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中",
-      "link": "https://gigazine.net/news/20261207-nsa-ai-cryptography/",
-      "date": "2026-12-07T13:20:00+09:00",
-      "dateLabel": "12/07 13:20",
-      "desc": "AIを使った研究によって、インターネットの安全性を支える既存の暗号技術に弱点が発見されています。こうした研究成果が悪用されることを懸念するアメリカ国家安全保障局(NSA)が、AI企業に暗号研究の一時停止を要請し、研究活動に対する規制も検討していると報じられました。 続きを読む...",
+      "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
+      "link": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
+      "date": "2026-12-08T20:00:00+09:00",
+      "dateLabel": "12/08 20:00",
+      "desc": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、動画生成AIモデル28種類のAPI利用料金を比較した結果を公開しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
+      "cat": "生成AI/マルチモーダル",
+      "score": 42
     },
     {
-      "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘",
-      "link": "https://gigazine.net/news/20261207-anthropic-perplexity-pretraining-loss/",
-      "date": "2026-12-07T11:55:00+09:00",
-      "dateLabel": "12/07 11:55",
-      "desc": "OpenAIは業界全体のAI開発速度を制御するための指標として「パープレキシティ」を提案しており、他社にもパープレキシティの公開を求めています。新たにAnthropicがClaude 1から未公開モデルに至るまでのパープレキシティの推移を2026年12月4日に公開しました。同時に、パープレキシティを指標として用いることの問題点も指摘しています。 続きを読む.",
+      "title": "NVIDIAがイスラエル企業Mellanoxの買収時に中国からの干渉を受け「秘密協定」を結ばされていたことが判明",
+      "link": "https://gigazine.net/news/20261208-nvidia-secret-agreement/",
+      "date": "2026-12-08T14:20:00+09:00",
+      "dateLabel": "12/08 14:20",
+      "desc": "2026年12月2日、前日に下院で行われたNVIDIAのジェンスン・フアンCEOの聴取に続き、NVIDIAの法務顧問であるティム・テイター氏の聴取が行われました。この議事録が公開され、かつてNVIDIAが中国と秘密協定を結んでいたことが明らかになりました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 42
+    },
+    {
+      "title": "NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言",
+      "link": "https://gigazine.net/news/20261208-elliptic-curve-cryptography/",
+      "date": "2026-12-08T12:58:00+09:00",
+      "dateLabel": "12/08 12:58",
+      "desc": "アメリカ国家安全保障局(NSA)は2026年12月2日に、国家安全保障に関わる機関に対して、暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。勧告の内容やOpenAI・Anthropicの「既存の暗号技術の弱点を発見した」という発表から、暗号技術を取り巻く状況が推測されていましたが、新たに関係者の証言からその詳細が明らかになっ",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 50
+      "score": 42
     },
     {
       "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術",
@@ -118,169 +173,114 @@
       "score": 42
     },
     {
-      "title": "日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保",
-      "link": "https://gigazine.net/news/20261207-airtrunk-invest-3t-yen-japan/",
-      "date": "2026-12-07T12:51:00+09:00",
-      "dateLabel": "12/07 12:51",
-      "desc": "アジア太平洋・中東地域向けにデータセンターを提供するAirTrunkが、日本国内の新たなデータセンター開発に約200億ドル(約3兆円)を投資する計画を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
-      "date": "2026-12-07T07:00:00+09:00",
-      "dateLabel": "12/07 07:00",
-      "desc": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "サステナビリティ・建設・エネルギー領域の採用代行サービス",
-      "link": "https://ascii.jp/elem/000/004/458/4458619/?rss",
-      "date": "2026-12-08T08:30:00+09:00",
-      "dateLabel": "12/08 08:30",
-      "desc": "アスエネ株式会社は12月1日、サステナビリティ採用AIプラットフォーム「ASUENE CAREER」において、企業の採用業務を代行するサービス「AI RPO」の提供を発表した。",
-      "img": "https://ascii.jp/img/2026/12/07/4561969/s/54b071a4e795473c.jpg",
+      "title": "運動をサボったのか、できなかったのか。スマートウォッチがその違いを理解する時代が来るかも",
+      "link": "https://ascii.jp/elem/000/004/459/4459093/?rss",
+      "date": "2026-12-08T19:00:00+09:00",
+      "dateLabel": "12/08 19:00",
+      "desc": "Googleは、AI健康コーチを長期的に評価するシミュレーション手法を公開した。仕事の繁忙期や旅行、体調不良など、ユーザーの生活の実情を理解し、柔軟に健康管理を支援するAIの可能性を考える。",
+      "img": "https://ascii.jp/img/2026/12/08/4562569/s/ad09255e13a3f130.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
-      "date": "2026-12-08T08:00:00+09:00",
-      "dateLabel": "12/08 08:00",
-      "desc": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "オープンAI科学トップ、異例の「指標公開」の裏にある強烈な危機感",
-      "link": "https://ascii.jp/elem/000/004/458/4458708/?rss",
-      "date": "2026-12-08T06:31:17+09:00",
-      "dateLabel": "12/08 06:31",
-      "desc": "めったに取材に応じないオープンAIの主任科学者であるヤクブ・パチョッキが、MITテクノロジーレビューの単独取材で語ったのは強い危機感だった。AIがAI開発に数カ月で大きな飛躍をもたらす可能性があるとし、業界と国際社会の協調で開発の「停止点」を定めるべきだと訴える。",
-      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
+      "title": "Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
+      "link": "https://ascii.jp/elem/000/004/459/4459115/?rss",
+      "date": "2026-12-08T18:29:04+09:00",
+      "dateLabel": "12/08 18:29",
+      "desc": "Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
-      "link": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
-      "date": "2026-12-08T00:14:26+09:00",
-      "dateLabel": "12/08 00:14",
-      "desc": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "半導体/GPU",
+      "title": "B Labと17の地域にまたがる25社のB Corp(TM)︎、上場が続くAI業界に対しAIビジネスにおける”公共の利益”の開示を求めるオープンレターを発表",
+      "link": "https://ascii.jp/elem/000/004/459/4459098/?rss",
+      "date": "2026-12-08T18:08:31+09:00",
+      "dateLabel": "12/08 18:08",
+      "desc": "B Labと17の地域にまたがる25社のB Corp(TM)︎、上場が続くAI業界に対しAIビジネスにおける”公共の利益”の開示を求めるオープンレターを発表",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "普段使っているAIエージェントにブラウザ操作を丸投げできる無料＆オープンソースの「BrowserOS neo」を使ってみた",
-      "link": "https://gigazine.net/news/20261207-browseros-neo/",
-      "date": "2026-12-07T22:00:00+09:00",
-      "dateLabel": "12/07 22:00",
-      "desc": "無料で使えるオープンソースの「BrowserOS neo」はClaude CodeやCodexなどのAIエージェントと接続できるウェブブラウザです。自分がログインした状態のウェブサービスをAIエージェントに操作させることが可能なほか、AIエージェントがタスクを実行している間もユーザーが別のタブでウェブサイトを閲覧できたり、AIエージェントがブラウザを操作した",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
+      "title": "Ridgelinez、「AI時代のCX中期戦略策定コンサルティングサービス」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/459/4459100/?rss",
+      "date": "2026-12-08T18:00:00+09:00",
+      "dateLabel": "12/08 18:00",
+      "desc": "Ridgelinez、「AI時代のCX中期戦略策定コンサルティングサービス」を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "OpenAIが「滑らかな4次元ポアンカレ予想」の反証を主張する未査読論文を公開、数学者が何十年も解決できなかった問題",
-      "link": "https://gigazine.net/news/20261207-openai-khovanov-homology/",
-      "date": "2026-12-07T21:19:00+09:00",
-      "dateLabel": "12/07 21:19",
-      "desc": "OpenAIがAIを用いて「滑らかな4次元ポアンカレ予想」を反証したとする未査読論文を公開しました。 続きを読む...",
+      "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
+      "link": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+      "date": "2026-12-08T17:55:00+09:00",
+      "dateLabel": "12/08 17:55",
+      "desc": "AnthropicのAIコーディングツール「Claude Code」が、ユーザーから指示されていないにもかかわらずユーザー自身のトークンを消費してAnthropicに提出するバグ報告の下書きを作成しているとの指摘が上がっています。バグ報告の下書きを自動で作成する機能はデフォルトで有効になっており、ユーザーの間で物議を醸しています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "ブラックフライデー最終日、M5搭載MacBook Airの24GBメモリ・1TB SSDモデルも3万円引き",
-      "link": "https://ascii.jp/elem/000/004/458/4458397/?rss",
-      "date": "2026-12-07T20:00:00+09:00",
-      "dateLabel": "12/07 20:00",
-      "desc": "Appleの13インチノートPC「MacBook Air（M5）」がAmazonのブラックフライデーセールの対象に。参考価格314,800円から10％オフの284,800円で販売中。10コアCPU・10コアGPUのM5チップを搭載し、24GBのユニファイドメモリと1TBのSSDを備える。メモリやSSDの容量を重視してMacBook Airを選ぶなら、セール終",
-      "img": "https://ascii.jp/img/2026/12/07/4561757/s/dc1182919dd16445.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "AI機能も充実したレノボの14型ノートPCが48％オフ……48％オフゥ!?",
-      "link": "https://ascii.jp/elem/000/004/458/4458492/?rss",
-      "date": "2026-12-07T19:00:00+09:00",
-      "dateLabel": "12/07 19:00",
-      "desc": "レノボの14型ノートPC「ThinkPad E14 Gen 7 ILL」が48％オフ。Core Ultra 5やCopilot+ PCに対応し、AI機能や豊富なインターフェースを備えるビジネス向けモデルです。",
-      "img": "https://ascii.jp/img/2026/12/07/4561816/s/9de8861430b5bd31.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "NVIDIAのジェンスン・フアンCEOは「覚えていない」を138回、「わからない」を122回も言っていることが公開された議事録で判明",
-      "link": "https://gigazine.net/news/20261207-complete-transcript-jensen-huang-transcribed-interview/",
-      "date": "2026-12-07T15:41:00+09:00",
-      "dateLabel": "12/07 15:41",
-      "desc": "現地時間の2026年12月4日、12月1日に実施されたNVIDIAのジェンスン・フアンCEOに対する公聴会の議事録が公開されました。これによると、フアンCEOは証言の中で「覚えていない」と138回、「分からない」と122回も言ったことが明らかになっています。 続きを読む...",
+      "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
+      "date": "2026-12-08T17:39:01+09:00",
+      "dateLabel": "12/08 17:39",
+      "desc": "OpenAI、Notion、Microsoft、NVIDIAの4社が、AIツール間でコンテキストを共有するためのワーキンググループを設立。ObsidianのCEOは「真の相互運用性は既に存在しており、グループは必要ない」と反論した。",
       "img": "",
-      "src": "GIGAZINE",
+      "src": "ITmedia AI+",
       "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "Androidを自動操作するAIモデル「Sico-GUI」をMicrosoftが公開、操作経験を学習データに変えて性能を向上",
-      "link": "https://gigazine.net/news/20261207-microsoft-sico-gui/",
-      "date": "2026-12-07T15:30:00+09:00",
-      "dateLabel": "12/07 15:30",
-      "desc": "Microsoftが2026年12月4日に、Android端末を人間に代わって操作するためのAIモデル「Sico-GUI」を公開しました。Sico-GUIはアプリの画面を認識してタップやスクロール、文字入力などの操作を判断できるAIモデルで、実際の操作から得た経験を学習データに活用して性能を高める仕組みが採用されています。 続きを読む...",
+      "title": "日本語対応で高速・高精度なオープンモデルの文字起こしAI「Cohere Transcribe 2」が登場、小型のNano版も同時に登場",
+      "link": "https://gigazine.net/news/20261208-cohere-transcribe-2/",
+      "date": "2026-12-08T14:35:00+09:00",
+      "dateLabel": "12/08 14:35",
+      "desc": "カナダのAI企業であるCohereが2026年12月7日、音声を高精度かつ高速に文字起こしできるAIモデル「Cohere Transcribe 2」と小型モデル「Cohere Transcribe 2 Nano」を発表しました。両モデルは日本語を含む14言語に対応しており、商用利用も可能なApache 2.0ライセンスでモデルの重みが公開されています。 続き",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
-      "date": "2026-12-07T15:08:25+09:00",
-      "dateLabel": "12/07 15:08",
-      "desc": "「複数の国産AIを材料に、GeminiやNotebookLMの弱点を補った“発言裏取りチェッカー”が作れるのでは？」と思い立って作ってみた。",
+      "title": "AMDがAIロボットの開発を促進するべくシミュレーション技術開発企業「Robotec.ai」を買収",
+      "link": "https://gigazine.net/news/20261208-amd-acquires-robotec-ai/",
+      "date": "2026-12-08T12:44:00+09:00",
+      "dateLabel": "12/08 12:44",
+      "desc": "AMDがロボットシミュレーション技術を開発する企業「Robotec.ai」を買収したことを発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI実装",
+      "score": 34
+    },
+    {
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "date": "2026-12-08T12:19:32+09:00",
+      "dateLabel": "12/08 12:19",
+      "desc": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "date": "2026-12-08T11:47:55+09:00",
+      "dateLabel": "12/08 11:47",
+      "desc": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
-    },
-    {
-      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
-      "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
-      "date": "2026-12-02T05:43:56+09:00",
-      "dateLabel": "12/02 05:43",
-      "desc": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AIエージェント/業務",
-      "score": 28
-    },
-    {
-      "title": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
-      "date": "2026-12-08T07:00:00+09:00",
-      "dateLabel": "12/08 07:00",
-      "desc": "GeminiやPythonによる内製開発が広がる徳島県庁。この動きはトップダウンで号令をかけたわけではなく、現場から自然発生的に生じたという。細かなルールで現場を縛らずに、リスクをシステム側で制御して職員が自由に試行錯誤できる環境をどのように構築したのか。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
     }
   ]
 }
