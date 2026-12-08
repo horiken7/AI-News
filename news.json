@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T20:28:37.695811+09:00",
-  "generatedLabel": "2026/12/08 20:28",
+  "generatedAt": "2026-12-09T07:47:04.666270+09:00",
+  "generatedLabel": "2026/12/09 07:47",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 58,
+  "candidates": 62,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 18
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 13
+      "items": 14
     },
     {
       "source": "CNET Japan",
@@ -85,6 +85,17 @@
       "score": 52
     },
     {
+      "title": "API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
+      "date": "2026-12-09T07:00:00+09:00",
+      "dateLabel": "12/09 07:00",
+      "desc": "主要LLMがほぼ毎月更新されAPI料金に最大80倍の差が生じる中、コストを抑えつつ業務成果を出すためには「最上位」「バランス型」「軽量」クラスの各モデルをどう使い分ければよいのか。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
       "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
       "link": "https://gigazine.net/news/20261208-interoperable-context/",
       "date": "2026-12-08T15:53:00+09:00",
@@ -118,15 +129,15 @@
       "score": 50
     },
     {
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "date": "2026-12-08T00:16:33+09:00",
-      "dateLabel": "12/08 00:16",
-      "desc": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "LLM/モデル",
-      "score": 50
+      "title": "新年に向けて高性能PCに買い替えたい！「VAIO SX14-R」Core Ultra 7構成が1万円オフ",
+      "link": "https://ascii.jp/elem/000/004/458/4458941/?rss",
+      "date": "2026-12-08T21:00:00+09:00",
+      "dateLabel": "12/08 21:00",
+      "desc": "VAIOのモバイルノートPC「SX14-R」が年末年始キャンペーンの対象に。Core Ultra 7を選ぶと1万円オフになるほか、軽量ボディやCopilot+ PC対応などの特徴も紹介します。",
+      "img": "https://ascii.jp/img/2026/12/08/4562443/s/1c760d85ed36b714.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
     },
     {
       "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
@@ -162,15 +173,81 @@
       "score": 42
     },
     {
-      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
-      "date": "2026-12-08T07:00:00+09:00",
-      "dateLabel": "12/08 07:00",
-      "desc": "米ナスダック上場を果たした生成AI大手Anthropicで、日本と韓国の広報を1人で担う寒田美緒氏。ZoomやSlackでも1人広報を立ち上げた経験を持つ同氏に、少人数チームでのClaude実践術を聞いた。3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウや、「アイデア出しの拡張より苦手業務の自動化から始めるべき」という鉄則、AI時代でも人間が担",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "date": "2026-12-08T00:16:33+09:00",
+      "dateLabel": "12/08 00:16",
+      "desc": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "幻覚ではなく「現実」を、ポケモンGO発企業の3D地図AIモデル",
+      "link": "https://ascii.jp/elem/000/004/459/4459128/?rss",
+      "date": "2026-12-09T06:54:22+09:00",
+      "dateLabel": "12/09 06:54",
+      "desc": "ポケモンGOを生んだナイアンティックから独立したナイアンティック・スペーシャルが、写真やセンサーデータから現実世界の正確な3Dマップを作るAIモデル「Vega」を発表した。動画で学習する世界モデルとは異なり実データに基づくため、ロボットの誘導などに使えるという。",
+      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 34
+    },
+    {
+      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+      "date": "2026-12-09T06:53:09+09:00",
+      "dateLabel": "12/09 06:53",
+      "desc": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
       "img": "",
       "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ 高市政権が示す「成長戦略」の勝ち筋",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+      "date": "2026-12-09T06:00:00+09:00",
+      "dateLabel": "12/09 06:00",
+      "desc": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "AIエージェントメモリにも「苦い教訓」は当てはまる",
+      "link": "https://gigazine.net/news/20261209-bitter-lesson-for-agent-memory/",
+      "date": "2026-12-09T06:00:00+09:00",
+      "dateLabel": "12/09 06:00",
+      "desc": "「強化学習の父」といわれるリチャード・サットンは著書「The Bitter Lesson(苦い教訓)」にて、人間の専門知識を利用するよりも計算能力を活かした探索や学習といった一般的な手法が最終的には優れた性能を発揮する、という皮肉めいた教訓を残しています。AIエンジニアのアルジュン・クマール氏はエージェントメモリについても「苦い教訓」が当てはまり、従来のメモ",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 42
+      "score": 34
+    },
+    {
+      "title": "Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ",
+      "link": "https://gigazine.net/news/20261209-android-18-beta-pixel/",
+      "date": "2026-12-09T00:00:00+09:00",
+      "dateLabel": "12/09 00:00",
+      "desc": "Android 18のベータ版が2026年12月3日にリリースされました。記事作成時点では目立った新機能は搭載されていないものの、今後のテストに役立つようにPixelにインストールする手順をまとめてみました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Google Pixel 8aにプライバシー重視OSのGrapheneOSとCalyxOSを入れると性能は変化するのか？",
+      "link": "https://gigazine.net/news/20261208-android-grapheneos-calyxos-benchmark-comparison/",
+      "date": "2026-12-08T21:00:00+09:00",
+      "dateLabel": "12/08 21:00",
+      "desc": "「新しいAndroidスマホを買おうとしたが、データを収集したりAIアシスタントを押し付けたりしてくるGoogleの姿勢には疑問があるので最新のPixelにはしたくなかった」というUtkarsh J.氏が、Androidに比べてプライバシーに重点を置いているカスタムOSのGrapheneOSとCalyxOSをPixel 8aにインストールしてベンチマーク結果",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 34
     },
     {
       "title": "運動をサボったのか、できなかったのか。スマートウォッチがその違いを理解する時代が来るかも",
@@ -179,39 +256,6 @@
       "dateLabel": "12/08 19:00",
       "desc": "Googleは、AI健康コーチを長期的に評価するシミュレーション手法を公開した。仕事の繁忙期や旅行、体調不良など、ユーザーの生活の実情を理解し、柔軟に健康管理を支援するAIの可能性を考える。",
       "img": "https://ascii.jp/img/2026/12/08/4562569/s/ad09255e13a3f130.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
-      "link": "https://ascii.jp/elem/000/004/459/4459115/?rss",
-      "date": "2026-12-08T18:29:04+09:00",
-      "dateLabel": "12/08 18:29",
-      "desc": "Hi3D、「Hi3D AI V3.0 Flash」を発表 ― AI 3Dモデル生成のスピードとコスト効率に新たな基準",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "B Labと17の地域にまたがる25社のB Corp(TM)︎、上場が続くAI業界に対しAIビジネスにおける”公共の利益”の開示を求めるオープンレターを発表",
-      "link": "https://ascii.jp/elem/000/004/459/4459098/?rss",
-      "date": "2026-12-08T18:08:31+09:00",
-      "dateLabel": "12/08 18:08",
-      "desc": "B Labと17の地域にまたがる25社のB Corp(TM)︎、上場が続くAI業界に対しAIビジネスにおける”公共の利益”の開示を求めるオープンレターを発表",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "Ridgelinez、「AI時代のCX中期戦略策定コンサルティングサービス」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/459/4459100/?rss",
-      "date": "2026-12-08T18:00:00+09:00",
-      "dateLabel": "12/08 18:00",
-      "desc": "Ridgelinez、「AI時代のCX中期戦略策定コンサルティングサービス」を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
@@ -236,50 +280,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "日本語対応で高速・高精度なオープンモデルの文字起こしAI「Cohere Transcribe 2」が登場、小型のNano版も同時に登場",
-      "link": "https://gigazine.net/news/20261208-cohere-transcribe-2/",
-      "date": "2026-12-08T14:35:00+09:00",
-      "dateLabel": "12/08 14:35",
-      "desc": "カナダのAI企業であるCohereが2026年12月7日、音声を高精度かつ高速に文字起こしできるAIモデル「Cohere Transcribe 2」と小型モデル「Cohere Transcribe 2 Nano」を発表しました。両モデルは日本語を含む14言語に対応しており、商用利用も可能なApache 2.0ライセンスでモデルの重みが公開されています。 続き",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AMDがAIロボットの開発を促進するべくシミュレーション技術開発企業「Robotec.ai」を買収",
-      "link": "https://gigazine.net/news/20261208-amd-acquires-robotec-ai/",
-      "date": "2026-12-08T12:44:00+09:00",
-      "dateLabel": "12/08 12:44",
-      "desc": "AMDがロボットシミュレーション技術を開発する企業「Robotec.ai」を買収したことを発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI実装",
-      "score": 34
-    },
-    {
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
-      "date": "2026-12-08T12:19:32+09:00",
-      "dateLabel": "12/08 12:19",
-      "desc": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
-      "date": "2026-12-08T11:47:55+09:00",
-      "dateLabel": "12/08 11:47",
-      "desc": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
       "score": 34
     }
   ]
