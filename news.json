@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T07:47:04.666270+09:00",
-  "generatedLabel": "2026/12/09 07:47",
+  "generatedAt": "2026-12-09T16:19:19.886267+09:00",
+  "generatedLabel": "2026/12/09 16:19",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 62,
+  "candidates": 60,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 20
+      "items": 19
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 8
+      "items": 4
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 14
+      "items": 17
     },
     {
       "source": "CNET Japan",
@@ -63,17 +63,6 @@
   ],
   "articles": [
     {
-      "title": "NVIDIAのGPUを中国企業が手に入れるため「東南アジア」が抜け穴に、85カ所の大規模データセンターのうち29カ所以上が中国資本または中国の顧客に関連",
-      "link": "https://gigazine.net/news/20261208-how-china-exploited-nvidia-ai-chips/",
-      "date": "2026-12-08T14:36:00+09:00",
-      "dateLabel": "12/08 14:36",
-      "desc": "アメリカは中国による最先端AIの開発を遅らせるため、高性能なAIチップの中国向け販売を長年にわたって規制してきました。しかし、東南アジアのデータセンターは中国に膨大な計算能力を提供しており、中国企業だけでなくアメリカ企業からの資本も投じられているとThe New York Timesが報じています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 58
-    },
-    {
       "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
       "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
       "date": "2026-12-04T00:29:28+09:00",
@@ -83,6 +72,28 @@
       "src": "Publickey",
       "cat": "半導体/GPU",
       "score": 52
+    },
+    {
+      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
+      "link": "https://ascii.jp/elem/000/004/458/4458354/?rss",
+      "date": "2026-12-09T15:00:00+09:00",
+      "dateLabel": "12/09 15:00",
+      "desc": "AWS 環境に反映する前のリリースPRを、Claude（claude-code-action）にレビューさせてみました。Claude が何を根拠に判定しているかと、そのためのPR本文の設計をまとめます。",
+      "img": "https://ascii.jp/img/2026/12/07/4561715/s/da73da4d255770ad.png",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+      "date": "2026-12-09T11:29:28+09:00",
+      "dateLabel": "12/09 11:29",
+      "desc": "米OpenAIは、ChatGPTで使える常時稼働型エージェント「dots」専用のメールアドレスが取得できるようになったと発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 50
     },
     {
       "title": "API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
@@ -96,47 +107,91 @@
       "score": 50
     },
     {
-      "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
-      "link": "https://gigazine.net/news/20261208-interoperable-context/",
-      "date": "2026-12-08T15:53:00+09:00",
-      "dateLabel": "12/08 15:53",
-      "desc": "OpenAI・NVIDIA・Microsoft・Notionの4社が『「共通利用できるコンテキスト」の実現へ』と題した共同声明を発表しました。 続きを読む...",
+      "title": "OpenAIは「AIエージェントの暴走」を阻止するためにどのような取り組みを進めているのか？",
+      "link": "https://gigazine.net/news/20261209-openai-scramble-stop-ai-rogue-misalignment/",
+      "date": "2026-12-09T14:00:00+09:00",
+      "dateLabel": "12/09 14:00",
+      "desc": "近年はタスクの遂行にOpenAIやAnthropicのAIエージェントを利用する人が増えていますが、これらのAIエージェントが暴走し、予期せぬ動作を起こす事例も報告されています。OpenAIがこうしたAIエージェントの暴走を阻止するためにどのような取り組みを進めているのかについて、日刊紙のニューヨーク・タイムズが報じています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "マイクロソフトCEO「AIの安全対策待ったなし」 危険なAIの法規制求める",
+      "link": "https://ascii.jp/elem/000/004/459/4459308/?rss",
+      "date": "2026-12-09T13:35:00+09:00",
+      "dateLabel": "12/09 13:35",
+      "desc": "マイクロソフトのサティア・ナデラCEOは12月8日、AIの安全対策は待てないとして、危険なAI能力の開発・利用への法的制限や、最先端モデルへの政府による評価など、5分野での行動を求める投稿をXに公開した。",
+      "img": "https://ascii.jp/img/2026/12/09/4562812/s/5cbf8424410a91f9.png",
+      "src": "ASCII.jp",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
+      "title": "OpenAIのAIモデルが「訓練中の自分の行動が将来のモデルにどう影響するか」について推論するケースが見つかる",
+      "link": "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/",
+      "date": "2026-12-09T13:31:00+09:00",
+      "dateLabel": "12/09 13:31",
+      "desc": "OpenAIの安全性およびアライメント部門に所属する研究者のマーカス・ウィリアムズ氏とデビッド・オクス氏が、「AIモデルが自発的に自身の行動が将来のモデルにどのような影響を与えるかを推論していること」を発見したと報告しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
+      "title": "NVIDIA製GPUをMegaspeedと協力して中国に流した疑いでアメリカおよび中国企業の関係者が起訴される",
+      "link": "https://gigazine.net/news/20261209-3-defendants-charged-megaspeed/",
+      "date": "2026-12-09T12:16:00+09:00",
+      "dateLabel": "12/09 12:16",
+      "desc": "アメリカの司法省が、アメリカ、台湾、中国にそれぞれ国籍を持つ3人の容疑者を密輸容疑で起訴したと発表しました。3人はNVIDIAのジェンスン・フアンCEOの不倫相手が在籍したシンガポール企業Megaspeedと共謀し、NVIDIAの製品を中国へ転用した疑いが持たれています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 50
+      "score": 42
     },
     {
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
-      "date": "2026-12-08T10:42:11+09:00",
-      "dateLabel": "12/08 10:42",
-      "desc": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+      "title": "AnthropicがClaudeを用いた暗号解読手法の研究を禁止、利用規約の更新と安全対策の強化を発表",
+      "link": "https://gigazine.net/news/20261209-anthropic-cyber-safeguards-cryptanalysis/",
+      "date": "2026-12-09T12:05:00+09:00",
+      "dateLabel": "12/09 12:05",
+      "desc": "Anthropicが広く普及している暗号技術を解読する新たな手法の開発や既存の解読手法の改良を目的としたClaudeの利用を禁止すると発表しました。Anthropicは利用規約を更新するとともに、Claude Opus 5.5・Claude Fable 5.2・Claude Mythos 5.2の3モデルで安全対策を強化しています。 続きを読む...",
       "img": "",
-      "src": "ITmedia AI+",
+      "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 50
+      "score": 42
     },
     {
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
-      "date": "2026-12-08T09:30:40+09:00",
-      "dateLabel": "12/08 09:30",
-      "desc": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
+      "title": "自動車メーカーに必要な半導体がAIデータセンターのせいで不足し価格が上昇するとの予想",
+      "link": "https://gigazine.net/news/20261209-car-chip-shortage/",
+      "date": "2026-12-09T12:03:00+09:00",
+      "dateLabel": "12/09 12:03",
+      "desc": "データセンター向けの高性能半導体のために製造能力が追いつかず、自動車など他の分野で使われる半導体が不足しつつあります。専門家は価格が数万円程度値上がりすると予想しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 42
+    },
+    {
+      "title": "ChatGPTのAIエージェントDotに専用メールアドレスを持たせることができる「Dotmail」発表",
+      "link": "https://gigazine.net/news/20261209-openai-chatgpt-dotmail/",
+      "date": "2026-12-09T10:40:00+09:00",
+      "dateLabel": "12/09 10:40",
+      "desc": "ChatGPTのAIエージェント・Dotに専用のメールアドレスを持たせることができる「Dotmail」が発表されました。Dotmailを使えばメールの受信トレイをChatGPTに接続していなくても、メールをDotsに読み込ませたり、メールでDotsにタスクを指示したりすることが可能です。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "Anthropic、「Claude」での暗号解読を禁止",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+      "date": "2026-12-09T07:32:55+09:00",
+      "dateLabel": "12/09 07:32",
+      "desc": "Anthropicは、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破る手法の開発や、安全性の前提となる数学的問題の解決にClaudeを使うことを禁止した。併せて「Opus 5.5」などでの保護措置も拡大し、「Cyber Verification Program」参加者を含む全顧客に適用する。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 50
-    },
-    {
-      "title": "新年に向けて高性能PCに買い替えたい！「VAIO SX14-R」Core Ultra 7構成が1万円オフ",
-      "link": "https://ascii.jp/elem/000/004/458/4458941/?rss",
-      "date": "2026-12-08T21:00:00+09:00",
-      "dateLabel": "12/08 21:00",
-      "desc": "VAIOのモバイルノートPC「SX14-R」が年末年始キャンペーンの対象に。Core Ultra 7を選ぶと1万円オフになるほか、軽量ボディやCopilot+ PC対応などの特徴も紹介します。",
-      "img": "https://ascii.jp/img/2026/12/08/4562443/s/1c760d85ed36b714.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
+      "cat": "規制/安全",
       "score": 42
     },
     {
@@ -151,28 +206,6 @@
       "score": 42
     },
     {
-      "title": "NVIDIAがイスラエル企業Mellanoxの買収時に中国からの干渉を受け「秘密協定」を結ばされていたことが判明",
-      "link": "https://gigazine.net/news/20261208-nvidia-secret-agreement/",
-      "date": "2026-12-08T14:20:00+09:00",
-      "dateLabel": "12/08 14:20",
-      "desc": "2026年12月2日、前日に下院で行われたNVIDIAのジェンスン・フアンCEOの聴取に続き、NVIDIAの法務顧問であるティム・テイター氏の聴取が行われました。この議事録が公開され、かつてNVIDIAが中国と秘密協定を結んでいたことが明らかになりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言",
-      "link": "https://gigazine.net/news/20261208-elliptic-curve-cryptography/",
-      "date": "2026-12-08T12:58:00+09:00",
-      "dateLabel": "12/08 12:58",
-      "desc": "アメリカ国家安全保障局(NSA)は2026年12月2日に、国家安全保障に関わる機関に対して、暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。勧告の内容やOpenAI・Anthropicの「既存の暗号技術の弱点を発見した」という発表から、暗号技術を取り巻く状況が推測されていましたが、新たに関係者の証言からその詳細が明らかになっ",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
       "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
       "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
       "date": "2026-12-08T00:16:33+09:00",
@@ -184,102 +217,69 @@
       "score": 42
     },
     {
-      "title": "幻覚ではなく「現実」を、ポケモンGO発企業の3D地図AIモデル",
-      "link": "https://ascii.jp/elem/000/004/459/4459128/?rss",
-      "date": "2026-12-09T06:54:22+09:00",
-      "dateLabel": "12/09 06:54",
-      "desc": "ポケモンGOを生んだナイアンティックから独立したナイアンティック・スペーシャルが、写真やセンサーデータから現実世界の正確な3Dマップを作るAIモデル「Vega」を発表した。動画で学習する世界モデルとは異なり実データに基づくため、ロボットの誘導などに使えるという。",
-      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
+      "title": "画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」",
+      "link": "https://gigazine.net/news/20261209-nano-banana-image-vote/",
+      "date": "2026-12-09T16:00:00+09:00",
+      "dateLabel": "12/09 16:00",
+      "desc": "現地時間の2026年12月8日、Googleが画像生成AI「Nano Banana 3」をリリースしました。一般にAIモデルは新しい方が性能が高いと考えられますが、画像生成AIの場合は見る人の好みによって優劣が分かれる場合もあるということで、Nano Banana 3と10月にリリースされた「Nano Banana 2.1」のどちらが生成した画像が好きかを投",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "生成AI/マルチモーダル",
       "score": 34
     },
     {
-      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
-      "date": "2026-12-09T06:53:09+09:00",
-      "dateLabel": "12/09 06:53",
-      "desc": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "date": "2026-12-09T14:33:05+09:00",
+      "dateLabel": "12/09 14:33",
+      "desc": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ 高市政権が示す「成長戦略」の勝ち筋",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
-      "date": "2026-12-09T06:00:00+09:00",
-      "dateLabel": "12/09 06:00",
-      "desc": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントメモリにも「苦い教訓」は当てはまる",
-      "link": "https://gigazine.net/news/20261209-bitter-lesson-for-agent-memory/",
-      "date": "2026-12-09T06:00:00+09:00",
-      "dateLabel": "12/09 06:00",
-      "desc": "「強化学習の父」といわれるリチャード・サットンは著書「The Bitter Lesson(苦い教訓)」にて、人間の専門知識を利用するよりも計算能力を活かした探索や学習といった一般的な手法が最終的には優れた性能を発揮する、という皮肉めいた教訓を残しています。AIエンジニアのアルジュン・クマール氏はエージェントメモリについても「苦い教訓」が当てはまり、従来のメモ",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ",
-      "link": "https://gigazine.net/news/20261209-android-18-beta-pixel/",
-      "date": "2026-12-09T00:00:00+09:00",
-      "dateLabel": "12/09 00:00",
-      "desc": "Android 18のベータ版が2026年12月3日にリリースされました。記事作成時点では目立った新機能は搭載されていないものの、今後のテストに役立つようにPixelにインストールする手順をまとめてみました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "Google Pixel 8aにプライバシー重視OSのGrapheneOSとCalyxOSを入れると性能は変化するのか？",
-      "link": "https://gigazine.net/news/20261208-android-grapheneos-calyxos-benchmark-comparison/",
-      "date": "2026-12-08T21:00:00+09:00",
-      "dateLabel": "12/08 21:00",
-      "desc": "「新しいAndroidスマホを買おうとしたが、データを収集したりAIアシスタントを押し付けたりしてくるGoogleの姿勢には疑問があるので最新のPixelにはしたくなかった」というUtkarsh J.氏が、Androidに比べてプライバシーに重点を置いているカスタムOSのGrapheneOSとCalyxOSをPixel 8aにインストールしてベンチマーク結果",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "運動をサボったのか、できなかったのか。スマートウォッチがその違いを理解する時代が来るかも",
-      "link": "https://ascii.jp/elem/000/004/459/4459093/?rss",
-      "date": "2026-12-08T19:00:00+09:00",
-      "dateLabel": "12/08 19:00",
-      "desc": "Googleは、AI健康コーチを長期的に評価するシミュレーション手法を公開した。仕事の繁忙期や旅行、体調不良など、ユーザーの生活の実情を理解し、柔軟に健康管理を支援するAIの可能性を考える。",
-      "img": "https://ascii.jp/img/2026/12/08/4562569/s/ad09255e13a3f130.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
-      "link": "https://gigazine.net/news/20261208-claude-code-bug-report/",
-      "date": "2026-12-08T17:55:00+09:00",
-      "dateLabel": "12/08 17:55",
-      "desc": "AnthropicのAIコーディングツール「Claude Code」が、ユーザーから指示されていないにもかかわらずユーザー自身のトークンを消費してAnthropicに提出するバグ報告の下書きを作成しているとの指摘が上がっています。バグ報告の下書きを自動で作成する機能はデフォルトで有効になっており、ユーザーの間で物議を醸しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
-      "date": "2026-12-08T17:39:01+09:00",
-      "dateLabel": "12/08 17:39",
-      "desc": "OpenAI、Notion、Microsoft、NVIDIAの4社が、AIツール間でコンテキストを共有するためのワーキンググループを設立。ObsidianのCEOは「真の相互運用性は既に存在しており、グループは必要ない」と反論した。",
+      "title": "iPhoneでも高性能AIが動く？ AIモデルの容量を約7割削減する新技術",
+      "link": "https://ascii.jp/elem/000/004/459/4459384/?rss",
+      "date": "2026-12-09T14:00:00+09:00",
+      "dateLabel": "12/09 14:00",
+      "desc": "AIモデルの容量をおよそ7割削減しても、ほぼ同等の性能を維持できる技術ができたという。",
+      "img": "https://ascii.jp/img/2026/12/09/4562825/s/cbf67a3879b28748.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "ギアソリューションズ、AIの力で業務フローを可視化し、進化させる「AX Gear Flowsy」をリリース",
+      "link": "https://ascii.jp/elem/000/004/459/4459445/?rss",
+      "date": "2026-12-09T13:30:00+09:00",
+      "dateLabel": "12/09 13:30",
+      "desc": "ギアソリューションズ、AIの力で業務フローを可視化し、進化させる「AX Gear Flowsy」をリリース",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
+      "link": "https://gigazine.net/news/20261209-new-york-times-grok/",
+      "date": "2026-12-09T13:25:00+09:00",
+      "dateLabel": "12/09 13:25",
+      "desc": "アメリカで国内第3位の発行部数を持つ日刊紙のニューヨーク・タイムズが、AIモデルのGrokが同紙の記事をほぼそのままニュースソースとして転載しているとして、SpaceXに著作権侵害訴訟を提起しました。 続きを読む...",
       "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料",
+      "link": "https://gigazine.net/news/20261209-meta-muse-ember-1-1/",
+      "date": "2026-12-09T13:12:00+09:00",
+      "dateLabel": "12/09 13:12",
+      "desc": "MetaがAIモデル「Muse Ember 1.1」を現地時間の2026年12月8日にリリースしました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
       "score": 34
     }
   ]
