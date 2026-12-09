@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T16:19:19.886267+09:00",
-  "generatedLabel": "2026/12/09 16:19",
+  "generatedAt": "2026-12-10T07:55:18.904585+09:00",
+  "generatedLabel": "2026/12/10 07:55",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 68,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 4
+      "items": 12
     },
     {
       "source": "PC Watch",
@@ -74,12 +74,12 @@
       "score": 52
     },
     {
-      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
-      "link": "https://ascii.jp/elem/000/004/458/4458354/?rss",
-      "date": "2026-12-09T15:00:00+09:00",
-      "dateLabel": "12/09 15:00",
-      "desc": "AWS 環境に反映する前のリリースPRを、Claude（claude-code-action）にレビューさせてみました。Claude が何を根拠に判定しているかと、そのためのPR本文の設計をまとめます。",
-      "img": "https://ascii.jp/img/2026/12/07/4561715/s/da73da4d255770ad.png",
+      "title": "育てたAIをチームで共有、法人向けAI基盤の新機能",
+      "link": "https://ascii.jp/elem/000/004/459/4459432/?rss",
+      "date": "2026-12-10T07:00:00+09:00",
+      "dateLabel": "12/10 07:00",
+      "desc": "株式会社LayerXは12月4日、エンタープライズ向けAIエージェントプラットフォーム「Ai Workforce」の新機能「Shaping Agent」を発表した。Ai Workforceは社内の情報を知識基盤として整え、実務の実行や権限管理、コスト制御などを一体提供する基盤で、幅広い業務でのAI活用の分断を防ぐ狙いを持つ。",
+      "img": "https://ascii.jp/img/2026/12/09/4562938/s/a253977abcdc4a01.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
       "score": 50
@@ -96,15 +96,48 @@
       "score": 50
     },
     {
-      "title": "API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
-      "date": "2026-12-09T07:00:00+09:00",
-      "dateLabel": "12/09 07:00",
-      "desc": "主要LLMがほぼ毎月更新されAPI料金に最大80倍の差が生じる中、コストを抑えつつ業務成果を出すためには「最上位」「バランス型」「軽量」クラスの各モデルをどう使い分ければよいのか。",
+      "title": "ChatGPTとClaudeをSlackとつないだら？ AIを使い倒す先回り仕事術",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003870/",
+      "date": "2026-12-10T07:00:00+09:00",
+      "dateLabel": "12/10 07:00",
+      "desc": "SlackにAIエージェントを招き入れる動きが広がっているが、実際に楽になる業務や注意すべき点などを正しく理解できているだろうか。標準機能の「Slackbot」と外部AIエージェントの「Claude Tag」「ChatGPT dots」を使い込む現場の工夫から、導入の勘所を探る。",
       "img": "",
       "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "Nano Banana 3は無料でどこまで使える？ 話題のレイヤー分けは有料プランから",
+      "link": "https://ascii.jp/elem/000/004/459/4459582/?rss",
+      "date": "2026-12-10T07:00:00+09:00",
+      "dateLabel": "12/10 07:00",
+      "desc": "Googleは画像生成AIの新モデル「Nano Banana 3」を発表した。画像の部分編集や背景の透過、レイヤー分けなど編集機能が強化された。無料と有料プランの機能の違いや使い方を紹介する。",
+      "img": "https://ascii.jp/img/2026/12/09/4563225/s/34c2e5b8ea271f8f.png",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 42
+    },
+    {
+      "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
+      "link": "https://gigazine.net/news/20261209-claude-math-statements/",
+      "date": "2026-12-09T19:52:00+09:00",
+      "dateLabel": "12/09 19:52",
+      "desc": "AI開発企業のAnthropicに所属する数学者のレベント・アルポゲ氏が、AIモデルの「Claude」を活用して数学の難問として知られる「ABC予想」や「ヴォイタ予想」など数論における複数の重要な予想の証明に成功したと発表しました。アルポゲ氏は2026年11月にもClaudeとともにリーマン予想の証明に成功したと発表しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 50
+      "score": 42
+    },
+    {
+      "title": "暗号研究へのAI利用を制限する動きがなぜ問題なのかを暗号学者が解説",
+      "link": "https://gigazine.net/news/20261209-restricting-llm-cryptography-research-bad/",
+      "date": "2026-12-09T19:00:00+09:00",
+      "dateLabel": "12/09 19:00",
+      "desc": "2026年11月末、「AIがインターネットの安全性を支える暗号技術を突破した」といううわさが広まって以降、政府機関やAI開発企業によって暗号研究へのAI利用を制限する動きが急速に進んでいます。これに対しアメリカ・ミシガン大学の暗号研究者であるポール・グラブス助教が、「暗号解読におけるLLMの使用を制限することがなぜ悪いのか」と題したブログを公開しました。 続",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 42
     },
     {
       "title": "OpenAIは「AIエージェントの暴走」を阻止するためにどのような取り組みを進めているのか？",
@@ -115,17 +148,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "マイクロソフトCEO「AIの安全対策待ったなし」 危険なAIの法規制求める",
-      "link": "https://ascii.jp/elem/000/004/459/4459308/?rss",
-      "date": "2026-12-09T13:35:00+09:00",
-      "dateLabel": "12/09 13:35",
-      "desc": "マイクロソフトのサティア・ナデラCEOは12月8日、AIの安全対策は待てないとして、危険なAI能力の開発・利用への法的制限や、最先端モデルへの政府による評価など、5分野での行動を求める投稿をXに公開した。",
-      "img": "https://ascii.jp/img/2026/12/09/4562812/s/5cbf8424410a91f9.png",
-      "src": "ASCII.jp",
-      "cat": "規制/安全",
       "score": 42
     },
     {
@@ -173,36 +195,14 @@
       "score": 42
     },
     {
-      "title": "ChatGPTのAIエージェントDotに専用メールアドレスを持たせることができる「Dotmail」発表",
-      "link": "https://gigazine.net/news/20261209-openai-chatgpt-dotmail/",
-      "date": "2026-12-09T10:40:00+09:00",
-      "dateLabel": "12/09 10:40",
-      "desc": "ChatGPTのAIエージェント・Dotに専用のメールアドレスを持たせることができる「Dotmail」が発表されました。Dotmailを使えばメールの受信トレイをChatGPTに接続していなくても、メールをDotsに読み込ませたり、メールでDotsにタスクを指示したりすることが可能です。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "Anthropic、「Claude」での暗号解読を禁止",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-      "date": "2026-12-09T07:32:55+09:00",
-      "dateLabel": "12/09 07:32",
-      "desc": "Anthropicは、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破る手法の開発や、安全性の前提となる数学的問題の解決にClaudeを使うことを禁止した。併せて「Opus 5.5」などでの保護措置も拡大し、「Cyber Verification Program」参加者を含む全顧客に適用する。",
+      "title": "API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
+      "date": "2026-12-09T07:00:00+09:00",
+      "dateLabel": "12/09 07:00",
+      "desc": "主要LLMがほぼ毎月更新されAPI料金に最大80倍の差が生じる中、コストを抑えつつ業務成果を出すためには「最上位」「バランス型」「軽量」クラスの各モデルをどう使い分ければよいのか。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 42
-    },
-    {
-      "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
-      "link": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
-      "date": "2026-12-08T20:00:00+09:00",
-      "dateLabel": "12/08 20:00",
-      "desc": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、動画生成AIモデル28種類のAPI利用料金を比較した結果を公開しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "生成AI/マルチモーダル",
+      "cat": "LLM/モデル",
       "score": 42
     },
     {
@@ -217,69 +217,69 @@
       "score": 42
     },
     {
-      "title": "画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」",
-      "link": "https://gigazine.net/news/20261209-nano-banana-image-vote/",
-      "date": "2026-12-09T16:00:00+09:00",
-      "dateLabel": "12/09 16:00",
-      "desc": "現地時間の2026年12月8日、Googleが画像生成AI「Nano Banana 3」をリリースしました。一般にAIモデルは新しい方が性能が高いと考えられますが、画像生成AIの場合は見る人の好みによって優劣が分かれる場合もあるということで、Nano Banana 3と10月にリリースされた「Nano Banana 2.1」のどちらが生成した画像が好きかを投",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "生成AI/マルチモーダル",
-      "score": 34
-    },
-    {
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-      "date": "2026-12-09T14:33:05+09:00",
-      "dateLabel": "12/09 14:33",
-      "desc": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "date": "2026-12-10T06:50:24+09:00",
+      "dateLabel": "12/10 06:50",
+      "desc": "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。発見から影響調査、暫定防御策の開発・検証まで米OpenAIのAIモデルやCodexが活用された。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "iPhoneでも高性能AIが動く？ AIモデルの容量を約7割削減する新技術",
-      "link": "https://ascii.jp/elem/000/004/459/4459384/?rss",
-      "date": "2026-12-09T14:00:00+09:00",
-      "dateLabel": "12/09 14:00",
-      "desc": "AIモデルの容量をおよそ7割削減しても、ほぼ同等の性能を維持できる技術ができたという。",
-      "img": "https://ascii.jp/img/2026/12/09/4562825/s/cbf67a3879b28748.png",
+      "title": "1年頑張ったご褒美に！ 漆黒ボディが美しいプレミアムノートPC「VAIO SX14-R」",
+      "link": "https://ascii.jp/elem/000/004/459/4459412/?rss",
+      "date": "2026-12-09T21:00:00+09:00",
+      "dateLabel": "12/09 21:00",
+      "desc": "漆黒のボディに高性能プロセッサーやAI機能を搭載した「VAIO SX14-R ALL BLACK EDITION」。隠し刻印キーボードなど、細部まで黒にこだわった特別仕様のノートPCです。",
+      "img": "https://ascii.jp/img/2026/12/09/4562872/s/c7515fa57081e168.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "ギアソリューションズ、AIの力で業務フローを可視化し、進化させる「AX Gear Flowsy」をリリース",
-      "link": "https://ascii.jp/elem/000/004/459/4459445/?rss",
-      "date": "2026-12-09T13:30:00+09:00",
-      "dateLabel": "12/09 13:30",
-      "desc": "ギアソリューションズ、AIの力で業務フローを可視化し、進化させる「AX Gear Flowsy」をリリース",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "title": "「2026年のAIまとめ」をOpenRouterが発表、2026年はAIエージェントが使用するトークン数が人間を上回る",
+      "link": "https://gigazine.net/news/20261209-openrouter-state-of-ai/",
+      "date": "2026-12-09T21:00:00+09:00",
+      "dateLabel": "12/09 21:00",
+      "desc": "複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、2026年の利用実績からAIの動向をまとめました。2026年はOpenRouter上で合計3.13京トークンが消費されたとのことです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "写真や動画から3D空間を生成できるフィジカルAI向け基盤モデル「Vega」をNiantic Spatialが発表",
+      "link": "https://gigazine.net/news/20261209-vega-niantic-spatial/",
+      "date": "2026-12-09T20:27:00+09:00",
+      "dateLabel": "12/09 20:27",
+      "desc": "Niantic SpatialがフィジカルAI向け実世界基盤モデル「Vega」を発表しました、Vega 登場 | Niantic Spatial, Inc.https://www.nianticspatial.com/blog/vegaVega：あらゆる空間データを統合して扱う、マルチモーダルな統合モデル | Niantic Spatial, Inc.htt",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "クリエイターPC、デカすぎる問題を解決！ 高性能なのにデスクを占領しない「DAIV KM」に注目",
+      "link": "https://ascii.jp/elem/000/004/459/4459406/?rss",
+      "date": "2026-12-09T20:00:00+09:00",
+      "dateLabel": "12/09 20:00",
+      "desc": "マンガ・イラスト制作や動画編集に対応するクリエイター向けPC「DAIV KM-I5G60」。GeForce RTX 5060や1TB SSDを搭載し、コンパクトなミニタワーケースを採用しています。",
+      "img": "https://ascii.jp/img/2026/12/09/4562821/s/e3dae31c07da8bb6.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
-      "link": "https://gigazine.net/news/20261209-new-york-times-grok/",
-      "date": "2026-12-09T13:25:00+09:00",
-      "dateLabel": "12/09 13:25",
-      "desc": "アメリカで国内第3位の発行部数を持つ日刊紙のニューヨーク・タイムズが、AIモデルのGrokが同紙の記事をほぼそのままニュースソースとして転載しているとして、SpaceXに著作権侵害訴訟を提起しました。 続きを読む...",
+      "title": "「Windows Update」2026年12月版の修正対象はゼロデイ脆弱性4件を含む過去最多の1541件、OpenAIのDaybreakモデルを使用して見つかった脆弱性も",
+      "link": "https://gigazine.net/news/20261209-windows-update/",
+      "date": "2026-12-09T18:50:00+09:00",
+      "dateLabel": "12/09 18:50",
+      "desc": "Windowsのセキュリティ更新プログラムやバグ修正を配信する毎月恒例のWindows Updateが公開されました。2026年最後の「Patch Tuesday」アップデートは、2025年最後に配信された「最悪のPatch Tuesday」と並ぶほど大量の脆弱性修正を含んでいて、セキュリティ面で重要なものとなっています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料",
-      "link": "https://gigazine.net/news/20261209-meta-muse-ember-1-1/",
-      "date": "2026-12-09T13:12:00+09:00",
-      "dateLabel": "12/09 13:12",
-      "desc": "MetaがAIモデル「Muse Ember 1.1」を現地時間の2026年12月8日にリリースしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
+      "cat": "LLM/モデル",
       "score": 34
     }
   ]
