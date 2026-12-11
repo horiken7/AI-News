@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T13:05:47.216556+09:00",
-  "generatedLabel": "2026/12/11 13:05",
+  "generatedAt": "2026-12-12T06:33:49.442139+09:00",
+  "generatedLabel": "2026/12/12 06:33",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 64,
+  "candidates": 53,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 10
+      "items": 3
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 11
     },
     {
       "source": "CNET Japan",
@@ -96,28 +96,6 @@
       "score": 50
     },
     {
-      "title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘",
-      "link": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
-      "date": "2026-12-10T19:05:00+09:00",
-      "dateLabel": "12/10 19:05",
-      "desc": "AI開発企業のAnthropicが2026年12月9日に、AIの事前学習に用いられるデータが、人間の意図に反するAIの振る舞いを引き起こす大きな要因になり得るという研究結果を発表しました。AIの安全性を検証するために公開された研究論文や実験データが、かえってAIに有害な振る舞いを学習させてしまったとみられるケースも確認されています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
-    },
-    {
-      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "date": "2026-12-10T09:05:07+09:00",
-      "dateLabel": "12/10 09:05",
-      "desc": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 50
-    },
-    {
       "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
       "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
       "date": "2026-12-04T00:29:28+09:00",
@@ -129,6 +107,28 @@
       "score": 48
     },
     {
+      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
+      "link": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+      "date": "2026-12-11T18:37:00+09:00",
+      "dateLabel": "12/11 18:37",
+      "desc": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "date": "2026-12-11T18:00:00+09:00",
+      "dateLabel": "12/11 18:00",
+      "desc": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
       "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
       "date": "2026-12-11T09:38:05+09:00",
@@ -137,39 +137,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "マツダがOpenAIと協力して自動車開発にAIを活用する取り組みを進行中、Astraが「CX-5の空力最適化」「衝突安全性の向上」などに役立つ",
-      "link": "https://gigazine.net/news/20261210-mazda-openai-automotive-design/",
-      "date": "2026-12-10T18:02:00+09:00",
-      "dateLabel": "12/10 18:02",
-      "desc": "OpenAIが、自動車メーカーのマツダにおけるAIの導入事例を公開しました。マツダはOpenAIのフラッグシップモデルであるAstraシリーズを用いて自動車の設計改善などに取り組んでいるそうです。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 42
-    },
-    {
-      "title": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠開示手続きで指摘される",
-      "link": "https://gigazine.net/news/20261210-anthropic-ceo-torrent/",
-      "date": "2026-12-10T13:52:00+09:00",
-      "dateLabel": "12/10 13:52",
-      "desc": "AI「Claude」の開発元であるAnthropicは、著作権で保護されている楽曲を違法に入手してAIのトレーニングに利用したとして、複数の音楽レーベルから訴えられています。修正訴状の中で、Anthropicのダリオ・アモデイCEOが、共同創設者であるベンジャミン・マン氏とBitTorrentでファイルを入手することについて話し合っていたと指摘されています。",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 42
-    },
-    {
-      "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
-      "date": "2026-12-10T08:00:00+09:00",
-      "dateLabel": "12/10 08:00",
-      "desc": "Anthropicは、AIエージェントをアクセス制御するOAuthベースのオープン標準「WAG」のサポートを発表した。共有APIキーを不要にし、エージェント単位の追跡や権限管理を可能にする。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
@@ -184,6 +151,39 @@
       "score": 36
     },
     {
+      "title": "Core i7とRTX 5050搭載で18万円切り！ MSIのゲーミングノートPCがAmazonのタイムセールで2万円引き",
+      "link": "https://ascii.jp/elem/000/004/459/4459870/?rss",
+      "date": "2026-12-11T21:50:00+09:00",
+      "dateLabel": "12/11 21:50",
+      "desc": "MSIのゲーミングノートPC「Cyborg 15 C13W」がAmazonのタイムセール対象。過去価格199,800円から10％オフの179,800円で販売中。Core i7とGeForce RTX 5050 Laptop GPUを搭載し、15.6型液晶は144Hz表示に対応する。PCゲームはもちろん、動画視聴や画像・動画編集など、普段使いまで1台でこなせる",
+      "img": "https://ascii.jp/img/2026/12/10/4563426/s/343bd3adaf353181.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "ロゴもキーボードも黒で統一！ 見た目も性能もプレミアムな「VAIO SX12」が最大3万5000円オフ",
+      "link": "https://ascii.jp/elem/000/004/460/4460236/?rss",
+      "date": "2026-12-11T20:00:00+09:00",
+      "dateLabel": "12/11 20:00",
+      "desc": "黒で統一されたデザインが目を引くVAIO SX12 ALL BLACK EDITION。最軽量構成時で約899gのコンパクトボディに、長時間駆動や充実した接続端子を備えています。",
+      "img": "https://ascii.jp/img/2026/12/11/4564032/s/567c68ff83ab8351.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "ChatGPTは電気と水をどれくらい消費するのか？",
+      "link": "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/",
+      "date": "2026-12-11T13:19:00+09:00",
+      "dateLabel": "12/11 13:19",
+      "desc": "OpenAIが「AIが質問に答えるためにどれほどの水と電力が必要なのか？」について調査し、その結果を公表しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
       "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
       "link": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
       "date": "2026-12-11T12:54:00+09:00",
@@ -192,17 +192,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "RTX 5070 Tiに240Hz液晶！ MSIのゲーミングノートPC「Raider」が7万円引きの43万9800円に",
-      "link": "https://ascii.jp/elem/000/004/459/4459919/?rss",
-      "date": "2026-12-11T12:50:00+09:00",
-      "dateLabel": "12/11 12:50",
-      "desc": "MSIのゲーミングノートPC「Raider A16 HX B8W」がAmazonのタイムセール対象。過去価格509,800円から14％オフの439,800円で販売中。Ryzen 7 8840HXとGeForce RTX 5070 Ti Laptop GPU、32GBメモリ、1TB SSDを搭載し、16型液晶はWQXGA・240Hz表示に対応する。",
-      "img": "https://ascii.jp/img/2026/12/10/4563487/s/2a836cb928bb869e.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -217,50 +206,6 @@
       "score": 34
     },
     {
-      "title": "会議の録音から資料作成まで！ PLAUDの会話型AI「Plaud One」、eSIM搭載で12月14日発売",
-      "link": "https://ascii.jp/elem/000/004/460/4460075/?rss",
-      "date": "2026-12-11T12:30:00+09:00",
-      "dateLabel": "12/11 12:30",
-      "desc": "PLAUDは、会話型ウェアラブルAI「Plaud One」を12月14日に3万6300円で国内発売する。録音対応イヤホンとeSIM内蔵充電ケースを組み合わせ、文字起こし・要約から資料作成、タスク実行まで支援。GmailやSlackなどと連携し、4G LTE通信エリア内ではスマホやWi-Fiを介さずAIエージェントを利用できる。",
-      "img": "https://ascii.jp/img/2026/12/11/4563885/s/0a30aab30ebea71d.png",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "RTX 3050搭載、ミルキーホワイトの「LEVELθ」発売 15.6型ゲーミングノートが14万9800円から",
-      "link": "https://ascii.jp/elem/000/004/460/4460072/?rss",
-      "date": "2026-12-11T12:00:00+09:00",
-      "dateLabel": "12/11 12:00",
-      "desc": "ユニットコムは、ミルキーホワイトの15.6型ゲーミングノートPC「LEVELθ」を12月11日に発売。GeForce RTX 3050 Laptop GPU、フルHD非光沢ディスプレイ、Wi-Fi 6Eを搭載する。Core i5-13420Hモデルは14万9800円、Core 7 240Hモデルは17万9800円。BTOにも対応する。",
-      "img": "https://ascii.jp/img/2026/12/11/4563875/s/98d74c6d897705d6.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "ゲーミングスマホ冬の時代!? ROG Phone終焉からの大逆襲！ 空冷ファン＆水冷スマホが続々登場の2026年",
-      "link": "https://ascii.jp/elem/000/004/454/4454787/?rss",
-      "date": "2026-12-11T12:00:00+09:00",
-      "dateLabel": "12/11 12:00",
-      "desc": "ASUSがROG Phoneの新機種投入を停止した2026年、ゲーミングスマホ市場では冷却性能の進化が加速しました。独走するREDMAGICの空冷＋水冷モデルをはじめ、世界初のデュアルファン搭載機や他社の水冷スマホなど、自作PCさながらの最新トレンドを解説します。",
-      "img": "https://ascii.jp/img/2026/11/25/4556765/s/e589c26e82edb898.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "【日本私立大学連盟の加盟大学115校を調査】生成AIの利用の指針の公開ページを確認できたのは81校（70.4%）。課題・レポートの扱いは71.3%が授業担当の教員に委ねる",
-      "link": "https://ascii.jp/elem/000/004/460/4460170/?rss",
-      "date": "2026-12-11T11:00:00+09:00",
-      "dateLabel": "12/11 11:00",
-      "desc": "【日本私立大学連盟の加盟大学115校を調査】生成AIの利用の指針の公開ページを確認できたのは81校（70.4%）。課題・レポートの扱いは71.3%が授業担当の教員に委ねる",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "生成AI/マルチモーダル",
-      "score": 34
-    },
-    {
       "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
       "date": "2026-12-11T07:00:00+09:00",
@@ -272,15 +217,70 @@
       "score": 34
     },
     {
-      "title": "Copilotエージェントとは？できること・作り方・料金を初心者向けに解説",
-      "link": "https://ainow.ai/2026/12/11/278666/?utm_source=rss&utm_medium=rss&utm_campaign=copilot%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593%25e3%2581%25a8%25e3%2583%25bb%25e4%25bd%259c%25e3%2582%258a%25e6%2596%25b9%25e3%2583%25bb%25e6%2596%2599%25e9%2587%2591",
-      "date": "2026-12-11T00:18:13+09:00",
-      "dateLabel": "12/11 00:18",
-      "desc": "Copilotエージェントとは、特定の業務の手順と参照するデータを覚えさせ、その仕事を専任で受け持つように設定したCopilotです。 「Copilotにエージェント機能があると聞いたが、普段のCopilot Chatと... The post Copilotエージェントとは？できること・作り方・料金を初心者向けに解説 first appeared on A",
+      "title": "初期設定は3ステップ、写真の分類はAIにおまかせ。UGREENの家庭向けNASが10％オフ！",
+      "link": "https://ascii.jp/elem/000/004/459/4459741/?rss",
+      "date": "2026-12-11T19:50:00+09:00",
+      "dateLabel": "12/11 19:50",
+      "desc": "UGREENの家庭向けNAS「NASync DH2300」がAmazonで割引対象。参考価格36,880円から10％オフの33,190円で販売中。HDD・SSDは別売りだが、月額料金不要の自分専用クラウドを構築でき、スマホの写真や動画の自動バックアップからAIによる写真整理までこなせる。",
+      "img": "https://ascii.jp/img/2026/12/10/4563307/s/8b4cbbadbe83933b.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "date": "2026-12-11T16:00:00+09:00",
+      "dateLabel": "12/11 16:00",
+      "desc": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
       "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 34
+      "src": "ITmedia AI+",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "NVIDIAのCEOに復帰したジェンスン・フアンの給料が1ドルに",
+      "link": "https://gigazine.net/news/20261211-jensen-huang-pay/",
+      "date": "2026-12-11T14:43:00+09:00",
+      "dateLabel": "12/11 14:43",
+      "desc": "NVIDIAのジェンスン・フアン氏は、中国のスパイであることが疑われている女性との不倫が発覚したことで2026年11月12日にCEOを辞任した後、11月23日にCEOに復帰しました。NVIDIAがアメリカ証券取引委員会(SEC)へ提出した書類の中で、再任したフアンCEOの年間基本給を1ドル(約160円)に減額することを決定したと記しています。 続きを読む..",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "Googleのスマートグラス「Google Intelligent Eyewear」販売開始、実物はどんな感じか？",
+      "link": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
+      "date": "2026-12-11T13:25:00+09:00",
+      "dateLabel": "12/11 13:25",
+      "desc": "GoogleがSamsungやメガネブランドのGentle Monster、Warby Parkerと共同で開発したスマートグラス「Google Intelligent Eyewear」が2026年12月10日に発売されました。AIアシスタントのGeminiを搭載し、スマートフォンを取り出すことなくさまざまな操作が可能なGoogle Intelligent ",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "画像・動画・テキスト・音声をすべてコードで生成して1つのSVGファイルにまとめられるAI「Qwen-SVG」をAlibabaが発表",
+      "link": "https://gigazine.net/news/20261211-qwen-svg/",
+      "date": "2026-12-11T12:17:00+09:00",
+      "dateLabel": "12/11 12:17",
+      "desc": "中国のAlibabaのAI開発チームであるQwenチームが、画像や動画、テキスト、音声をすべてコードとして生成するAI「Qwen-SVG」を発表しました。Qwen-SVGは異なる種類のメディアを1つのSVGファイルにまとめることが可能で、生成後もコードを書き換えることで個々の構成要素を編集できます。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "date": "2026-12-11T12:00:00+09:00",
+      "dateLabel": "12/11 12:00",
+      "desc": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "生成AI/マルチモーダル",
+      "score": 26
     }
   ]
 }
