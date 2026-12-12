@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:33:49.442139+09:00",
-  "generatedLabel": "2026/12/12 06:33",
+  "generatedAt": "2026-12-12T20:36:06.489416+09:00",
+  "generatedLabel": "2026/12/12 20:36",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 53,
@@ -63,37 +63,15 @@
   ],
   "articles": [
     {
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "date": "2026-12-11T11:14:25+09:00",
-      "dateLabel": "12/11 11:14",
-      "desc": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "date": "2026-12-12T09:26:31+09:00",
+      "dateLabel": "12/12 09:26",
+      "desc": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 50
-    },
-    {
-      "title": "自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有",
-      "link": "https://gigazine.net/news/20261211-claude-duet/",
-      "date": "2026-12-11T10:40:00+09:00",
-      "dateLabel": "12/11 10:40",
-      "desc": "AnthropicがAIエージェント「Claude Duet」を正式リリースしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 50
-    },
-    {
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-      "date": "2026-12-11T08:27:01+09:00",
-      "dateLabel": "12/11 08:27",
-      "desc": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 50
+      "cat": "LLM/モデル",
+      "score": 58
     },
     {
       "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
@@ -107,36 +85,36 @@
       "score": 48
     },
     {
-      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
-      "link": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
-      "date": "2026-12-11T18:37:00+09:00",
-      "dateLabel": "12/11 18:37",
-      "desc": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 続きを読む...",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "link": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "date": "2026-12-12T16:15:00+09:00",
+      "dateLabel": "12/12 16:15",
+      "desc": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+      "date": "2026-12-11T11:14:25+09:00",
+      "dateLabel": "12/11 11:14",
+      "desc": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。",
+      "img": "",
+      "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "date": "2026-12-11T18:00:00+09:00",
-      "dateLabel": "12/11 18:00",
-      "desc": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+      "date": "2026-12-11T08:27:01+09:00",
+      "dateLabel": "12/11 08:27",
+      "desc": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 42
-    },
-    {
-      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-      "date": "2026-12-11T09:38:05+09:00",
-      "dateLabel": "12/11 09:38",
-      "desc": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
+      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
@@ -151,26 +129,92 @@
       "score": 36
     },
     {
-      "title": "Core i7とRTX 5050搭載で18万円切り！ MSIのゲーミングノートPCがAmazonのタイムセールで2万円引き",
-      "link": "https://ascii.jp/elem/000/004/459/4459870/?rss",
-      "date": "2026-12-11T21:50:00+09:00",
-      "dateLabel": "12/11 21:50",
-      "desc": "MSIのゲーミングノートPC「Cyborg 15 C13W」がAmazonのタイムセール対象。過去価格199,800円から10％オフの179,800円で販売中。Core i7とGeForce RTX 5050 Laptop GPUを搭載し、15.6型液晶は144Hz表示に対応する。PCゲームはもちろん、動画視聴や画像・動画編集など、普段使いまで1台でこなせる",
-      "img": "https://ascii.jp/img/2026/12/10/4563426/s/343bd3adaf353181.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "link": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "date": "2026-12-12T18:00:00+09:00",
+      "dateLabel": "12/12 18:00",
+      "desc": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコー",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
-      "title": "ロゴもキーボードも黒で統一！ 見た目も性能もプレミアムな「VAIO SX12」が最大3万5000円オフ",
-      "link": "https://ascii.jp/elem/000/004/460/4460236/?rss",
-      "date": "2026-12-11T20:00:00+09:00",
-      "dateLabel": "12/11 20:00",
-      "desc": "黒で統一されたデザインが目を引くVAIO SX12 ALL BLACK EDITION。最軽量構成時で約899gのコンパクトボディに、長時間駆動や充実した接続端子を備えています。",
-      "img": "https://ascii.jp/img/2026/12/11/4564032/s/567c68ff83ab8351.jpg",
+      "title": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
+      "link": "https://ascii.jp/elem/000/004/460/4460424/?rss",
+      "date": "2026-12-12T15:32:04+09:00",
+      "dateLabel": "12/12 15:32",
+      "desc": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
+    },
+    {
+      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
+      "link": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+      "date": "2026-12-11T18:37:00+09:00",
+      "dateLabel": "12/11 18:37",
+      "desc": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "date": "2026-12-11T18:00:00+09:00",
+      "dateLabel": "12/11 18:00",
+      "desc": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+      "date": "2026-12-11T09:38:05+09:00",
+      "dateLabel": "12/11 09:38",
+      "desc": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "約1.05kgからの14型！ VAIO「SX14」は持ち歩き仕事にピッタリ",
+      "link": "https://ascii.jp/elem/000/004/460/4460247/?rss",
+      "date": "2026-12-12T12:00:00+09:00",
+      "dateLabel": "12/12 12:00",
+      "desc": "毎日持ち歩くPCは軽く、バッテリーも長くもってほしい。そんな人にピッタリなのがVAIOの「SX14」だ。",
+      "img": "https://ascii.jp/img/2026/12/11/4564109/s/7a670cd8292b7fca.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "RTX 5090 Laptop搭載の18型！ DAIV「N8-I9G90BK-A」は重い制作作業に最適",
+      "link": "https://ascii.jp/elem/000/004/460/4460246/?rss",
+      "date": "2026-12-12T12:00:00+09:00",
+      "dateLabel": "12/12 12:00",
+      "desc": "3D制作や動画編集を、ノートPCでも本格的に進めたい。そんな人にお勧めしたいのがマウスコンピューターのDAIV「N8-I9G90BK-A」だ。",
+      "img": "https://ascii.jp/img/2026/12/11/4564107/s/c200964c49accf74.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+      "link": "https://gigazine.net/news/20261212-tsuzuri/",
+      "date": "2026-12-12T12:00:00+09:00",
+      "dateLabel": "12/12 12:00",
+      "desc": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
     },
     {
       "title": "ChatGPTは電気と水をどれくらい消費するのか？",
@@ -181,7 +225,7 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
+      "score": 26
     },
     {
       "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
@@ -192,7 +236,7 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
+      "score": 26
     },
     {
       "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
@@ -203,7 +247,7 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 34
+      "score": 26
     },
     {
       "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
@@ -214,72 +258,28 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "初期設定は3ステップ、写真の分類はAIにおまかせ。UGREENの家庭向けNASが10％オフ！",
-      "link": "https://ascii.jp/elem/000/004/459/4459741/?rss",
-      "date": "2026-12-11T19:50:00+09:00",
-      "dateLabel": "12/11 19:50",
-      "desc": "UGREENの家庭向けNAS「NASync DH2300」がAmazonで割引対象。参考価格36,880円から10％オフの33,190円で販売中。HDD・SSDは別売りだが、月額料金不要の自分専用クラウドを構築でき、スマホの写真や動画の自動バックアップからAIによる写真整理までこなせる。",
-      "img": "https://ascii.jp/img/2026/12/10/4563307/s/8b4cbbadbe83933b.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-      "date": "2026-12-11T16:00:00+09:00",
-      "dateLabel": "12/11 16:00",
-      "desc": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
+      "title": "Copilotエージェントとは？できること・作り方・料金を初心者向けに解説",
+      "link": "https://ainow.ai/2026/12/11/278666/?utm_source=rss&utm_medium=rss&utm_campaign=copilot%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593%25e3%2581%25a8%25e3%2583%25bb%25e4%25bd%259c%25e3%2582%258a%25e6%2596%25b9%25e3%2583%25bb%25e6%2596%2599%25e9%2587%2591",
+      "date": "2026-12-11T00:18:13+09:00",
+      "dateLabel": "12/11 00:18",
+      "desc": "Copilotエージェントとは、特定の業務の手順と参照するデータを覚えさせ、その仕事を専任で受け持つように設定したCopilotです。 「Copilotにエージェント機能があると聞いたが、普段のCopilot Chatと... The post Copilotエージェントとは？できること・作り方・料金を初心者向けに解説 first appeared on A",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "date": "2026-12-10T18:00:00+09:00",
+      "dateLabel": "12/10 18:00",
+      "desc": "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "NVIDIAのCEOに復帰したジェンスン・フアンの給料が1ドルに",
-      "link": "https://gigazine.net/news/20261211-jensen-huang-pay/",
-      "date": "2026-12-11T14:43:00+09:00",
-      "dateLabel": "12/11 14:43",
-      "desc": "NVIDIAのジェンスン・フアン氏は、中国のスパイであることが疑われている女性との不倫が発覚したことで2026年11月12日にCEOを辞任した後、11月23日にCEOに復帰しました。NVIDIAがアメリカ証券取引委員会(SEC)へ提出した書類の中で、再任したフアンCEOの年間基本給を1ドル(約160円)に減額することを決定したと記しています。 続きを読む..",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "Googleのスマートグラス「Google Intelligent Eyewear」販売開始、実物はどんな感じか？",
-      "link": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
-      "date": "2026-12-11T13:25:00+09:00",
-      "dateLabel": "12/11 13:25",
-      "desc": "GoogleがSamsungやメガネブランドのGentle Monster、Warby Parkerと共同で開発したスマートグラス「Google Intelligent Eyewear」が2026年12月10日に発売されました。AIアシスタントのGeminiを搭載し、スマートフォンを取り出すことなくさまざまな操作が可能なGoogle Intelligent ",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "画像・動画・テキスト・音声をすべてコードで生成して1つのSVGファイルにまとめられるAI「Qwen-SVG」をAlibabaが発表",
-      "link": "https://gigazine.net/news/20261211-qwen-svg/",
-      "date": "2026-12-11T12:17:00+09:00",
-      "dateLabel": "12/11 12:17",
-      "desc": "中国のAlibabaのAI開発チームであるQwenチームが、画像や動画、テキスト、音声をすべてコードとして生成するAI「Qwen-SVG」を発表しました。Qwen-SVGは異なる種類のメディアを1つのSVGファイルにまとめることが可能で、生成後もコードを書き換えることで個々の構成要素を編集できます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-      "date": "2026-12-11T12:00:00+09:00",
-      "dateLabel": "12/11 12:00",
-      "desc": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "生成AI/マルチモーダル",
+      "cat": "AIエージェント/業務",
       "score": 26
     }
   ]
