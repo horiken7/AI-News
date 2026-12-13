@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T12:31:26.766131+09:00",
-  "generatedLabel": "2026/12/13 12:31",
+  "generatedAt": "2026-12-14T03:38:35.292340+09:00",
+  "generatedLabel": "2026/12/14 03:38",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 53,
+  "candidates": 54,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 4
+      "items": 6
     },
     {
       "source": "PC Watch",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 10
+      "items": 9
     },
     {
       "source": "AINOW",
@@ -96,14 +96,14 @@
       "score": 48
     },
     {
-      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-      "link": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-      "date": "2026-12-12T16:15:00+09:00",
-      "dateLabel": "12/12 16:15",
-      "desc": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む...",
+      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
+      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
+      "date": "2026-12-14T01:53:39+09:00",
+      "dateLabel": "12/14 01:53",
+      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
@@ -140,58 +140,36 @@
       "score": 36
     },
     {
-      "title": "ゴムマリの専門業務AI-BPO、『バグ・不具合票の分析』など開発・品質の新メニュー5種を提供開始",
-      "link": "https://ascii.jp/elem/000/004/460/4460438/?rss",
-      "date": "2026-12-13T09:00:00+09:00",
-      "dateLabel": "12/13 09:00",
-      "desc": "ゴムマリの専門業務AI-BPO、『バグ・不具合票の分析』など開発・品質の新メニュー5種を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
-      "link": "https://ascii.jp/elem/000/004/460/4460439/?rss",
-      "date": "2026-12-13T08:00:00+09:00",
-      "dateLabel": "12/13 08:00",
-      "desc": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
-      "link": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
-      "date": "2026-12-12T23:50:00+09:00",
-      "dateLabel": "12/12 23:50",
-      "desc": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。 続きを読む...",
+      "title": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開",
+      "link": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
+      "date": "2026-12-13T22:00:00+09:00",
+      "dateLabel": "12/13 22:00",
+      "desc": "AI企業のAnthropicが、180か国の約50万人の人々に「AIが生活をどのように変えているか」「AIを開発する企業に何を望んでいるのか」を調査した結果の「Your thoughts on AI」を公開しています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "Aile The Shota、新曲「散るらむ」を12月16日(水)に配信リリース決定。誰にも知られず流される涙に光を当てるポップソング",
-      "link": "https://ascii.jp/elem/000/004/460/4460433/?rss",
-      "date": "2026-12-12T18:00:00+09:00",
-      "dateLabel": "12/12 18:00",
-      "desc": "Aile The Shota、新曲「散るらむ」を12月16日(水)に配信リリース決定。誰にも知られず流される涙に光を当てるポップソング",
+      "title": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
+      "link": "https://ascii.jp/elem/000/004/460/4460447/?rss",
+      "date": "2026-12-13T15:30:00+09:00",
+      "dateLabel": "12/13 15:30",
+      "desc": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
-      "link": "https://gigazine.net/news/20261212-claude-sabotages/",
-      "date": "2026-12-12T18:00:00+09:00",
-      "dateLabel": "12/12 18:00",
-      "desc": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコー",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "link": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "date": "2026-12-12T16:15:00+09:00",
+      "dateLabel": "12/12 16:15",
+      "desc": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
+      "cat": "LLM/モデル",
       "score": 34
     },
     {
@@ -228,58 +206,80 @@
       "score": 34
     },
     {
-      "title": "「Pixel Watch 5」はAIが自分に合ったフィットネスプランを作ってくれるスマートウォッチ",
-      "link": "https://ascii.jp/elem/000/004/460/4460429/?rss",
-      "date": "2026-12-13T12:00:00+09:00",
-      "dateLabel": "12/13 12:00",
-      "desc": "人気のスマートウォッチ「Pixel Watch 5」を連続レビューしています。今回はスマートウォッチには欠かせない、運動を記録する機能をチェックしてみました。",
-      "img": "https://ascii.jp/img/2026/12/13/4564567/s/68a51aa261bea8e2.jpg",
+      "title": "自律型AIエージェントとは？任せられる範囲とおすすめツール・事例を解説",
+      "link": "https://ainow.ai/2026/12/14/278682/?utm_source=rss&utm_medium=rss&utm_campaign=%25e8%2587%25aa%25e5%25be%258b%25e5%259e%258bai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2582%2589%25e3%2582%258c%25e3%2582%258b%25e7%25af%2584%25e5%259b%25b2%25e3%2581%25a8%25e3%2581%258a%25e3%2581%2599",
+      "date": "2026-12-14T02:25:32+09:00",
+      "dateLabel": "12/14 02:25",
+      "desc": "「自律型AIエージェント」という言葉を提案資料やニュースで見かけても、普通のAIエージェントと何が違うのか説明しにくいと感じていませんか。本記事では、自律型AIエージェントの定義と、どこまで任せてよいかを判断する物差しを... The post 自律型AIエージェントとは？任せられる範囲とおすすめツール・事例を解説 first appeared on AI専",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "link": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "date": "2026-12-14T00:08:28+09:00",
+      "dateLabel": "12/14 00:08",
+      "desc": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Graf...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "ペン入力ができるRTX Sparkノート＝「Lenovo Yoga 9n 2-in-1」実機レビュー",
+      "link": "https://ascii.jp/elem/000/004/460/4460328/?rss",
+      "date": "2026-12-14T00:01:00+09:00",
+      "dateLabel": "12/14 00:01",
+      "desc": "ディスプレーはタッチ操作に対応しておりタイラスペンも同梱されて、ローカルAI用途に加えて、クリエイティブワークも強く意識したマシンです",
+      "img": "https://ascii.jp/img/2026/12/11/4564227/s/796da5bb5bdd90c9.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "ChatGPTは電気と水をどれくらい消費するのか？",
-      "link": "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/",
-      "date": "2026-12-11T13:19:00+09:00",
-      "dateLabel": "12/11 13:19",
-      "desc": "OpenAIが「AIが質問に答えるためにどれほどの水と電力が必要なのか？」について調査し、その結果を公表しています。 続きを読む...",
+      "title": "VAIO最軽量の約899g！ 持ち運びに便利な12.5型ノートPC「VAIO SX12」が最大3万5000円引き",
+      "link": "https://ascii.jp/elem/000/004/459/4459996/?rss",
+      "date": "2026-12-13T21:00:00+09:00",
+      "dateLabel": "12/13 21:00",
+      "desc": "VAIOストアでは、2027年1月28日(月)9時59分まで「VAIOストア 年末年始キャンペーン」を開催中。「VAIO SX14」と「VAIO SX12」は最大35,000円引き、「VAIO SX14-R」は最大10,000円引きとなる。ALL BLACK EDITIONなどの特別仕様モデルも対象となるほか、新規会員登録でもらえるクーポンコードも併用可能だ",
+      "img": "https://ascii.jp/img/2026/12/03/4560433/s/26f477fe6feee381.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "旧世代OS風のGUIなのにAIエージェント対応なLinuxデスクトップ環境「Olo Desktop」",
+      "link": "https://gigazine.net/news/20261213-olo-desktop/",
+      "date": "2026-12-13T20:50:00+09:00",
+      "dateLabel": "12/13 20:50",
+      "desc": "LinuxではGNOMEやKDEなど自分好みのデスクトップ環境を選択できます。「Olo Desktop」は1990年代のOS「BeOS」の精神的後継システムとして開発されたLinuxデスクトップ環境で、旧世代OS風の見た目でありながら「Rust製」「AIエージェントでの操作を前提にした設計」といった先進的な特徴を備えています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
+      "cat": "AIエージェント/業務",
       "score": 26
     },
     {
-      "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
-      "link": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
-      "date": "2026-12-11T12:54:00+09:00",
-      "dateLabel": "12/11 12:54",
-      "desc": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適用した初のモデルで、「オーディオモデルの新たな時代を切り開く」とアピールされています。 続きを読む...",
+      "title": "ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ",
+      "link": "https://ascii.jp/elem/000/004/460/4460282/?rss",
+      "date": "2026-12-13T17:30:00+09:00",
+      "dateLabel": "12/13 17:30",
+      "desc": "Ludens AIのペットロボット「INU」をレビュー。言葉は話さず、目の表情やしっぽ、鳴き声で感情を伝え、持ち主の習慣を学んで変化していく。カメラなしでミリ波レーダーが気配を察知し、ネットや月額費用なしで遊べる。予定価格3万9800円、2027年2月ごろ発送予定。",
+      "img": "https://ascii.jp/img/2026/12/13/4564566/s/0a593849af651543.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 26
+    },
+    {
+      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+      "link": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+      "date": "2026-12-13T15:00:00+09:00",
+      "dateLabel": "12/13 15:00",
+      "desc": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-      "date": "2026-12-11T12:32:56+09:00",
-      "dateLabel": "12/11 12:32",
-      "desc": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-      "date": "2026-12-11T07:00:00+09:00",
-      "dateLabel": "12/11 07:00",
-      "desc": "OpenAIが「ChatGPT」と「Codex」の1回当たりの電力・水消費を自ら算出して公表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
+      "cat": "AI全般",
       "score": 26
     }
   ]
