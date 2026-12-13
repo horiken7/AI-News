@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T20:36:06.489416+09:00",
-  "generatedLabel": "2026/12/12 20:36",
+  "generatedAt": "2026-12-13T12:31:26.766131+09:00",
+  "generatedLabel": "2026/12/13 12:31",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 53,
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 11
+      "items": 10
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,17 @@
   ],
   "articles": [
     {
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "date": "2026-12-13T07:57:07+09:00",
+      "dateLabel": "12/13 07:57",
+      "desc": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
       "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
       "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
       "date": "2026-12-12T09:26:31+09:00",
@@ -71,7 +82,7 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 58
+      "score": 50
     },
     {
       "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
@@ -129,6 +140,50 @@
       "score": 36
     },
     {
+      "title": "ゴムマリの専門業務AI-BPO、『バグ・不具合票の分析』など開発・品質の新メニュー5種を提供開始",
+      "link": "https://ascii.jp/elem/000/004/460/4460438/?rss",
+      "date": "2026-12-13T09:00:00+09:00",
+      "dateLabel": "12/13 09:00",
+      "desc": "ゴムマリの専門業務AI-BPO、『バグ・不具合票の分析』など開発・品質の新メニュー5種を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
+      "link": "https://ascii.jp/elem/000/004/460/4460439/?rss",
+      "date": "2026-12-13T08:00:00+09:00",
+      "dateLabel": "12/13 08:00",
+      "desc": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+      "link": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+      "date": "2026-12-12T23:50:00+09:00",
+      "dateLabel": "12/12 23:50",
+      "desc": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "Aile The Shota、新曲「散るらむ」を12月16日(水)に配信リリース決定。誰にも知られず流される涙に光を当てるポップソング",
+      "link": "https://ascii.jp/elem/000/004/460/4460433/?rss",
+      "date": "2026-12-12T18:00:00+09:00",
+      "dateLabel": "12/12 18:00",
+      "desc": "Aile The Shota、新曲「散るらむ」を12月16日(水)に配信リリース決定。誰にも知られず流される涙に光を当てるポップソング",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
       "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
       "link": "https://gigazine.net/news/20261212-claude-sabotages/",
       "date": "2026-12-12T18:00:00+09:00",
@@ -137,17 +192,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
-      "link": "https://ascii.jp/elem/000/004/460/4460424/?rss",
-      "date": "2026-12-12T15:32:04+09:00",
-      "dateLabel": "12/12 15:32",
-      "desc": "AIアニメの演出を「魔導書」で集める新サービス「AIアニメ魔導書店」を公開 ── 4秒の動画・呪文・検証結果をそろえ、立ち読みは無料",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -184,36 +228,14 @@
       "score": 34
     },
     {
-      "title": "約1.05kgからの14型！ VAIO「SX14」は持ち歩き仕事にピッタリ",
-      "link": "https://ascii.jp/elem/000/004/460/4460247/?rss",
-      "date": "2026-12-12T12:00:00+09:00",
-      "dateLabel": "12/12 12:00",
-      "desc": "毎日持ち歩くPCは軽く、バッテリーも長くもってほしい。そんな人にピッタリなのがVAIOの「SX14」だ。",
-      "img": "https://ascii.jp/img/2026/12/11/4564109/s/7a670cd8292b7fca.png",
+      "title": "「Pixel Watch 5」はAIが自分に合ったフィットネスプランを作ってくれるスマートウォッチ",
+      "link": "https://ascii.jp/elem/000/004/460/4460429/?rss",
+      "date": "2026-12-13T12:00:00+09:00",
+      "dateLabel": "12/13 12:00",
+      "desc": "人気のスマートウォッチ「Pixel Watch 5」を連続レビューしています。今回はスマートウォッチには欠かせない、運動を記録する機能をチェックしてみました。",
+      "img": "https://ascii.jp/img/2026/12/13/4564567/s/68a51aa261bea8e2.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "RTX 5090 Laptop搭載の18型！ DAIV「N8-I9G90BK-A」は重い制作作業に最適",
-      "link": "https://ascii.jp/elem/000/004/460/4460246/?rss",
-      "date": "2026-12-12T12:00:00+09:00",
-      "dateLabel": "12/12 12:00",
-      "desc": "3D制作や動画編集を、ノートPCでも本格的に進めたい。そんな人にお勧めしたいのがマウスコンピューターのDAIV「N8-I9G90BK-A」だ。",
-      "img": "https://ascii.jp/img/2026/12/11/4564107/s/c200964c49accf74.png",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
-      "link": "https://gigazine.net/news/20261212-tsuzuri/",
-      "date": "2026-12-12T12:00:00+09:00",
-      "dateLabel": "12/12 12:00",
-      "desc": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 26
     },
     {
@@ -258,28 +280,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "Copilotエージェントとは？できること・作り方・料金を初心者向けに解説",
-      "link": "https://ainow.ai/2026/12/11/278666/?utm_source=rss&utm_medium=rss&utm_campaign=copilot%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593%25e3%2581%25a8%25e3%2583%25bb%25e4%25bd%259c%25e3%2582%258a%25e6%2596%25b9%25e3%2583%25bb%25e6%2596%2599%25e9%2587%2591",
-      "date": "2026-12-11T00:18:13+09:00",
-      "dateLabel": "12/11 00:18",
-      "desc": "Copilotエージェントとは、特定の業務の手順と参照するデータを覚えさせ、その仕事を専任で受け持つように設定したCopilotです。 「Copilotにエージェント機能があると聞いたが、普段のCopilot Chatと... The post Copilotエージェントとは？できること・作り方・料金を初心者向けに解説 first appeared on A",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
-      "date": "2026-12-10T18:00:00+09:00",
-      "dateLabel": "12/10 18:00",
-      "desc": "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
       "score": 26
     }
   ]
