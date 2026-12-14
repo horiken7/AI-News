@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T03:38:35.292340+09:00",
-  "generatedLabel": "2026/12/14 03:38",
+  "generatedAt": "2026-12-14T17:22:52.564169+09:00",
+  "generatedLabel": "2026/12/14 17:22",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 54,
+  "candidates": 59,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 6
+      "items": 2
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 10
+      "items": 18
     },
     {
       "source": "CNET Japan",
@@ -63,13 +63,13 @@
   ],
   "articles": [
     {
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "date": "2026-12-13T07:57:07+09:00",
-      "dateLabel": "12/13 07:57",
-      "desc": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
+      "link": "https://gigazine.net/news/20261214-meta-psival/",
+      "date": "2026-12-14T12:25:00+09:00",
+      "dateLabel": "12/14 12:25",
+      "desc": "個別のタスクを数カ月から数年かけて実行することを想定したベンチマーク「PSIVal」をMetaが発表しました。住宅の購入、親の介護、転職といった長期間考える必要があるタスクをAIエージェントがどれだけこなせるかを測定できます。 続きを読む...",
       "img": "",
-      "src": "ITmedia AI+",
+      "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 50
     },
@@ -96,6 +96,61 @@
       "score": 48
     },
     {
+      "title": "AIが性能を確かめながらCADを修正",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "date": "2026-12-14T14:00:00+09:00",
+      "dateLabel": "12/14 14:00",
+      "desc": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
+      "link": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+      "date": "2026-12-14T13:33:00+09:00",
+      "dateLabel": "12/14 13:33",
+      "desc": "OpenAIが2026年12月12日、社内のAIモデルを使って数学の難問として知られる「ABC予想」や「拡張リーマン予想」などを証明したとする論文を公開しました。今回の研究には、OpenAIが2026年11月に行列乗算の計算量に関する難問を解決したと発表した際に用いられた数学的理論が応用されています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
+      "link": "https://gigazine.net/news/20261214-forge-cyber-1/",
+      "date": "2026-12-14T12:40:00+09:00",
+      "dateLabel": "12/14 12:40",
+      "desc": "AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "date": "2026-12-14T12:00:00+09:00",
+      "dateLabel": "12/14 12:00",
+      "desc": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "date": "2026-12-14T07:52:31+09:00",
+      "dateLabel": "12/14 07:52",
+      "desc": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
       "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
       "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
       "date": "2026-12-14T01:53:39+09:00",
@@ -107,22 +162,11 @@
       "score": 42
     },
     {
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "date": "2026-12-11T11:14:25+09:00",
-      "dateLabel": "12/11 11:14",
-      "desc": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-      "date": "2026-12-11T08:27:01+09:00",
-      "dateLabel": "12/11 08:27",
-      "desc": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "date": "2026-12-13T07:57:07+09:00",
+      "dateLabel": "12/13 07:57",
+      "desc": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
@@ -140,147 +184,103 @@
       "score": 36
     },
     {
-      "title": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開",
-      "link": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
-      "date": "2026-12-13T22:00:00+09:00",
-      "dateLabel": "12/13 22:00",
-      "desc": "AI企業のAnthropicが、180か国の約50万人の人々に「AIが生活をどのように変えているか」「AIを開発する企業に何を望んでいるのか」を調査した結果の「Your thoughts on AI」を公開しています。 続きを読む...",
+      "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
+      "link": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+      "date": "2026-12-14T17:03:00+09:00",
+      "dateLabel": "12/14 17:03",
+      "desc": "OpenAIの元CTOであるミラ・ムラティ氏が設立したAI企業のThinking Machines Labが、ベースモデル(基盤モデル)「Inkling 2 Mini Base」を現地時間の2026年12月11日に公開しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
-      "link": "https://ascii.jp/elem/000/004/460/4460447/?rss",
-      "date": "2026-12-13T15:30:00+09:00",
-      "dateLabel": "12/13 15:30",
-      "desc": "日本のニュースを、スペイン語と英語で世界へ。MetAI、AIで運営する多言語ニュースメディア「Japon en tu Mano」を公開。自治体・出版社向けに「AI多言語メディア制作」を開始",
+      "title": "PtoB株式会社、AI検索時代の企業紹介サービス「企業クイズ」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/460/4460732/?rss",
+      "date": "2026-12-14T16:00:00+09:00",
+      "dateLabel": "12/14 16:00",
+      "desc": "PtoB株式会社、AI検索時代の企業紹介サービス「企業クイズ」を提供開始",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-      "link": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-      "date": "2026-12-12T16:15:00+09:00",
-      "dateLabel": "12/12 16:15",
-      "desc": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む...",
+      "title": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
+      "link": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
+      "date": "2026-12-14T13:21:00+09:00",
+      "dateLabel": "12/14 13:21",
+      "desc": "アメリカは最先端のAIチップが中国に渡ることを規制することでAI開発競争を優位に進めようとしていますが、中国はさまざまな手でNVIDIAの最新AIチップを密輸しており、この疑惑の中心にいるのがシンガポールの企業であるMegaspeedです。そんなMegaspeedによるAIチップの中国への密輸疑惑を調査した非営利団体の幹部が、「これは氷山の一角に過ぎない」と",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
+      "link": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
+      "date": "2026-12-14T13:02:00+09:00",
+      "dateLabel": "12/14 13:02",
+      "desc": "AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています。こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
-      "link": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
-      "date": "2026-12-11T18:37:00+09:00",
-      "dateLabel": "12/11 18:37",
-      "desc": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 続きを読む...",
+      "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
+      "link": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
+      "date": "2026-12-14T12:35:00+09:00",
+      "dateLabel": "12/14 12:35",
+      "desc": "PCでローカル実行可能な音楽生成AI「ACE Music v1 Flash」が日本時間の2026年12月12日に公開されました。無料で使えるオープンウェイトモデルでありながら商用モデルを上回る性能を発揮するとのこと。実際に使ってみたら短時間で日本語ボーカルつき楽曲を生成できたので、アプリのインストール手順から生成手順まで詳しくまとめてみました。 続きを読む.",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
+      "cat": "生成AI/マルチモーダル",
       "score": 34
     },
     {
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "date": "2026-12-11T18:00:00+09:00",
-      "dateLabel": "12/11 18:00",
-      "desc": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-      "date": "2026-12-11T09:38:05+09:00",
-      "dateLabel": "12/11 09:38",
-      "desc": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "date": "2026-12-14T11:31:32+09:00",
+      "dateLabel": "12/14 11:31",
+      "desc": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "自律型AIエージェントとは？任せられる範囲とおすすめツール・事例を解説",
-      "link": "https://ainow.ai/2026/12/14/278682/?utm_source=rss&utm_medium=rss&utm_campaign=%25e8%2587%25aa%25e5%25be%258b%25e5%259e%258bai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2582%2589%25e3%2582%258c%25e3%2582%258b%25e7%25af%2584%25e5%259b%25b2%25e3%2581%25a8%25e3%2581%258a%25e3%2581%2599",
-      "date": "2026-12-14T02:25:32+09:00",
-      "dateLabel": "12/14 02:25",
-      "desc": "「自律型AIエージェント」という言葉を提案資料やニュースで見かけても、普通のAIエージェントと何が違うのか説明しにくいと感じていませんか。本記事では、自律型AIエージェントの定義と、どこまで任せてよいかを判断する物差しを... The post 自律型AIエージェントとは？任せられる範囲とおすすめツール・事例を解説 first appeared on AI専",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
-      "link": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
-      "date": "2026-12-14T00:08:28+09:00",
-      "dateLabel": "12/14 00:08",
-      "desc": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Graf...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "ペン入力ができるRTX Sparkノート＝「Lenovo Yoga 9n 2-in-1」実機レビュー",
-      "link": "https://ascii.jp/elem/000/004/460/4460328/?rss",
-      "date": "2026-12-14T00:01:00+09:00",
-      "dateLabel": "12/14 00:01",
-      "desc": "ディスプレーはタッチ操作に対応しておりタイラスペンも同梱されて、ローカルAI用途に加えて、クリエイティブワークも強く意識したマシンです",
-      "img": "https://ascii.jp/img/2026/12/11/4564227/s/796da5bb5bdd90c9.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "VAIO最軽量の約899g！ 持ち運びに便利な12.5型ノートPC「VAIO SX12」が最大3万5000円引き",
-      "link": "https://ascii.jp/elem/000/004/459/4459996/?rss",
-      "date": "2026-12-13T21:00:00+09:00",
-      "dateLabel": "12/13 21:00",
-      "desc": "VAIOストアでは、2027年1月28日(月)9時59分まで「VAIOストア 年末年始キャンペーン」を開催中。「VAIO SX14」と「VAIO SX12」は最大35,000円引き、「VAIO SX14-R」は最大10,000円引きとなる。ALL BLACK EDITIONなどの特別仕様モデルも対象となるほか、新規会員登録でもらえるクーポンコードも併用可能だ",
-      "img": "https://ascii.jp/img/2026/12/03/4560433/s/26f477fe6feee381.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "旧世代OS風のGUIなのにAIエージェント対応なLinuxデスクトップ環境「Olo Desktop」",
-      "link": "https://gigazine.net/news/20261213-olo-desktop/",
-      "date": "2026-12-13T20:50:00+09:00",
-      "dateLabel": "12/13 20:50",
-      "desc": "LinuxではGNOMEやKDEなど自分好みのデスクトップ環境を選択できます。「Olo Desktop」は1990年代のOS「BeOS」の精神的後継システムとして開発されたLinuxデスクトップ環境で、旧世代OS風の見た目でありながら「Rust製」「AIエージェントでの操作を前提にした設計」といった先進的な特徴を備えています。 続きを読む...",
+      "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
+      "link": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
+      "date": "2026-12-14T10:14:00+09:00",
+      "dateLabel": "12/14 10:14",
+      "desc": "中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 26
+      "cat": "半導体/GPU",
+      "score": 34
     },
     {
-      "title": "ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ",
-      "link": "https://ascii.jp/elem/000/004/460/4460282/?rss",
-      "date": "2026-12-13T17:30:00+09:00",
-      "dateLabel": "12/13 17:30",
-      "desc": "Ludens AIのペットロボット「INU」をレビュー。言葉は話さず、目の表情やしっぽ、鳴き声で感情を伝え、持ち主の習慣を学んで変化していく。カメラなしでミリ波レーダーが気配を察知し、ネットや月額費用なしで遊べる。予定価格3万9800円、2027年2月ごろ発送予定。",
-      "img": "https://ascii.jp/img/2026/12/13/4564566/s/0a593849af651543.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 26
-    },
-    {
-      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
-      "link": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
-      "date": "2026-12-13T15:00:00+09:00",
-      "dateLabel": "12/13 15:00",
-      "desc": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。 続きを読む...",
+      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "date": "2026-12-14T09:21:51+09:00",
+      "dateLabel": "12/14 09:21",
+      "desc": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 26
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+      "date": "2026-12-14T07:30:00+09:00",
+      "dateLabel": "12/14 07:30",
+      "desc": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 34
     }
   ]
 }
