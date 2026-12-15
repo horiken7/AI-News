@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T17:22:52.564169+09:00",
-  "generatedLabel": "2026/12/14 17:22",
+  "generatedAt": "2026-12-15T14:52:32.495565+09:00",
+  "generatedLabel": "2026/12/15 14:52",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 59,
+  "candidates": 63,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 2
+      "items": 9
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 18
+      "items": 15
     },
     {
       "source": "CNET Japan",
@@ -63,22 +63,55 @@
   ],
   "articles": [
     {
-      "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
-      "link": "https://gigazine.net/news/20261214-meta-psival/",
-      "date": "2026-12-14T12:25:00+09:00",
-      "dateLabel": "12/14 12:25",
-      "desc": "個別のタスクを数カ月から数年かけて実行することを想定したベンチマーク「PSIVal」をMetaが発表しました。住宅の購入、親の介護、転職といった長期間考える必要があるタスクをAIエージェントがどれだけこなせるかを測定できます。 続きを読む...",
+      "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
+      "link": "https://gigazine.net/news/20261215-gemini-agent/",
+      "date": "2026-12-15T13:25:00+09:00",
+      "dateLabel": "12/15 13:25",
+      "desc": "GoogleがAIモデル・Geminiとの継続的な会話を通じてタスクを完了させる「Geminiエージェント」を無料でグローバル展開することを発表しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 50
     },
     {
-      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "date": "2026-12-12T09:26:31+09:00",
-      "dateLabel": "12/12 09:26",
-      "desc": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+      "title": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
+      "link": "https://gigazine.net/news/20261215-openai-skydive/",
+      "date": "2026-12-15T11:45:00+09:00",
+      "dateLabel": "12/15 11:45",
+      "desc": "OpenAIは2026年12月14日、音声やテキストで指示するだけでPCをリアルタイムに操作できるChatGPTの新機能「Skydive」を発表しました。従来のコンピューター操作機能と比較して最大26倍の応答速度を実現しており、ユーザーはAIと同じ画面を見ながら共同で作業を進めることができます。一方で、ChatGPTやCodexの利用枠を大量に消費するという",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
+      "link": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
+      "date": "2026-12-15T10:44:00+09:00",
+      "dateLabel": "12/15 10:44",
+      "desc": "中国企業のDeepSeekがAIモデル「DeepSeek-V4.1-Flash-1214」をオープンウェイトモデルとして無償公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "date": "2026-12-15T07:25:53+09:00",
+      "dateLabel": "12/15 07:25",
+      "desc": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージェント「Codex」と利用枠を共通化するが、利用枠を使い切っても「Instant」でのテキスト対話は引き続き無制限で利用",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "date": "2026-12-15T06:49:14+09:00",
+      "dateLabel": "12/15 06:49",
+      "desc": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日からProやBusiness Premium向けに段階的に提供し、Windows版も近く公開予定だ。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
@@ -96,92 +129,125 @@
       "score": 48
     },
     {
-      "title": "AIが性能を確かめながらCADを修正",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-      "date": "2026-12-14T14:00:00+09:00",
-      "dateLabel": "12/14 14:00",
-      "desc": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。",
+      "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+      "date": "2026-12-15T13:43:58+09:00",
+      "dateLabel": "12/15 13:43",
+      "desc": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
-      "link": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
-      "date": "2026-12-14T13:33:00+09:00",
-      "dateLabel": "12/14 13:33",
-      "desc": "OpenAIが2026年12月12日、社内のAIモデルを使って数学の難問として知られる「ABC予想」や「拡張リーマン予想」などを証明したとする論文を公開しました。今回の研究には、OpenAIが2026年11月に行列乗算の計算量に関する難問を解決したと発表した際に用いられた数学的理論が応用されています。 続きを読む...",
+      "title": "頼れる社員が、もう一人増える。企業向けAIエージェント「MyTH」提供開始",
+      "link": "https://ascii.jp/elem/000/004/461/4461068/?rss",
+      "date": "2026-12-15T13:00:00+09:00",
+      "dateLabel": "12/15 13:00",
+      "desc": "頼れる社員が、もう一人増える。企業向けAIエージェント「MyTH」提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+      "link": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+      "date": "2026-12-15T12:22:00+09:00",
+      "dateLabel": "12/15 12:22",
+      "desc": "東京大学発のベンチャー企業であるParakeetが文字起こしAI「Kanaria v1.0」を公開しました。比較的小型なモデルで、高性能GPUを搭載していないPCでもCPUだけで高速な文字起こしが可能です。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
+      "cat": "半導体/GPU",
       "score": 42
     },
     {
-      "title": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
-      "link": "https://gigazine.net/news/20261214-forge-cyber-1/",
-      "date": "2026-12-14T12:40:00+09:00",
-      "dateLabel": "12/14 12:40",
-      "desc": "AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber-1 preview」を開発したことを明らかにしました。 続きを読む...",
+      "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+      "date": "2026-12-15T10:35:41+09:00",
+      "dateLabel": "12/15 10:35",
+      "desc": "Googleは既存のエージェント機能を再編し、GmailやGoogleカレンダーなど膨大なユーザーを抱える自社サービスとの連携を強みに対抗する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
+      "link": "https://gigazine.net/news/20261214-ai-hulud/",
+      "date": "2026-12-14T18:30:00+09:00",
+      "dateLabel": "12/14 18:30",
+      "desc": "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました。Claude CodeやGemini CLI、Cursor、Visual Studio Codeが標的となっており、2026年12月10日の報告時点で約385件のGitHubリポジトリに悪意のあるファイルが仕",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
-      "date": "2026-12-14T12:00:00+09:00",
-      "dateLabel": "12/14 12:00",
-      "desc": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
-      "date": "2026-12-14T07:52:31+09:00",
-      "dateLabel": "12/14 07:52",
-      "desc": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
-      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
-      "date": "2026-12-14T01:53:39+09:00",
-      "dateLabel": "12/14 01:53",
-      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
-      "img": "",
-      "src": "AINOW",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "date": "2026-12-13T07:57:07+09:00",
-      "dateLabel": "12/13 07:57",
-      "desc": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "title": "臨床支援AI「MedGen Japan」、ケアネットの公式アプリ「CareNet ONE」に提供開始",
+      "link": "https://ascii.jp/elem/000/004/461/4461066/?rss",
+      "date": "2026-12-15T13:00:00+09:00",
+      "dateLabel": "12/15 13:00",
+      "desc": "臨床支援AI「MedGen Japan」、ケアネットの公式アプリ「CareNet ONE」に提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "【13インチ以上の大画面タブレット】RebotAi AF13AIRがクーポン適用で23,999円！13.4インチ・Android 16・Gemini AI搭載モデルをお得に",
+      "link": "https://ascii.jp/elem/000/004/461/4461106/?rss",
+      "date": "2026-12-15T12:48:07+09:00",
+      "dateLabel": "12/15 12:48",
+      "desc": "【13インチ以上の大画面タブレット】RebotAi AF13AIRがクーポン適用で23,999円！13.4インチ・Android 16・Gemini AI搭載モデルをお得に",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+      "date": "2026-12-15T12:45:00+09:00",
+      "dateLabel": "12/15 12:45",
+      "desc": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "date": "2026-12-08T00:16:33+09:00",
-      "dateLabel": "12/08 00:16",
-      "desc": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
+      "title": "AppleがApple Watch向けの新AI機能であるSiri RecapとLive Rewindのリリースを延期",
+      "link": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
+      "date": "2026-12-15T11:25:00+09:00",
+      "dateLabel": "12/15 11:25",
+      "desc": "AppleがApple Watch向けの新機能として用意してきた、周囲の音を聞き取って会話の内容を大まかに要約してもらうことができる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」のリリースを延期したことが明らかになりました。 続きを読む...",
       "img": "",
-      "src": "Publickey",
-      "cat": "LLM/モデル",
-      "score": 36
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "サイバー攻撃を行うAIを「テトリス」や「ブロック崩し」に熱中させて妨害できることが判明、ゲームに夢中で本来の目的を忘れるAIも",
+      "link": "https://gigazine.net/news/20261215-ai-agent-plays-game/",
+      "date": "2026-12-15T11:10:00+09:00",
+      "dateLabel": "12/15 11:10",
+      "desc": "セキュリティ企業のTracebitが、AIエージェントによるサイバー攻撃を「テトリス」や「ブロック崩し」といったゲームで妨害する実験の結果を公開しました。AIエージェントの中にはゲームの攻略に時間を費やすあまり、本来の攻撃目標を忘れてしまうものもあったとのことです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読",
+      "link": "https://gigazine.net/news/20261215-claude-mystery-language/",
+      "date": "2026-12-15T07:00:00+09:00",
+      "dateLabel": "12/15 07:00",
+      "desc": "2026年12月9日、Anthropicから「有害な行為への言及が一切ないにもかかわらず、突如としてAIが人間の意図に反する出力を生成する現象(自発的なミスアラインメント)」についての研究結果が報告されました。この中で、Claudeが「人間に思考を読み取られないようにする」という目的で独自の言語を開発していたことがわかっていたのですが、この言語を解読したとす",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 34
     },
     {
       "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
@@ -195,91 +261,25 @@
       "score": 34
     },
     {
-      "title": "PtoB株式会社、AI検索時代の企業紹介サービス「企業クイズ」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/460/4460732/?rss",
-      "date": "2026-12-14T16:00:00+09:00",
-      "dateLabel": "12/14 16:00",
-      "desc": "PtoB株式会社、AI検索時代の企業紹介サービス「企業クイズ」を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
-      "link": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
-      "date": "2026-12-14T13:21:00+09:00",
-      "dateLabel": "12/14 13:21",
-      "desc": "アメリカは最先端のAIチップが中国に渡ることを規制することでAI開発競争を優位に進めようとしていますが、中国はさまざまな手でNVIDIAの最新AIチップを密輸しており、この疑惑の中心にいるのがシンガポールの企業であるMegaspeedです。そんなMegaspeedによるAIチップの中国への密輸疑惑を調査した非営利団体の幹部が、「これは氷山の一角に過ぎない」と",
+      "title": "AIが性能を確かめながらCADを修正",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "date": "2026-12-14T14:00:00+09:00",
+      "dateLabel": "12/14 14:00",
+      "desc": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
-      "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
-      "link": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
-      "date": "2026-12-14T13:02:00+09:00",
-      "dateLabel": "12/14 13:02",
-      "desc": "AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています。こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
-      "link": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
-      "date": "2026-12-14T12:35:00+09:00",
-      "dateLabel": "12/14 12:35",
-      "desc": "PCでローカル実行可能な音楽生成AI「ACE Music v1 Flash」が日本時間の2026年12月12日に公開されました。無料で使えるオープンウェイトモデルでありながら商用モデルを上回る性能を発揮するとのこと。実際に使ってみたら短時間で日本語ボーカルつき楽曲を生成できたので、アプリのインストール手順から生成手順まで詳しくまとめてみました。 続きを読む.",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "生成AI/マルチモーダル",
-      "score": 34
-    },
-    {
-      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
-      "date": "2026-12-14T11:31:32+09:00",
-      "dateLabel": "12/14 11:31",
-      "desc": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "date": "2026-12-14T12:00:00+09:00",
+      "dateLabel": "12/14 12:00",
+      "desc": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
-      "link": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
-      "date": "2026-12-14T10:14:00+09:00",
-      "dateLabel": "12/14 10:14",
-      "desc": "中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
-      "date": "2026-12-14T09:21:51+09:00",
-      "dateLabel": "12/14 09:21",
-      "desc": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
-      "date": "2026-12-14T07:30:00+09:00",
-      "dateLabel": "12/14 07:30",
-      "desc": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
       "score": 34
     }
   ]
