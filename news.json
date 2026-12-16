@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:58:49.844382+09:00",
-  "generatedLabel": "2026/12/16 21:58",
+  "generatedAt": "2026-12-17T06:31:21.662155+09:00",
+  "generatedLabel": "2026/12/17 06:31",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 60,
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 20
+      "items": 22
     },
     {
       "source": "CNET Japan",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 7
+      "items": 5
     },
     {
       "source": "AINOW",
@@ -129,17 +129,6 @@
       "score": 50
     },
     {
-      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
-      "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-      "date": "2026-12-04T00:29:28+09:00",
-      "dateLabel": "12/04 00:29",
-      "desc": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "半導体/GPU",
-      "score": 48
-    },
-    {
       "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
       "link": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
       "date": "2026-12-16T18:45:00+09:00",
@@ -171,6 +160,28 @@
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 42
+    },
+    {
+      "title": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
+      "link": "https://gigazine.net/news/20261217-vramshare/",
+      "date": "2026-12-17T06:00:00+09:00",
+      "dateLabel": "12/17 06:00",
+      "desc": "VRAMShareはNVIDIAおよびAMDのGPU間でVRAMを直接共有できるようにするソフトウェアです。CUDA P2P接続が利用できない環境下で異なる世代のNVIDIAカード間、NVIDIAカードとAMD Radeonカード間、もしくはIntel Core CPU搭載PCに組み込まれた任意の2枚のカードの連携を強化します。llama.cpp・PyTor",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+      "link": "https://gigazine.net/news/20261216-open-artifacts/",
+      "date": "2026-12-16T23:00:00+09:00",
+      "dateLabel": "12/16 23:00",
+      "desc": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
     },
     {
       "title": "VAIOが15万円台で買える！ 普段使いにちょうどいい「F14」がアウトレット特価",
@@ -269,17 +280,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
-      "date": "2026-12-16T10:39:36+09:00",
-      "dateLabel": "12/16 10:39",
-      "desc": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI全般",
       "score": 34
     }
   ]
