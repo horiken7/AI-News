@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T17:03:13.916707+09:00",
-  "generatedLabel": "2026/12/17 17:03",
+  "generatedAt": "2026-12-18T00:29:22.503386+09:00",
+  "generatedLabel": "2026/12/18 00:29",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 61,
+  "candidates": 55,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 6
+      "items": 2
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 20
+      "items": 17
     },
     {
       "source": "CNET Japan",
@@ -43,7 +43,7 @@
     {
       "source": "Publickey",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "AINOW",
@@ -74,6 +74,28 @@
       "score": 58
     },
     {
+      "title": "アドビ、AIアシスタントとの連携を強化 Museで画像編集、Claudeでは直接の微調整も可能に",
+      "link": "https://ascii.jp/elem/000/004/461/4461945/?rss",
+      "date": "2026-12-17T18:00:00+09:00",
+      "dateLabel": "12/17 18:00",
+      "desc": "アドビは、MetaのMuse、Microsoft Copilot、AnthropicのClaudeとの連携を拡大。AIアシスタントを通じて、画像編集やPDFの作成・加工などを行える機能を強化します。",
+      "img": "https://ascii.jp/img/2026/12/17/4566822/s/88ff5c62465b5162.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+      "link": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+      "date": "2026-12-17T17:35:00+09:00",
+      "dateLabel": "12/17 17:35",
+      "desc": "Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
       "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
       "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
       "date": "2026-12-17T10:20:39+09:00",
@@ -94,17 +116,6 @@
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 50
-    },
-    {
-      "title": "米国のAIサービスに広がる中国製AI。GitHub Copilotが「Kimi」の新モデルに対応",
-      "link": "https://ascii.jp/elem/000/004/462/4462029/?rss",
-      "date": "2026-12-17T16:00:00+09:00",
-      "dateLabel": "12/17 16:00",
-      "desc": "GitHub Copilotが中国のMoonshot AIの新モデル「Kimi K3.1 Pro」に対応した。米国のAIサービスでも中国製AIの採用が進むなか、データ管理上のリスクや利用者にとってのメリットを考える。",
-      "img": "https://ascii.jp/img/2026/12/17/4566887/s/6b357667b1769b66.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 42
     },
     {
       "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
@@ -162,6 +173,50 @@
       "score": 42
     },
     {
+      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+      "link": "https://gigazine.net/news/20261217-orca/",
+      "date": "2026-12-17T23:00:00+09:00",
+      "dateLabel": "12/17 23:00",
+      "desc": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit wor",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+      "link": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+      "date": "2026-12-17T18:27:00+09:00",
+      "dateLabel": "12/17 18:27",
+      "desc": "オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、日本スタートアップ支援協会主催「THE JSSA TOKYO Meetup Vol.67」にブース出展。投資家向け実機デモを実施",
+      "link": "https://ascii.jp/elem/000/004/462/4462091/?rss",
+      "date": "2026-12-17T17:47:30+09:00",
+      "dateLabel": "12/17 17:47",
+      "desc": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、日本スタートアップ支援協会主催「THE JSSA TOKYO Meetup Vol.67」にブース出展。投資家向け実機デモを実施",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル",
+      "link": "https://gigazine.net/news/20261217-jev-decision-model/",
+      "date": "2026-12-17T17:35:00+09:00",
+      "dateLabel": "12/17 17:35",
+      "desc": "ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされているとのことです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
       "title": "ラトニック商務長官の公聴会を前に舞台裏の争いが激化",
       "link": "https://gigazine.net/news/20261217-lutnick-congressional-hearing-opposition-research/",
       "date": "2026-12-17T16:20:00+09:00",
@@ -169,28 +224,6 @@
       "desc": "NVIDIA製半導体が中国に不正に渡っていた件などをめぐって、ハワード・ラトニック商務長官が現地時間12月17日(木)に公聴会に出席します。この公聴会を巡って舞台裏で激しい戦いが繰り広げられています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "マウスコンピューター、CLIP STUDIO PAINT DEBUT同梱の14型DAIVを2機種発売",
-      "link": "https://ascii.jp/elem/000/004/461/4461977/?rss",
-      "date": "2026-12-17T16:00:00+09:00",
-      "dateLabel": "12/17 16:00",
-      "desc": "マウスコンピューターは12月17日、CLIP STUDIO PAINT DEBUTの12カ月ライセンスを同梱した14型ノートPCを2機種発売。Ryzen AI 9 365搭載の「DAIV Z4-A9A01SR-B」は28万9800円から、GeForce RTX 4050 Laptop GPU搭載の「DAIV R4-I7G50WT-B」は40万9800円から。",
-      "img": "https://ascii.jp/img/2026/12/17/4566879/s/7e5dfea955694154.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "2027年秋、岡山県美作市に中国地方初となる「AI特化型データセンター」誕生へ",
-      "link": "https://ascii.jp/elem/000/004/461/4461994/?rss",
-      "date": "2026-12-17T15:00:00+09:00",
-      "dateLabel": "12/17 15:00",
-      "desc": "2027年秋、岡山県美作市に中国地方初となる「AI特化型データセンター」誕生へ",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
       "cat": "半導体/GPU",
       "score": 34
     },
@@ -247,39 +280,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-      "date": "2026-12-17T06:44:56+09:00",
-      "dateLabel": "12/17 06:44",
-      "desc": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
-      "link": "https://gigazine.net/news/20261217-vramshare/",
-      "date": "2026-12-17T06:00:00+09:00",
-      "dateLabel": "12/17 06:00",
-      "desc": "VRAMShareはNVIDIAおよびAMDのGPU間でVRAMを直接共有できるようにするソフトウェアです。CUDA P2P接続が利用できない環境下で異なる世代のNVIDIAカード間、NVIDIAカードとAMD Radeonカード間、もしくはIntel Core CPU搭載PCに組み込まれた任意の2枚のカードの連携を強化します。llama.cpp・PyTor",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
-      "link": "https://gigazine.net/news/20261216-open-artifacts/",
-      "date": "2026-12-16T23:00:00+09:00",
-      "dateLabel": "12/16 23:00",
-      "desc": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 34
     }
   ]
