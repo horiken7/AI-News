@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T06:31:21.662155+09:00",
-  "generatedLabel": "2026/12/17 06:31",
+  "generatedAt": "2026-12-17T10:58:25.370492+09:00",
+  "generatedLabel": "2026/12/17 10:58",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 68,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 4
+      "items": 10
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 22
+      "items": 23
     },
     {
       "source": "CNET Japan",
@@ -74,6 +74,17 @@
       "score": 74
     },
     {
+      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+      "date": "2026-12-17T10:33:00+09:00",
+      "dateLabel": "12/17 10:33",
+      "desc": "2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 58
+    },
+    {
       "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
       "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
       "date": "2026-12-16T11:22:44+09:00",
@@ -83,6 +94,17 @@
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 58
+    },
+    {
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "date": "2026-12-17T10:20:39+09:00",
+      "dateLabel": "12/17 10:20",
+      "desc": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 50
     },
     {
       "title": "Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上",
@@ -118,15 +140,59 @@
       "score": 50
     },
     {
-      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "date": "2026-12-16T07:37:30+09:00",
-      "dateLabel": "12/16 07:37",
-      "desc": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
+      "title": "米4州がAI開発大手を提訴 第三者による安全確認まで開発停止を求める",
+      "link": "https://ascii.jp/elem/000/004/461/4461729/?rss",
+      "date": "2026-12-17T10:00:00+09:00",
+      "dateLabel": "12/17 10:00",
+      "desc": "米ロードアイランド州など4州は12月16日、OpenAI、Anthropic、Google、MetaなどのAI開発企業の関連法人を相手取り、ロードアイランド地区の連邦地裁に提訴した。",
+      "img": "https://ascii.jp/img/2026/12/17/4566647/s/d5b04af2b5c42b27.png",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "date": "2026-12-17T09:05:30+09:00",
+      "dateLabel": "12/17 09:05",
+      "desc": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 50
+      "score": 42
+    },
+    {
+      "title": "datagusto、AIエージェントの操作を実行前に止め、判定を社内で完結させるアプライアンスを2027年1月に提供開始へ。建築系スタートアップのVUILDで実証実験を開始",
+      "link": "https://ascii.jp/elem/000/004/461/4461750/?rss",
+      "date": "2026-12-17T09:00:00+09:00",
+      "dateLabel": "12/17 09:00",
+      "desc": "datagusto、AIエージェントの操作を実行前に止め、判定を社内で完結させるアプライアンスを2027年1月に提供開始へ。建築系スタートアップのVUILDで実証実験を開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "PeopleX、対話型AIがWebサイト上で営業活動を担う「PeopleX AIインサイドセールス」の提供開始を発表",
+      "link": "https://ascii.jp/elem/000/004/461/4461747/?rss",
+      "date": "2026-12-17T09:00:00+09:00",
+      "dateLabel": "12/17 09:00",
+      "desc": "PeopleX、対話型AIがWebサイト上で営業活動を担う「PeopleX AIインサイドセールス」の提供開始を発表",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 42
+    },
+    {
+      "title": "GALLERIA、動画編集向けNVIDIA Studio認定PCを3モデル発売 48万9980円から",
+      "link": "https://ascii.jp/elem/000/004/461/4461716/?rss",
+      "date": "2026-12-17T09:00:00+09:00",
+      "dateLabel": "12/17 09:00",
+      "desc": "GALLERIAは動画編集・映像制作向けのNVIDIA Studio認定PCを3モデル発売。GeForce RTX GPUとStudio Driverを標準搭載し、価格は48万9980円から。RTX 5080搭載の「XUC9A-R58-CB」は、メモリ64GBとSSD 2TBを備え、92万9980円。",
+      "img": "https://ascii.jp/img/2026/12/17/4566609/s/a887326737d5a8ec.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 42
     },
     {
       "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
@@ -162,6 +228,50 @@
       "score": 42
     },
     {
+      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "date": "2026-12-16T07:37:30+09:00",
+      "dateLabel": "12/16 07:37",
+      "desc": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "産業用ラズパイ reComputer R1100 に LTE モジュールを挿して SORACOM につないでみた",
+      "link": "https://ascii.jp/elem/000/004/461/4461701/?rss",
+      "date": "2026-12-17T08:30:00+09:00",
+      "dateLabel": "12/17 08:30",
+      "desc": "産業用ラズパイ reComputer R1100 に LTE モジュールを挿して SORACOM につないでみた",
+      "img": "https://ascii.jp/img/2026/12/16/4566455/s/63af507d38372c38.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 34
+    },
+    {
+      "title": "【開催レポート】京都の経営者・管理職向けに「Claude Code実演＆交流会」を開催",
+      "link": "https://ascii.jp/elem/000/004/461/4461754/?rss",
+      "date": "2026-12-17T08:00:00+09:00",
+      "dateLabel": "12/17 08:00",
+      "desc": "【開催レポート】京都の経営者・管理職向けに「Claude Code実演＆交流会」を開催",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "date": "2026-12-17T06:44:56+09:00",
+      "dateLabel": "12/17 06:44",
+      "desc": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
       "title": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
       "link": "https://gigazine.net/news/20261217-vramshare/",
       "date": "2026-12-17T06:00:00+09:00",
@@ -170,116 +280,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
-      "link": "https://gigazine.net/news/20261216-open-artifacts/",
-      "date": "2026-12-16T23:00:00+09:00",
-      "dateLabel": "12/16 23:00",
-      "desc": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "VAIOが15万円台で買える！ 普段使いにちょうどいい「F14」がアウトレット特価",
-      "link": "https://ascii.jp/elem/000/004/461/4461593/?rss",
-      "date": "2026-12-16T20:00:00+09:00",
-      "dateLabel": "12/16 20:00",
-      "desc": "Core i5、16GBメモリー、512GB SSDを搭載した14型ノートPC「VAIO F14」が、アウトレット特選セールで15万9800円に。普段使いに必要な性能と機能を備えた2023年発売モデルです。",
-      "img": "https://ascii.jp/img/2026/12/16/4566165/s/c1e76e52f0d29b98.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
-      "link": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
-      "date": "2026-12-16T20:00:00+09:00",
-      "dateLabel": "12/16 20:00",
-      "desc": "OpenAIで働くソフトウェアエンジニアのライリー・ウォルツ氏が、「AIエージェントを使ってオンライン大学で準学士号を取得した」と報告しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
-      "link": "https://gigazine.net/news/20261216-coda-pirates-domains/",
-      "date": "2026-12-16T19:46:00+09:00",
-      "dateLabel": "12/16 19:46",
-      "desc": "日本コンテンツの海外展開の促進と海賊版対策を目的に設立された団体「一般社団法人コンテンツ海外流通促進機構(CODA)」は、刑事摘発されて閉鎖された海賊版サイトのURLを取得し、公式のコンテンツに誘導するページとして利用し始めたことを発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習",
-      "link": "https://gigazine.net/news/20261216-openpilot-1-0/",
-      "date": "2026-12-16T19:00:00+09:00",
-      "dateLabel": "12/16 19:00",
-      "desc": "comma.aiが提供するオープンソースの自動運転システム「openpilot」は、「openpilot 0.1 alpha」が初めてリリースされてから10年を経て、ついに「openpilot 1.0」が公開されました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI実装",
-      "score": 34
-    },
-    {
-      "title": "累計100万台も売れたゲーミングキーボードに、新モデルが登場！ 「Rainy 75 V2」の魅力",
-      "link": "https://ascii.jp/elem/000/004/460/4460310/?rss",
-      "date": "2026-12-16T18:30:00+09:00",
-      "dateLabel": "12/16 18:30",
-      "desc": "この記事では、展示するゲーミングガジェットの中から、世界的な人気を誇るメカニカルキーボードの最新モデル「Rainy 75 V2」をご紹介します。",
-      "img": "https://ascii.jp/img/2026/12/09/4562952/s/d2a1a31cca5b57fb.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
-      "link": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
-      "date": "2026-12-16T18:30:00+09:00",
-      "dateLabel": "12/16 18:30",
-      "desc": "OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-      "link": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
-      "date": "2026-12-16T14:37:00+09:00",
-      "dateLabel": "12/16 14:37",
-      "desc": "OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給2500～3000ドル(約40万～49万円)」「航空券やビザ取得費用を全額負担」「ロシア国籍を取得できる」といった待遇が",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
-      "link": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
-      "date": "2026-12-16T14:10:00+09:00",
-      "dateLabel": "12/16 14:10",
-      "desc": "AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
-      "date": "2026-12-16T12:00:00+09:00",
-      "dateLabel": "12/16 12:00",
-      "desc": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証し",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
       "score": 34
     }
   ]
