@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T10:58:25.370492+09:00",
-  "generatedLabel": "2026/12/17 10:58",
+  "generatedAt": "2026-12-17T17:03:13.916707+09:00",
+  "generatedLabel": "2026/12/17 17:03",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 68,
+  "candidates": 61,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 10
+      "items": 6
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 23
+      "items": 20
     },
     {
       "source": "CNET Japan",
@@ -63,17 +63,6 @@
   ],
   "articles": [
     {
-      "title": "OpenAIが初の自社製AIチップ「Jalapeño」をエージェント型推論ベンチマーク「AgentX」に投入してNVIDIA Vera Rubin NVL72を上回る最大17倍のワット当たり性能を記録",
-      "link": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
-      "date": "2026-12-16T15:38:00+09:00",
-      "dateLabel": "12/16 15:38",
-      "desc": "以前から公開されているOpenAIのカスタム推論チップ「Jalapeño(ハラペーニョ)」のベンチマークスコアがSemiAnalysisのAI推論性能ベンチマークプラットフォームである「InferenceX」に登場しました。Metaの「Muse Spark 1.3」を実行させた結果が公開されています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 74
-    },
-    {
       "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
       "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
       "date": "2026-12-17T10:33:00+09:00",
@@ -82,17 +71,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "規制/安全",
-      "score": 58
-    },
-    {
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "date": "2026-12-16T11:22:44+09:00",
-      "dateLabel": "12/16 11:22",
-      "desc": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
       "score": 58
     },
     {
@@ -107,47 +85,58 @@
       "score": 50
     },
     {
-      "title": "Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上",
-      "link": "https://gigazine.net/news/20261216-anthropic-ai-work/",
-      "date": "2026-12-16T13:46:00+09:00",
-      "dateLabel": "12/16 13:46",
-      "desc": "AIの「Claude」を開発するAnthropicでは、Claudeが多くの業務を担うようになっているとのこと。2026年、社内で一体どれほどAIが使われたのかについてAnthropicが共有しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 50
-    },
-    {
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "date": "2026-12-16T12:29:50+09:00",
-      "dateLabel": "12/16 12:29",
-      "desc": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "date": "2026-12-16T11:22:44+09:00",
+      "dateLabel": "12/16 11:22",
+      "desc": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 50
     },
     {
-      "title": "Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能",
-      "link": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
-      "date": "2026-12-16T11:28:00+09:00",
-      "dateLabel": "12/16 11:28",
-      "desc": "Googleが意思決定モデル「Gemini Decision 2」を現地時間の2026年12月15日にリリースしました。前バージョンから性能が向上して第三者機関のベンチマークテストで世界最高性能を記録しています。 続きを読む...",
+      "title": "米国のAIサービスに広がる中国製AI。GitHub Copilotが「Kimi」の新モデルに対応",
+      "link": "https://ascii.jp/elem/000/004/462/4462029/?rss",
+      "date": "2026-12-17T16:00:00+09:00",
+      "dateLabel": "12/17 16:00",
+      "desc": "GitHub Copilotが中国のMoonshot AIの新モデル「Kimi K3.1 Pro」に対応した。米国のAIサービスでも中国製AIの採用が進むなか、データ管理上のリスクや利用者にとってのメリットを考える。",
+      "img": "https://ascii.jp/img/2026/12/17/4566887/s/6b357667b1769b66.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
+      "link": "https://gigazine.net/news/20261217-nvidia-autofa/",
+      "date": "2026-12-17T13:37:00+09:00",
+      "dateLabel": "12/17 13:37",
+      "desc": "NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 42
+    },
+    {
+      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
+      "link": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
+      "date": "2026-12-17T11:54:00+09:00",
+      "dateLabel": "12/17 11:54",
+      "desc": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 50
+      "score": 42
     },
     {
-      "title": "米4州がAI開発大手を提訴 第三者による安全確認まで開発停止を求める",
-      "link": "https://ascii.jp/elem/000/004/461/4461729/?rss",
-      "date": "2026-12-17T10:00:00+09:00",
-      "dateLabel": "12/17 10:00",
-      "desc": "米ロードアイランド州など4州は12月16日、OpenAI、Anthropic、Google、MetaなどのAI開発企業の関連法人を相手取り、ロードアイランド地区の連邦地裁に提訴した。",
-      "img": "https://ascii.jp/img/2026/12/17/4566647/s/d5b04af2b5c42b27.png",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
+      "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース",
+      "link": "https://gigazine.net/news/20261217-muse-video-image/",
+      "date": "2026-12-17T11:19:00+09:00",
+      "dateLabel": "12/17 11:19",
+      "desc": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を現地時間の2026年12月16日にリリースしました。どちらもAIエージェントのMuseに指示して使用可能なほか、API経由でも実行できます。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
@@ -162,101 +151,101 @@
       "score": 42
     },
     {
-      "title": "datagusto、AIエージェントの操作を実行前に止め、判定を社内で完結させるアプライアンスを2027年1月に提供開始へ。建築系スタートアップのVUILDで実証実験を開始",
-      "link": "https://ascii.jp/elem/000/004/461/4461750/?rss",
-      "date": "2026-12-17T09:00:00+09:00",
-      "dateLabel": "12/17 09:00",
-      "desc": "datagusto、AIエージェントの操作を実行前に止め、判定を社内で完結させるアプライアンスを2027年1月に提供開始へ。建築系スタートアップのVUILDで実証実験を開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "date": "2026-12-16T12:29:50+09:00",
+      "dateLabel": "12/16 12:29",
+      "desc": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
+      "img": "",
+      "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "PeopleX、対話型AIがWebサイト上で営業活動を担う「PeopleX AIインサイドセールス」の提供開始を発表",
-      "link": "https://ascii.jp/elem/000/004/461/4461747/?rss",
-      "date": "2026-12-17T09:00:00+09:00",
-      "dateLabel": "12/17 09:00",
-      "desc": "PeopleX、対話型AIがWebサイト上で営業活動を担う「PeopleX AIインサイドセールス」の提供開始を発表",
+      "title": "ラトニック商務長官の公聴会を前に舞台裏の争いが激化",
+      "link": "https://gigazine.net/news/20261217-lutnick-congressional-hearing-opposition-research/",
+      "date": "2026-12-17T16:20:00+09:00",
+      "dateLabel": "12/17 16:20",
+      "desc": "NVIDIA製半導体が中国に不正に渡っていた件などをめぐって、ハワード・ラトニック商務長官が現地時間12月17日(木)に公聴会に出席します。この公聴会を巡って舞台裏で激しい戦いが繰り広げられています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "マウスコンピューター、CLIP STUDIO PAINT DEBUT同梱の14型DAIVを2機種発売",
+      "link": "https://ascii.jp/elem/000/004/461/4461977/?rss",
+      "date": "2026-12-17T16:00:00+09:00",
+      "dateLabel": "12/17 16:00",
+      "desc": "マウスコンピューターは12月17日、CLIP STUDIO PAINT DEBUTの12カ月ライセンスを同梱した14型ノートPCを2機種発売。Ryzen AI 9 365搭載の「DAIV Z4-A9A01SR-B」は28万9800円から、GeForce RTX 4050 Laptop GPU搭載の「DAIV R4-I7G50WT-B」は40万9800円から。",
+      "img": "https://ascii.jp/img/2026/12/17/4566879/s/7e5dfea955694154.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "2027年秋、岡山県美作市に中国地方初となる「AI特化型データセンター」誕生へ",
+      "link": "https://ascii.jp/elem/000/004/461/4461994/?rss",
+      "date": "2026-12-17T15:00:00+09:00",
+      "dateLabel": "12/17 15:00",
+      "desc": "2027年秋、岡山県美作市に中国地方初となる「AI特化型データセンター」誕生へ",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 42
-    },
-    {
-      "title": "GALLERIA、動画編集向けNVIDIA Studio認定PCを3モデル発売 48万9980円から",
-      "link": "https://ascii.jp/elem/000/004/461/4461716/?rss",
-      "date": "2026-12-17T09:00:00+09:00",
-      "dateLabel": "12/17 09:00",
-      "desc": "GALLERIAは動画編集・映像制作向けのNVIDIA Studio認定PCを3モデル発売。GeForce RTX GPUとStudio Driverを標準搭載し、価格は48万9980円から。RTX 5080搭載の「XUC9A-R58-CB」は、メモリ64GBとSSD 2TBを備え、92万9980円。",
-      "img": "https://ascii.jp/img/2026/12/17/4566609/s/a887326737d5a8ec.jpg",
-      "src": "ASCII.jp",
       "cat": "半導体/GPU",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
-      "link": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
-      "date": "2026-12-16T18:45:00+09:00",
-      "dateLabel": "12/16 18:45",
-      "desc": "OpenAIのサム・アルトマンCEOによる「人類は高性能AIがどれだけ賢くなれるか決める必要がある」という発表に続いて、アライメント担当責任者のカイ・チェン氏が「超知能の時代における人間の理解の維持」という記事を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "「AIはまだ失業率に影響を与えていない」とするAI経済レポートをAnthropicが公開",
-      "link": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
-      "date": "2026-12-16T16:00:00+09:00",
-      "dateLabel": "12/16 16:00",
-      "desc": "Claudeを開発するAnthropicが、AIが経済に及ぼす影響を評価したレポート「Anthropic Economic Index」の2026年12月版を公開しました。レポート中ではAIが労働者の失業率や時給、学生のキャリアプランに与える影響について報告されています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "NVIDIAが意思決定モデル「Nemotron 3.5 Decision」をオープンウェイトモデルとして公開",
-      "link": "https://gigazine.net/news/20261216-nvidia-nemotron-decision/",
-      "date": "2026-12-16T12:00:00+09:00",
-      "dateLabel": "12/16 12:00",
-      "desc": "NVIDIAが意思決定モデル「Nemotron 3.5 Decision」を現地時間の2026年12月15日に公開しました。オープンウェイトモデルとして公開されており、事後学習による性能強化も可能です。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "date": "2026-12-16T07:37:30+09:00",
-      "dateLabel": "12/16 07:37",
-      "desc": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
+      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "date": "2026-12-17T14:00:00+09:00",
+      "dateLabel": "12/17 14:00",
+      "desc": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 42
+      "cat": "AIエージェント/業務",
+      "score": 34
     },
     {
-      "title": "産業用ラズパイ reComputer R1100 に LTE モジュールを挿して SORACOM につないでみた",
-      "link": "https://ascii.jp/elem/000/004/461/4461701/?rss",
-      "date": "2026-12-17T08:30:00+09:00",
-      "dateLabel": "12/17 08:30",
-      "desc": "産業用ラズパイ reComputer R1100 に LTE モジュールを挿して SORACOM につないでみた",
-      "img": "https://ascii.jp/img/2026/12/16/4566455/s/63af507d38372c38.jpg",
-      "src": "ASCII.jp",
+      "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
+      "link": "https://gigazine.net/news/20261217-comfy-tatami/",
+      "date": "2026-12-17T12:56:00+09:00",
+      "dateLabel": "12/17 12:56",
+      "desc": "画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "生成AI/マルチモーダル",
       "score": 34
     },
     {
-      "title": "【開催レポート】京都の経営者・管理職向けに「Claude Code実演＆交流会」を開催",
-      "link": "https://ascii.jp/elem/000/004/461/4461754/?rss",
-      "date": "2026-12-17T08:00:00+09:00",
-      "dateLabel": "12/17 08:00",
-      "desc": "【開催レポート】京都の経営者・管理職向けに「Claude Code実演＆交流会」を開催",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
+      "title": "大量のメディアコンテンツにリンクし著作権侵害が指摘されていたウェブサイト「Anna’s Archive」が閉鎖される",
+      "link": "https://gigazine.net/news/20261217-annas-archive-end/",
+      "date": "2026-12-17T12:16:00+09:00",
+      "dateLabel": "12/17 12:16",
+      "desc": "書籍を中心にメディアコンテンツのデータを集約し、「人類史上最大のシャドウライブラリ」を自称していたウェブサイトの「Anna’s Archive」が、「強制執行措置と思われるもの」を受けてサーバーへのアクセスが困難になったためサービスを終了すると発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能",
+      "link": "https://gigazine.net/news/20261217-gemini-live-duplex-1/",
+      "date": "2026-12-17T11:49:00+09:00",
+      "dateLabel": "12/17 11:49",
+      "desc": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を現地時間の2026年12月16日にリリースしました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+      "date": "2026-12-17T10:26:43+09:00",
+      "dateLabel": "12/17 10:26",
+      "desc": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
+      "img": "",
+      "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
     },
@@ -280,6 +269,17 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+      "link": "https://gigazine.net/news/20261216-open-artifacts/",
+      "date": "2026-12-16T23:00:00+09:00",
+      "dateLabel": "12/16 23:00",
+      "desc": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
       "score": 34
     }
   ]
