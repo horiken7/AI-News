@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T19:53:08.729812+09:00",
-  "generatedLabel": "2026/12/18 19:53",
+  "generatedAt": "2026-12-19T01:33:07.614734+09:00",
+  "generatedLabel": "2026/12/19 01:33",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 53,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 7
+      "items": 9
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 13
+      "items": 16
     },
     {
       "source": "CNET Japan",
@@ -162,6 +162,50 @@
       "score": 42
     },
     {
+      "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
+      "link": "https://ascii.jp/elem/000/004/462/4462511/?rss",
+      "date": "2026-12-18T22:22:58+09:00",
+      "dateLabel": "12/18 22:22",
+      "desc": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。",
+      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
+      "link": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
+      "date": "2026-12-18T22:00:00+09:00",
+      "dateLabel": "12/18 22:00",
+      "desc": "スマートフォンやゲーム機、PCパーツといった電子機器の受託生産を行っている、「Foxconn」のブランド名で知られる台湾の企業グループ・鴻海科技集団が、2000万台湾ドル(約9740万円)以上に相当するNVIDIA製半導体が子会社の工場から消えた事件を受ける形で、当該子会社の従業員全員を解雇したことがわかりました。消えた半導体は少なくとも10人の従業員が香港",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "20万円切りでこの充実ぶり。RTX 5060搭載でSSDも1TBのレノボのゲーミングノート「LOQ Essential」",
+      "link": "https://ascii.jp/elem/000/004/462/4462113/?rss",
+      "date": "2026-12-18T20:30:00+09:00",
+      "dateLabel": "12/18 20:30",
+      "desc": "レノボのゲーミングノートPC「LOQ Essential（15IRX11 83SC0084JP）」がAmazonのタイムセール対象。執筆現在195,680円で販売中。Core i7-13650HX、GeForce RTX 5060 Laptop GPU、メモリ16GB、SSD 1TBを搭載する。15.6型フルHDのIPS液晶は144Hzのリフレッシュレートに",
+      "img": "https://ascii.jp/img/2026/12/18/4567270/s/aa5f0816c82e55ba.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+      "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+      "date": "2026-12-18T20:00:00+09:00",
+      "dateLabel": "12/18 20:00",
+      "desc": "歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
       "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
       "link": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
       "date": "2026-12-18T19:00:00+09:00",
@@ -237,50 +281,6 @@
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 34
-    },
-    {
-      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
-      "date": "2026-12-18T07:00:00+09:00",
-      "dateLabel": "12/18 07:00",
-      "desc": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
-      "link": "https://gigazine.net/news/20261217-orca/",
-      "date": "2026-12-17T23:00:00+09:00",
-      "dateLabel": "12/17 23:00",
-      "desc": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit wor",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "date": "2026-12-08T00:16:33+09:00",
-      "dateLabel": "12/08 00:16",
-      "desc": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "LLM/モデル",
-      "score": 32
-    },
-    {
-      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
-      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
-      "date": "2026-12-14T01:53:39+09:00",
-      "dateLabel": "12/14 01:53",
-      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 28
     }
   ]
 }
