@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T05:08:25.226091+09:00",
-  "generatedLabel": "2026/12/18 05:08",
+  "generatedAt": "2026-12-18T09:00:17.257842+09:00",
+  "generatedLabel": "2026/12/18 09:00",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 55,
+  "candidates": 61,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 2
+      "items": 7
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 17
+      "items": 18
     },
     {
       "source": "CNET Japan",
@@ -63,24 +63,13 @@
   ],
   "articles": [
     {
-      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
-      "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
-      "date": "2026-12-17T10:33:00+09:00",
-      "dateLabel": "12/17 10:33",
-      "desc": "2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました。 続きを読む...",
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "link": "https://gigazine.net/news/20261218-opensky/",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 58
-    },
-    {
-      "title": "アドビ、AIアシスタントとの連携を強化 Museで画像編集、Claudeでは直接の微調整も可能に",
-      "link": "https://ascii.jp/elem/000/004/461/4461945/?rss",
-      "date": "2026-12-17T18:00:00+09:00",
-      "dateLabel": "12/17 18:00",
-      "desc": "アドビは、MetaのMuse、Microsoft Copilot、AnthropicのClaudeとの連携を拡大。AIアシスタントを通じて、画像編集やPDFの作成・加工などを行える機能を強化します。",
-      "img": "https://ascii.jp/img/2026/12/17/4566822/s/88ff5c62465b5162.jpg",
-      "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
       "score": 50
     },
@@ -107,15 +96,48 @@
       "score": 50
     },
     {
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "date": "2026-12-16T11:22:44+09:00",
-      "dateLabel": "12/16 11:22",
-      "desc": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "date": "2026-12-18T07:10:50+09:00",
+      "dateLabel": "12/18 07:10",
+      "desc": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
       "img": "",
       "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "MetaのスマートグラスにAIエージェント「Muse」が登場。何ができるようになる？",
+      "link": "https://ascii.jp/elem/000/004/462/4462052/?rss",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "Metaがスマートグラス向けにAIエージェント「Muse」のベータ版を米国で提供開始した。商品の価格比較や予定登録など、スマートフォンを取り出さずに作業を任せられるウェアラブルAIの可能性とは。",
+      "img": "https://ascii.jp/img/2026/12/17/4566949/s/042fe36e9554e309.jpg",
+      "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
-      "score": 50
+      "score": 42
+    },
+    {
+      "title": "Mac版GeminiのPC操作自動化機能が無料に。ソフトの使い方を覚える必要はなくなる？",
+      "link": "https://ascii.jp/elem/000/004/462/4462051/?rss",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "GoogleはMac版GeminiのPC操作自動化機能を無料ユーザーにも開放した。専門外のソフトを使うハードルが下がる一方、AIへの依存度の高まりや、将来的な利用料金の負担について考える。",
+      "img": "https://ascii.jp/img/2026/12/17/4566936/s/116d3dc1ce61c647.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "中小企業のAI活用や開発内製化を支援、最大150億円規模を目指す新ファンド「Alto」設立",
+      "link": "https://ascii.jp/elem/000/004/461/4461868/?rss",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "Alto株式会社は12月16日、AI活用やソフトウェア開発の内製化を通じて中小企業の事業成長を支援する「Alto 1号投資事業有限責任組合」を12月1日に設立し、ファーストクローズを完了したと発表した。",
+      "img": "https://ascii.jp/img/2026/12/17/4566908/s/fa8858ba10b4c63d.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 42
     },
     {
       "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
@@ -162,15 +184,37 @@
       "score": 42
     },
     {
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "date": "2026-12-16T12:29:50+09:00",
-      "dateLabel": "12/16 12:29",
-      "desc": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
+      "title": "オーティコン、世界初のデュアルAI補聴器「リビール」を発売",
+      "link": "https://ascii.jp/elem/000/004/462/4462100/?rss",
+      "date": "2026-12-18T08:00:00+09:00",
+      "dateLabel": "12/18 08:00",
+      "desc": "オーティコンが世界初のデュアルAI補聴器「リビール」を発表、11月26日より受注を開始した。会話を明瞭にする「スピーチAI」と周囲の音を保つ「コンテキストAI」が常に連携。騒音を一律に抑えるのではなく、状況把握に必要な周囲の音とのバランスを取り、自然な聞こえを目指す。",
+      "img": "https://ascii.jp/img/2026/12/17/4567140/s/529ad54dbbec620e.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "発災から原則1週間以内、世界で起こる洪水被害を3D解析するサービス",
+      "link": "https://ascii.jp/elem/000/004/461/4461666/?rss",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "パシフィックコンサルタンツ株式会社と株式会社Gaia Visionは12月14日、世界各地で発生する洪水災害を対象に、発災後1週間以内に浸水状況や被害状況、被災要因を把握できる解析サービス「GFIA 3D（Global Flood Disaster Instant Analysis 3D）」の提供を開始すると発表した。",
+      "img": "https://ascii.jp/img/2026/12/16/4566403/s/10ba24efb3f713b4.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
@@ -192,17 +236,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、日本スタートアップ支援協会主催「THE JSSA TOKYO Meetup Vol.67」にブース出展。投資家向け実機デモを実施",
-      "link": "https://ascii.jp/elem/000/004/462/4462091/?rss",
-      "date": "2026-12-17T17:47:30+09:00",
-      "dateLabel": "12/17 17:47",
-      "desc": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、日本スタートアップ支援協会主催「THE JSSA TOKYO Meetup Vol.67」にブース出展。投資家向け実機デモを実施",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -247,39 +280,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "生成AI/マルチモーダル",
-      "score": 34
-    },
-    {
-      "title": "大量のメディアコンテンツにリンクし著作権侵害が指摘されていたウェブサイト「Anna’s Archive」が閉鎖される",
-      "link": "https://gigazine.net/news/20261217-annas-archive-end/",
-      "date": "2026-12-17T12:16:00+09:00",
-      "dateLabel": "12/17 12:16",
-      "desc": "書籍を中心にメディアコンテンツのデータを集約し、「人類史上最大のシャドウライブラリ」を自称していたウェブサイトの「Anna’s Archive」が、「強制執行措置と思われるもの」を受けてサーバーへのアクセスが困難になったためサービスを終了すると発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能",
-      "link": "https://gigazine.net/news/20261217-gemini-live-duplex-1/",
-      "date": "2026-12-17T11:49:00+09:00",
-      "dateLabel": "12/17 11:49",
-      "desc": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を現地時間の2026年12月16日にリリースしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-      "date": "2026-12-17T10:26:43+09:00",
-      "dateLabel": "12/17 10:26",
-      "desc": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
       "score": 34
     }
   ]
