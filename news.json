@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T09:00:17.257842+09:00",
-  "generatedLabel": "2026/12/18 09:00",
+  "generatedAt": "2026-12-18T13:34:44.917567+09:00",
+  "generatedLabel": "2026/12/18 13:34",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 61,
+  "candidates": 57,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 20
+      "items": 17
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 18
+      "items": 16
     },
     {
       "source": "CNET Japan",
@@ -85,15 +85,59 @@
       "score": 50
     },
     {
-      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "date": "2026-12-17T10:20:39+09:00",
-      "dateLabel": "12/17 10:20",
-      "desc": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+      "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
+      "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
+      "date": "2026-12-18T12:55:00+09:00",
+      "dateLabel": "12/18 12:55",
+      "desc": "Metaが音声会話AIモデル「Muse Realtime Voice」を発表しました。すでにAIエージェント「Muse」の音声機能の基盤として使われていて、今後はMeta Model APIを通じて開発者も利用できるようになります。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "date": "2026-12-18T12:45:00+09:00",
+      "dateLabel": "12/18 12:45",
+      "desc": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 50
+      "score": 42
+    },
+    {
+      "title": "AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供",
+      "link": "https://gigazine.net/news/20261218-anthropic-claude-conjectures/",
+      "date": "2026-12-18T12:21:00+09:00",
+      "dateLabel": "12/18 12:21",
+      "desc": "AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日に公開しました。Anthropicは世界中の科学者に発見候補の検証を呼びかけており、最大1億ドル(約161億円)の研究資",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
+      "link": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
+      "date": "2026-12-18T12:12:00+09:00",
+      "dateLabel": "12/18 12:12",
+      "desc": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "AnthropicによるABC予想などの証明コードの難読化は「反科学的」だとして数学者が抗議の署名活動を開始",
+      "link": "https://gigazine.net/news/20261218-anthropic-math-proof-petition/",
+      "date": "2026-12-18T10:53:00+09:00",
+      "dateLabel": "12/18 10:53",
+      "desc": "アメリカのコネチカット大学の数学者であるアルバロ・ロサノ＝ロブレド氏が2026年12月16日、Anthropicの数学者であるレベント・アルポゲ氏とAnthropicの研究成果の公開方法を「反科学的(anti-scientific)」と非難する公開書簡を発表しました。ロサノ＝ロブレド氏は数学界に対してアルポゲ氏との研究協力を取りやめるよう呼びかけ、書簡への賛",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
     },
     {
       "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
@@ -107,91 +151,80 @@
       "score": 42
     },
     {
-      "title": "MetaのスマートグラスにAIエージェント「Muse」が登場。何ができるようになる？",
-      "link": "https://ascii.jp/elem/000/004/462/4462052/?rss",
-      "date": "2026-12-18T07:00:00+09:00",
-      "dateLabel": "12/18 07:00",
-      "desc": "Metaがスマートグラス向けにAIエージェント「Muse」のベータ版を米国で提供開始した。商品の価格比較や予定登録など、スマートフォンを取り出さずに作業を任せられるウェアラブルAIの可能性とは。",
-      "img": "https://ascii.jp/img/2026/12/17/4566949/s/042fe36e9554e309.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "Mac版GeminiのPC操作自動化機能が無料に。ソフトの使い方を覚える必要はなくなる？",
-      "link": "https://ascii.jp/elem/000/004/462/4462051/?rss",
-      "date": "2026-12-18T07:00:00+09:00",
-      "dateLabel": "12/18 07:00",
-      "desc": "GoogleはMac版GeminiのPC操作自動化機能を無料ユーザーにも開放した。専門外のソフトを使うハードルが下がる一方、AIへの依存度の高まりや、将来的な利用料金の負担について考える。",
-      "img": "https://ascii.jp/img/2026/12/17/4566936/s/116d3dc1ce61c647.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "中小企業のAI活用や開発内製化を支援、最大150億円規模を目指す新ファンド「Alto」設立",
-      "link": "https://ascii.jp/elem/000/004/461/4461868/?rss",
-      "date": "2026-12-18T07:00:00+09:00",
-      "dateLabel": "12/18 07:00",
-      "desc": "Alto株式会社は12月16日、AI活用やソフトウェア開発の内製化を通じて中小企業の事業成長を支援する「Alto 1号投資事業有限責任組合」を12月1日に設立し、ファーストクローズを完了したと発表した。",
-      "img": "https://ascii.jp/img/2026/12/17/4566908/s/fa8858ba10b4c63d.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 42
-    },
-    {
-      "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
-      "link": "https://gigazine.net/news/20261217-nvidia-autofa/",
-      "date": "2026-12-17T13:37:00+09:00",
-      "dateLabel": "12/17 13:37",
-      "desc": "NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。 続きを読む...",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "date": "2026-12-17T10:20:39+09:00",
+      "dateLabel": "12/17 10:20",
+      "desc": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
-      "link": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
-      "date": "2026-12-17T11:54:00+09:00",
-      "dateLabel": "12/17 11:54",
-      "desc": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。 続きを読む...",
+      "title": "リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場、OpenAI元CTOのミラ・ムラティ率いるThinking Machines Labが開発",
+      "link": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
+      "date": "2026-12-18T13:04:00+09:00",
+      "dateLabel": "12/18 13:04",
+      "desc": "OpenAIの元最高技術責任者(CTO)であるミラ・ムラティ氏が立ち上げたAIスタートアップ「Thinking Machines Lab」が、人間とAIの協働を目指したリアルタイムAIモデル「Inkling Interaction」を発表しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース",
-      "link": "https://gigazine.net/news/20261217-muse-video-image/",
-      "date": "2026-12-17T11:19:00+09:00",
-      "dateLabel": "12/17 11:19",
-      "desc": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を現地時間の2026年12月16日にリリースしました。どちらもAIエージェントのMuseに指示して使用可能なほか、API経由でも実行できます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-      "date": "2026-12-17T09:05:30+09:00",
-      "dateLabel": "12/17 09:05",
-      "desc": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "date": "2026-12-18T12:32:46+09:00",
+      "dateLabel": "12/18 12:32",
+      "desc": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "オーティコン、世界初のデュアルAI補聴器「リビール」を発売",
-      "link": "https://ascii.jp/elem/000/004/462/4462100/?rss",
-      "date": "2026-12-18T08:00:00+09:00",
-      "dateLabel": "12/18 08:00",
-      "desc": "オーティコンが世界初のデュアルAI補聴器「リビール」を発表、11月26日より受注を開始した。会話を明瞭にする「スピーチAI」と周囲の音を保つ「コンテキストAI」が常に連携。騒音を一律に抑えるのではなく、状況把握に必要な周囲の音とのバランスを取り、自然な聞こえを目指す。",
-      "img": "https://ascii.jp/img/2026/12/17/4567140/s/529ad54dbbec620e.png",
+      "title": "いつもの「Muse」をメガネで呼び出す Metaが米国でベータ開始、既存のMeta AIとは切り替え制",
+      "link": "https://ascii.jp/elem/000/004/462/4462123/?rss",
+      "date": "2026-12-18T12:00:00+09:00",
+      "dateLabel": "12/18 12:00",
+      "desc": "Metaがスマートグラス向けのMuseのベータ版を米国で提供開始。端末をまたいで作業を継続できる一方、従来のMeta AIとは切り替えが必要だ。Google陣営との競争や、今後の日本展開にも注目したい。",
+      "img": "https://ascii.jp/img/2026/12/18/4567281/s/383d19f359717995.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "【カテゴリー戦略総研】カテゴリー別のAI検索活用調査（消費財編）を公開",
+      "link": "https://ascii.jp/elem/000/004/462/4462241/?rss",
+      "date": "2026-12-18T11:00:00+09:00",
+      "dateLabel": "12/18 11:00",
+      "desc": "【カテゴリー戦略総研】カテゴリー別のAI検索活用調査（消費財編）を公開",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "MOONSHOT WORKSとUNFRAME、経営者向け実践AIプログラムを共同開発、2026年12月21日より提供開始。",
+      "link": "https://ascii.jp/elem/000/004/462/4462237/?rss",
+      "date": "2026-12-18T11:00:00+09:00",
+      "dateLabel": "12/18 11:00",
+      "desc": "MOONSHOT WORKSとUNFRAME、経営者向け実践AIプログラムを共同開発、2026年12月21日より提供開始。",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "date": "2026-12-18T09:00:00+09:00",
+      "dateLabel": "12/18 09:00",
+      "desc": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -203,17 +236,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "発災から原則1週間以内、世界で起こる洪水被害を3D解析するサービス",
-      "link": "https://ascii.jp/elem/000/004/461/4461666/?rss",
-      "date": "2026-12-18T07:00:00+09:00",
-      "dateLabel": "12/18 07:00",
-      "desc": "パシフィックコンサルタンツ株式会社と株式会社Gaia Visionは12月14日、世界各地で発生する洪水災害を対象に、発災後1週間以内に浸水状況や被害状況、被災要因を把握できる解析サービス「GFIA 3D（Global Flood Disaster Instant Analysis 3D）」の提供を開始すると発表した。",
-      "img": "https://ascii.jp/img/2026/12/16/4566403/s/10ba24efb3f713b4.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -258,28 +280,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-      "date": "2026-12-17T14:00:00+09:00",
-      "dateLabel": "12/17 14:00",
-      "desc": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
-      "link": "https://gigazine.net/news/20261217-comfy-tatami/",
-      "date": "2026-12-17T12:56:00+09:00",
-      "dateLabel": "12/17 12:56",
-      "desc": "画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "生成AI/マルチモーダル",
       "score": 34
     }
   ]
