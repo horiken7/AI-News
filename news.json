@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T04:25:49.071720+09:00",
-  "generatedLabel": "2026/12/20 04:25",
+  "generatedAt": "2026-12-20T07:39:20.293043+09:00",
+  "generatedLabel": "2026/12/20 07:39",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 45,
+  "candidates": 47,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "source": "PC Watch",
@@ -63,6 +63,17 @@
   ],
   "articles": [
     {
+      "title": "Meta「Muse」が日本で音声会話に対応。表情が変化するアバターもかわいい",
+      "link": "https://ascii.jp/elem/000/004/462/4462551/?rss",
+      "date": "2026-12-20T07:00:00+09:00",
+      "dateLabel": "12/20 07:00",
+      "desc": "Metaは12月18日、AIエージェント「Muse」のボイスモードを日本で提供開始した。会話に合わせてアバターの表情や身振りが変化する。AIは便利な道具から、愛着を持って話しかける存在へと変わるのか。",
+      "img": "https://ascii.jp/img/2026/12/19/4567909/s/bea2e1f228111941.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
       "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
       "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
       "date": "2026-12-19T18:13:57+09:00",
@@ -74,15 +85,15 @@
       "score": 42
     },
     {
-      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "date": "2026-12-19T07:33:36+09:00",
-      "dateLabel": "12/19 07:33",
-      "desc": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
+      "title": "Apple Intelligence、中国でついに提供開始 Siriはアリババの「Qwen」と連携",
+      "link": "https://ascii.jp/elem/000/004/462/4462554/?rss",
+      "date": "2026-12-20T07:00:00+09:00",
+      "dateLabel": "12/20 07:00",
+      "desc": "Appleは中国本土でApple Intelligenceの提供を開始した。Siriや作文ツールでアリババのAI「Qwen」と連携する。同じスマホでも地域によって使えるAIや機能が異なる時代になった。",
+      "img": "https://ascii.jp/img/2026/12/19/4567912/s/511e33e29e7639a0.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "Neksai Inc.、上場（ダイレクト・リスティング）に関する登録届出書を米国証券取引委員会（SEC）に公開提出",
@@ -93,6 +104,17 @@
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "date": "2026-12-19T07:33:36+09:00",
+      "dateLabel": "12/19 07:33",
+      "desc": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -258,28 +280,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-      "date": "2026-12-18T09:00:00+09:00",
-      "dateLabel": "12/18 09:00",
-      "desc": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
-      "date": "2026-12-18T07:00:00+09:00",
-      "dateLabel": "12/18 07:00",
-      "desc": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
       "score": 26
     }
   ]
