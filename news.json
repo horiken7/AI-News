@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T08:59:40.438718+09:00",
-  "generatedLabel": "2026/12/19 08:59",
+  "generatedAt": "2026-12-19T13:14:59.056860+09:00",
+  "generatedLabel": "2026/12/19 13:14",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 57,
+  "candidates": 53,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 10
+      "items": 8
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 14
+      "items": 12
     },
     {
       "source": "CNET Japan",
@@ -74,70 +74,26 @@
       "score": 42
     },
     {
-      "title": "あなたと私のChatGPTは違う。パーソナライズが難しくするAIの安全性評価",
-      "link": "https://ascii.jp/elem/000/004/462/4462477/?rss",
-      "date": "2026-12-18T19:00:00+09:00",
-      "dateLabel": "12/18 19:00",
-      "desc": "非営利のAI研究機関Transluceは、対話相手として使われる12のAIサービスを調査。メモリー機能やパーソナライズによってユーザーごとに応答が変わるため、第三者による安全性評価が難しいと指摘した。",
-      "img": "https://ascii.jp/img/2026/12/18/4567711/s/7a25bb7285b105f3.jpg",
+      "title": "Neksai Inc.、上場（ダイレクト・リスティング）に関する登録届出書を米国証券取引委員会（SEC）に公開提出",
+      "link": "https://ascii.jp/elem/000/004/462/4462532/?rss",
+      "date": "2026-12-19T10:25:12+09:00",
+      "dateLabel": "12/19 10:25",
+      "desc": "Neksai Inc.、上場（ダイレクト・リスティング）に関する登録届出書を米国証券取引委員会（SEC）に公開提出",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "規制/安全",
-      "score": 42
+      "cat": "AI全般",
+      "score": 34
     },
     {
-      "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
-      "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
-      "date": "2026-12-18T12:55:00+09:00",
-      "dateLabel": "12/18 12:55",
-      "desc": "Metaが音声会話AIモデル「Muse Realtime Voice」を発表しました。すでにAIエージェント「Muse」の音声機能の基盤として使われていて、今後はMeta Model APIを通じて開発者も利用できるようになります。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-      "date": "2026-12-18T12:45:00+09:00",
-      "dateLabel": "12/18 12:45",
-      "desc": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供",
-      "link": "https://gigazine.net/news/20261218-anthropic-claude-conjectures/",
-      "date": "2026-12-18T12:21:00+09:00",
-      "dateLabel": "12/18 12:21",
-      "desc": "AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日に公開しました。Anthropicは世界中の科学者に発見候補の検証を呼びかけており、最大1億ドル(約161億円)の研究資",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
-      "link": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
-      "date": "2026-12-18T12:12:00+09:00",
-      "dateLabel": "12/18 12:12",
-      "desc": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "AnthropicによるABC予想などの証明コードの難読化は「反科学的」だとして数学者が抗議の署名活動を開始",
-      "link": "https://gigazine.net/news/20261218-anthropic-math-proof-petition/",
-      "date": "2026-12-18T10:53:00+09:00",
-      "dateLabel": "12/18 10:53",
-      "desc": "アメリカのコネチカット大学の数学者であるアルバロ・ロサノ＝ロブレド氏が2026年12月16日、Anthropicの数学者であるレベント・アルポゲ氏とAnthropicの研究成果の公開方法を「反科学的(anti-scientific)」と非難する公開書簡を発表しました。ロサノ＝ロブレド氏は数学界に対してアルポゲ氏との研究協力を取りやめるよう呼びかけ、書簡への賛",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
+      "title": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
+      "link": "https://ascii.jp/elem/000/004/462/4462530/?rss",
+      "date": "2026-12-19T09:00:00+09:00",
+      "dateLabel": "12/19 09:00",
+      "desc": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
@@ -195,17 +151,6 @@
       "score": 34
     },
     {
-      "title": "ソフトバンク「AI INNOVENDOR」発表、世界の通信事業者にAI技術を展開",
-      "link": "https://ascii.jp/elem/000/004/462/4462478/?rss",
-      "date": "2026-12-18T18:45:00+09:00",
-      "dateLabel": "12/18 18:45",
-      "desc": "ソフトバンクは、世界の通信事業者にAI技術を提供する新ブランドコンセプト「AI INNOVENDOR」を発表。2027年3月1〜4日の「MWC27 Barcelona」でAI-RANやAIクラウドなど4領域を展示し、初日の基調講演では宮川潤一CEOがAIインフラ戦略を語る予定だ。",
-      "img": "https://ascii.jp/img/2026/12/18/4567713/s/39d5827b6a0eb882.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
       "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
       "date": "2026-12-18T16:33:20+09:00",
@@ -228,36 +173,47 @@
       "score": 34
     },
     {
-      "title": "リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場、OpenAI元CTOのミラ・ムラティ率いるThinking Machines Labが開発",
-      "link": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
-      "date": "2026-12-18T13:04:00+09:00",
-      "dateLabel": "12/18 13:04",
-      "desc": "OpenAIの元最高技術責任者(CTO)であるミラ・ムラティ氏が立ち上げたAIスタートアップ「Thinking Machines Lab」が、人間とAIの協働を目指したリアルタイムAIモデル「Inkling Interaction」を発表しました。 続きを読む...",
+      "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
+      "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
+      "date": "2026-12-18T12:55:00+09:00",
+      "dateLabel": "12/18 12:55",
+      "desc": "Metaが音声会話AIモデル「Muse Realtime Voice」を発表しました。すでにAIエージェント「Muse」の音声機能の基盤として使われていて、今後はMeta Model APIを通じて開発者も利用できるようになります。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "date": "2026-12-18T12:45:00+09:00",
+      "dateLabel": "12/18 12:45",
+      "desc": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供",
+      "link": "https://gigazine.net/news/20261218-anthropic-claude-conjectures/",
+      "date": "2026-12-18T12:21:00+09:00",
+      "dateLabel": "12/18 12:21",
+      "desc": "AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日に公開しました。Anthropicは世界中の科学者に発見候補の検証を呼びかけており、最大1億ドル(約161億円)の研究資",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-      "date": "2026-12-18T12:32:46+09:00",
-      "dateLabel": "12/18 12:32",
-      "desc": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。",
+      "title": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
+      "link": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
+      "date": "2026-12-18T12:12:00+09:00",
+      "dateLabel": "12/18 12:12",
+      "desc": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。 続きを読む...",
       "img": "",
-      "src": "ITmedia AI+",
+      "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-      "date": "2026-12-18T09:00:00+09:00",
-      "dateLabel": "12/18 09:00",
-      "desc": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -281,6 +237,50 @@
       "src": "Publickey",
       "cat": "LLM/モデル",
       "score": 32
+    },
+    {
+      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
+      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
+      "date": "2026-12-14T01:53:39+09:00",
+      "dateLabel": "12/14 01:53",
+      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 28
+    },
+    {
+      "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+      "link": "https://ascii.jp/elem/000/004/461/4461571/?rss",
+      "date": "2026-12-19T07:00:00+09:00",
+      "dateLabel": "12/19 07:00",
+      "desc": "ビーズを縫い付けたり、レーザーで布を切ったり。巨大な工業用ミシンが並ぶ展示会には、知られざる技術があふれていた。AIで何でも作れるようになった今だからこそ、手間のかかるものづくりが面白い。",
+      "img": "https://ascii.jp/img/2026/12/16/4566147/s/2a7f32b3de1731c6.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+      "link": "https://ascii.jp/elem/000/004/462/4462520/?rss",
+      "date": "2026-12-18T22:54:25+09:00",
+      "dateLabel": "12/18 22:54",
+      "desc": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、写真を送るだけでアドバイスが届く「写真相談」と最大60秒の自動文字起こし「音声メモ」を搭載",
+      "link": "https://ascii.jp/elem/000/004/462/4462521/?rss",
+      "date": "2026-12-18T22:20:51+09:00",
+      "dateLabel": "12/18 22:20",
+      "desc": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、写真を送るだけでアドバイスが届く「写真相談」と最大60秒の自動文字起こし「音声メモ」を搭載",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
     }
   ]
 }
