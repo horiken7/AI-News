@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T19:24:21.182010+09:00",
-  "generatedLabel": "2026/12/19 19:24",
+  "generatedAt": "2026-12-20T00:38:57.653713+09:00",
+  "generatedLabel": "2026/12/20 00:38",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 46,
+  "candidates": 45,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 11
+      "items": 10
     },
     {
       "source": "CNET Japan",
@@ -96,39 +96,6 @@
       "score": 34
     },
     {
-      "title": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
-      "link": "https://ascii.jp/elem/000/004/462/4462530/?rss",
-      "date": "2026-12-19T09:00:00+09:00",
-      "dateLabel": "12/19 09:00",
-      "desc": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
-      "link": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
-      "date": "2026-12-18T22:00:00+09:00",
-      "dateLabel": "12/18 22:00",
-      "desc": "スマートフォンやゲーム機、PCパーツといった電子機器の受託生産を行っている、「Foxconn」のブランド名で知られる台湾の企業グループ・鴻海科技集団が、2000万台湾ドル(約9740万円)以上に相当するNVIDIA製半導体が子会社の工場から消えた事件を受ける形で、当該子会社の従業員全員を解雇したことがわかりました。消えた半導体は少なくとも10人の従業員が香港",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
-      "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
-      "date": "2026-12-18T20:00:00+09:00",
-      "dateLabel": "12/18 20:00",
-      "desc": "歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
       "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
       "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
       "date": "2026-12-18T12:55:00+09:00",
@@ -156,17 +123,6 @@
       "date": "2026-12-18T12:21:00+09:00",
       "dateLabel": "12/18 12:21",
       "desc": "AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日に公開しました。Anthropicは世界中の科学者に発見候補の検証を呼びかけており、最大1億ドル(約161億円)の研究資",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
-      "link": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
-      "date": "2026-12-18T12:12:00+09:00",
-      "dateLabel": "12/18 12:12",
-      "desc": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
@@ -206,6 +162,17 @@
       "score": 28
     },
     {
+      "title": "約899gで気軽に持ち歩ける！ 12.5型「VAIO SX12」が最大3万5000円オフ",
+      "link": "https://ascii.jp/elem/000/004/462/4462353/?rss",
+      "date": "2026-12-19T20:00:00+09:00",
+      "dateLabel": "12/19 20:00",
+      "desc": "約899gの軽量ボディに12.5型ディスプレーを搭載したVAIO SX12。堅牢性や長時間駆動にもこだわり、毎日の通勤や出張にも持ち歩きやすいモバイルノートPCです。",
+      "img": "https://ascii.jp/img/2026/12/18/4567514/s/f59f27833ec1faa1.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
       "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
       "link": "https://gigazine.net/news/20261219-electron-tesla-valve/",
       "date": "2026-12-19T17:00:00+09:00",
@@ -214,6 +181,28 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "鴻海(Foxconn)がNVIDIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
+      "link": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
+      "date": "2026-12-18T22:00:00+09:00",
+      "dateLabel": "12/18 22:00",
+      "desc": "スマートフォンやゲーム機、PCパーツといった電子機器の受託生産を行っている、「Foxconn」のブランド名で知られる台湾の企業グループ・鴻海科技集団が、2000万台湾ドル(約9740万円)以上に相当するNVIDIA製半導体が子会社の工場から消えた事件を受ける形で、当該子会社の従業員全員を解雇したことがわかりました。消えた半導体は少なくとも10人の従業員が香港",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+      "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+      "date": "2026-12-18T20:00:00+09:00",
+      "dateLabel": "12/18 20:00",
+      "desc": "歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
       "score": 26
     },
     {
@@ -280,6 +269,17 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "date": "2026-12-18T07:00:00+09:00",
+      "dateLabel": "12/18 07:00",
+      "desc": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
       "score": 26
     }
   ]
