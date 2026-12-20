@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T16:21:33.397054+09:00",
-  "generatedLabel": "2026/12/20 16:21",
+  "generatedAt": "2026-12-20T22:56:14.395859+09:00",
+  "generatedLabel": "2026/12/20 22:56",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 50,
+  "candidates": 48,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 9
+      "items": 7
     },
     {
       "source": "PC Watch",
@@ -74,17 +74,6 @@
       "score": 58
     },
     {
-      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、100万トークンの入力に対応した「Muse-Glimmer-1.5-30B」を国内最速で提供開始",
-      "link": "https://ascii.jp/elem/000/004/462/4462576/?rss",
-      "date": "2026-12-19T23:57:50+09:00",
-      "dateLabel": "12/19 23:57",
-      "desc": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、100万トークンの入力に対応した「Muse-Glimmer-1.5-30B」を国内最速で提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
       "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
       "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
       "date": "2026-12-20T08:17:45+09:00",
@@ -96,26 +85,15 @@
       "score": 42
     },
     {
-      "title": "Meta「Muse」が日本で音声会話に対応。表情が変化するアバターもかわいい",
-      "link": "https://ascii.jp/elem/000/004/462/4462551/?rss",
-      "date": "2026-12-20T07:00:00+09:00",
-      "dateLabel": "12/20 07:00",
-      "desc": "Metaは12月18日、AIエージェント「Muse」のボイスモードを日本で提供開始した。会話に合わせてアバターの表情や身振りが変化する。AIは便利な道具から、愛着を持って話しかける存在へと変わるのか。",
-      "img": "https://ascii.jp/img/2026/12/19/4567909/s/bea2e1f228111941.jpg",
+      "title": "中国「豆包スマホ」のAI操作が終了 150以上のアプリが拒否、広告ビジネスの壁か",
+      "link": "https://ascii.jp/elem/000/004/462/4462556/?rss",
+      "date": "2026-12-20T17:00:00+09:00",
+      "dateLabel": "12/20 17:00",
+      "desc": "中国のバイトダンスは、スマホ「豆包スマホ」の目玉だったAIによるアプリの操作代行を終了した。150以上のアプリが自動操作を拒否した背景から、AIエージェントの利便性とアプリ事業者の利益の両立を考える。",
+      "img": "https://ascii.jp/img/2026/12/19/4567914/s/9a0186fa07617b24.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "date": "2026-12-19T18:13:57+09:00",
-      "dateLabel": "12/19 18:13",
-      "desc": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
     },
     {
       "title": "「エンジニアを、スポットで気軽に頼める社会へ」Sanavia、社内システム・AI活用を最短1か月で形にする「エンスポット」提供開始",
@@ -151,14 +129,14 @@
       "score": 34
     },
     {
-      "title": "Apple Intelligence、中国でついに提供開始 Siriはアリババの「Qwen」と連携",
-      "link": "https://ascii.jp/elem/000/004/462/4462554/?rss",
-      "date": "2026-12-20T07:00:00+09:00",
-      "dateLabel": "12/20 07:00",
-      "desc": "Appleは中国本土でApple Intelligenceの提供を開始した。Siriや作文ツールでアリババのAI「Qwen」と連携する。同じスマホでも地域によって使えるAIや機能が異なる時代になった。",
-      "img": "https://ascii.jp/img/2026/12/19/4567912/s/511e33e29e7639a0.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "date": "2026-12-19T18:13:57+09:00",
+      "dateLabel": "12/19 18:13",
+      "desc": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
       "score": 34
     },
     {
@@ -169,17 +147,6 @@
       "desc": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
-      "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
-      "date": "2026-12-18T12:55:00+09:00",
-      "dateLabel": "12/18 12:55",
-      "desc": "Metaが音声会話AIモデル「Muse Realtime Voice」を発表しました。すでにAIエージェント「Muse」の音声機能の基盤として使われていて、今後はMeta Model APIを通じて開発者も利用できるようになります。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 34
     },
@@ -228,6 +195,50 @@
       "score": 28
     },
     {
+      "title": "名画500点を気分に合わせて飾り替え。SwitchBotのコードレス電子ペーパー額縁「AI アート キャンバス2」が予約受付中",
+      "link": "https://ascii.jp/elem/000/004/461/4461942/?rss",
+      "date": "2026-12-20T21:30:00+09:00",
+      "dateLabel": "12/20 21:30",
+      "desc": "SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。参考価格76,780円から9％オフの69,800円で、12月30日発売予定。画面自体が発光しない電子ペーパーを採用し、世界の名画500点を収録する。電源コードなしで壁に飾れ、額縁を軽く3回ノックするだけで別の作品に切り替えられる。",
+      "img": "https://ascii.jp/img/2026/12/17/4566800/s/30ff77bdda4c5a93.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "LLMと意志決定モデルの使い分けの基準",
+      "link": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
+      "date": "2026-12-20T19:00:00+09:00",
+      "dateLabel": "12/20 19:00",
+      "desc": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
+      "link": "https://gigazine.net/news/20261220-onlook/",
+      "date": "2026-12-20T18:00:00+09:00",
+      "dateLabel": "12/20 18:00",
+      "desc": "AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィ",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた",
+      "link": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
+      "date": "2026-12-20T17:00:00+09:00",
+      "dateLabel": "12/20 17:00",
+      "desc": "Appleの折りたたみ式スマートフォン「iPhone Duo」はiPhone 18 Proと同じSoC「A20 Pro」を搭載しています。しかし同じSoCを搭載していても、筐体の形状や内部の部品配置、放熱設計によって処理性能や発熱に差が生じる可能性があります。また、大小2つのディスプレイを備えるiPhone Duoでは、本体を開いた状態と閉じた状態でバッテリ",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
       "title": "HANAの新曲「I'm not the Villain」、TVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』のオープニングテーマに決定",
       "link": "https://ascii.jp/elem/000/004/462/4462594/?rss",
       "date": "2026-12-20T13:20:00+09:00",
@@ -250,28 +261,6 @@
       "score": 26
     },
     {
-      "title": "約899gで気軽に持ち歩ける！ 12.5型「VAIO SX12」が最大3万5000円オフ",
-      "link": "https://ascii.jp/elem/000/004/462/4462353/?rss",
-      "date": "2026-12-19T20:00:00+09:00",
-      "dateLabel": "12/19 20:00",
-      "desc": "約899gの軽量ボディに12.5型ディスプレーを搭載したVAIO SX12。堅牢性や長時間駆動にもこだわり、毎日の通勤や出張にも持ち歩きやすいモバイルノートPCです。",
-      "img": "https://ascii.jp/img/2026/12/18/4567514/s/f59f27833ec1faa1.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
-      "link": "https://gigazine.net/news/20261219-electron-tesla-valve/",
-      "date": "2026-12-19T17:00:00+09:00",
-      "dateLabel": "12/19 17:00",
-      "desc": "発明家のニコラ・テスラが100年以上前に考案した、水などの流体を一方向に流れやすくする「テスラバルブ」を半導体上に再現することで、電子の流れを制御することにロシアの研究チームが成功しました。今回の実験結果は電子が粘性を持つ流体のように振る舞うことを裏付けるものです。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
       "title": "鴻海(Foxconn)がNVIDIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
       "link": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
       "date": "2026-12-18T22:00:00+09:00",
@@ -280,6 +269,17 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+      "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+      "date": "2026-12-18T20:00:00+09:00",
+      "dateLabel": "12/18 20:00",
+      "desc": "歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
       "score": 26
     }
   ]
