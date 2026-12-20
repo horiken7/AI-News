@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:56:14.395859+09:00",
-  "generatedLabel": "2026/12/20 22:56",
+  "generatedAt": "2026-12-21T03:04:30.759652+09:00",
+  "generatedLabel": "2026/12/21 03:04",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 48,
@@ -83,6 +83,17 @@
       "src": "ITmedia AI+",
       "cat": "規制/安全",
       "score": 42
+    },
+    {
+      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "link": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "date": "2026-12-21T00:34:00+09:00",
+      "dateLabel": "12/21 00:34",
+      "desc": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "中国「豆包スマホ」のAI操作が終了 150以上のアプリが拒否、広告ビジネスの壁か",
@@ -182,17 +193,6 @@
       "src": "Publickey",
       "cat": "LLM/モデル",
       "score": 32
-    },
-    {
-      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
-      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
-      "date": "2026-12-14T01:53:39+09:00",
-      "dateLabel": "12/14 01:53",
-      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 28
     },
     {
       "title": "名画500点を気分に合わせて飾り替え。SwitchBotのコードレス電子ペーパー額縁「AI アート キャンバス2」が予約受付中",
