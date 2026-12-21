@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T17:03:41.119879+09:00",
-  "generatedLabel": "2026/12/21 17:03",
+  "generatedAt": "2026-12-22T03:23:01.595194+09:00",
+  "generatedLabel": "2026/12/22 03:23",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 57,
+  "candidates": 60,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 19
     },
     {
       "source": "CNET Japan",
@@ -62,6 +62,17 @@
     }
   ],
   "articles": [
+    {
+      "title": "AIのベンチマークテストは機能不全で性能を正しく測定できないという指摘、複数のベンチマークの欠陥例はこんな感じ",
+      "link": "https://gigazine.net/news/20261221-ai-benchmark-lies/",
+      "date": "2026-12-21T19:01:00+09:00",
+      "dateLabel": "12/21 19:01",
+      "desc": "新型AIが発表される際はコーディング性能やエージェント性能を測定するベンチマークテストのスコアも同時に発表されるのが通例となっています。ベンチマークスコアはAIの性能を判断する指標として広く用いられているわけですが、OpenAIに所属するHamel Husain氏とAI研究者のAntaripa Saha氏が「嘘、大嘘、そしてAIベンチマーク」と題したレポート",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 58
+    },
     {
       "title": "Anthropicだけ利用禁止の「MIT + NO CLAUDEライセンス」が爆誕、AI研究制限への反発でわずか2日で1万5700スターを獲得",
       "link": "https://gigazine.net/news/20261221-mit-no-claude-license/",
@@ -184,14 +195,58 @@
       "score": 42
     },
     {
-      "title": "アイデア1つでアニメが作れるAIツール、その名も「Anime Studio」登場",
-      "link": "https://ascii.jp/elem/000/004/462/4462802/?rss",
-      "date": "2026-12-21T14:30:00+09:00",
-      "dateLabel": "12/21 14:30",
-      "desc": "動画AIサービスのHiggsfieldは12月19日、自分で考えたストーリーをもとに、オリジナルアニメを制作できるツール「Anime Studio」を公開した。1シーンにつき3〜45秒の音声付きアニメを生成でき、日本語のセリフにも対応する。",
-      "img": "https://ascii.jp/img/2026/12/21/4568389/s/84dbefb04a2b9734.png",
-      "src": "ASCII.jp",
+      "title": "Geminiエージェントとは？3種類の違いと日本での使い方・料金を解説",
+      "link": "https://ainow.ai/2026/12/22/278726/?utm_source=rss&utm_medium=rss&utm_campaign=gemini%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f3%25e7%25a8%25ae%25e9%25a1%259e%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2581%25a8%25e6%2597%25a5%25e6%259c%25ac%25e3%2581%25a7%25e3%2581%25ae%25e4%25bd%25bf%25e3%2581%2584",
+      "date": "2026-12-22T00:12:08+09:00",
+      "dateLabel": "12/22 00:12",
+      "desc": "Geminiエージェントとは、目標を伝えるとGeminiが作業を分解し、調査から資料作成、メールの下書きまでを代わりに進める機能です。 「Geminiエージェントは自社で使えるのか」「日本でいつから、どのプランで使えるの... The post Geminiエージェントとは？3種類の違いと日本での使い方・料金を解説 first appeared on AI専",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "link": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "date": "2026-12-22T00:05:17+09:00",
+      "dateLabel": "12/22 00:05",
+      "desc": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "Anthropic内部で「意識を持つAIがいずれ道徳的権利を認められる可能性があるかどうか」について議論されているとの報道",
+      "link": "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/",
+      "date": "2026-12-21T22:00:00+09:00",
+      "dateLabel": "12/21 22:00",
+      "desc": "AI企業のAnthropicが、「AIが将来意識を持つようになった場合、自社のチャットボットであるClaudeに対してどのような道徳的義務を負うことになるのか、また、Claudeに権利や福祉に関する配慮が与えられるべきかどうか」について真剣に議論していることが関係者の証言から判明しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence 商用利用も可",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+      "date": "2026-12-21T19:59:24+09:00",
+      "dateLabel": "12/21 19:59",
+      "desc": "AI開発企業のThird Intelligenceは、AIモデル「edama-petit-0.1」を公開した。「国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能」としている。",
+      "img": "",
+      "src": "ITmedia AI+",
       "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
+      "link": "https://ascii.jp/elem/000/004/462/4462947/?rss",
+      "date": "2026-12-21T18:34:38+09:00",
+      "dateLabel": "12/21 18:34",
+      "desc": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
       "score": 34
     },
     {
@@ -225,61 +280,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AIトークンを浪費しない「常時稼働」とは？ 無期限、無監視で動くエージェントを支える5つの基本構成要素",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
-      "date": "2026-12-21T12:45:00+09:00",
-      "dateLabel": "12/21 12:45",
-      "desc": "Anthropicは公式ブログで、「常時稼働型エージェント」の動作サイクル、アーキテクチャの主要な基本構成要素、これらが相互に連携する仕組みを解説した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
-      "link": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
-      "date": "2026-12-21T11:30:23+09:00",
-      "dateLabel": "12/21 11:30",
-      "desc": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
-      "date": "2026-12-21T11:00:00+09:00",
-      "dateLabel": "12/21 11:00",
-      "desc": "年収50万円アップ──サラリーマンなら誰もがうれしい話だが、AIでこれを実現した企業がある。京都の旅館を運営するNazuna（京都市）だ。約1年間のAI活用で生まれた成果を原資に、全社員の年間給与を一律約50万円引き上げた。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
-      "link": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-      "date": "2026-12-21T00:34:00+09:00",
-      "dateLabel": "12/21 00:34",
-      "desc": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "date": "2026-12-20T08:17:45+09:00",
-      "dateLabel": "12/20 08:17",
-      "desc": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
       "score": 34
     }
   ]
