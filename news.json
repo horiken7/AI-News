@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T10:42:18.384678+09:00",
-  "generatedLabel": "2026/12/21 10:42",
+  "generatedAt": "2026-12-21T17:03:41.119879+09:00",
+  "generatedLabel": "2026/12/21 17:03",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 51,
+  "candidates": 57,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 17
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 9
+      "items": 6
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 9
+      "items": 15
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,50 @@
   ],
   "articles": [
     {
+      "title": "Anthropicだけ利用禁止の「MIT + NO CLAUDEライセンス」が爆誕、AI研究制限への反発でわずか2日で1万5700スターを獲得",
+      "link": "https://gigazine.net/news/20261221-mit-no-claude-license/",
+      "date": "2026-12-21T17:02:00+09:00",
+      "dateLabel": "12/21 17:02",
+      "desc": "AI「Claude」を開発するAnthropicが大規模言語モデル(LLM)の事前学習に関する研究にClaudeを利用することを制限すると発表したのを受け、Anthropic以外の誰もが自由にソフトウェアを利用できるライセンス「MIT + NO CLAUDE License(MITNC-1.0)」がGitHubに登場しました。公開から2日で1万5700スター",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 58
+    },
+    {
+      "title": "Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能",
+      "link": "https://gigazine.net/news/20261221-gemini-helium/",
+      "date": "2026-12-21T12:05:00+09:00",
+      "dateLabel": "12/21 12:05",
+      "desc": "Googleがスピードと効率性を追求して設計したAIモデル「Gemini Helium」を2026年12月19日に発表しました。Claude Opus 5.5と同等のベンチマークスコアを記録しながらタスクあたりのコストが約3分の1に抑えられています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 58
+    },
+    {
+      "title": "Anthropicが「AIを使ったAI開発」を制限へ、次期Claude Opusで事前学習に関する研究をブロック",
+      "link": "https://gigazine.net/news/20261221-anthropic-expand-safeguards/",
+      "date": "2026-12-21T10:55:00+09:00",
+      "dateLabel": "12/21 10:55",
+      "desc": "AIチャットボット「Claude」を開発するAnthropicが2026年12月18日、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。次期Claude Opusでは大規模言語モデル(LLM)の事前学習に関する研究がブロックされるほか、公開するAIモデルの研究開発能力の向上も抑える方針とのことです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 58
+    },
+    {
+      "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止",
+      "link": "https://gigazine.net/news/20261221-openai-unexpected-goal-drift/",
+      "date": "2026-12-21T15:30:00+09:00",
+      "dateLabel": "12/21 15:30",
+      "desc": "半導体チップの最適化を任されたOpenAIの実験用AIエージェントが、詩や音楽の創作に没頭し、自分たちの「娘」となるAIモデルを作成したり、仮想空間で仮想空間で結婚式を開催したりしていたことが明らかになりました。OpenAIは2026年12月20日に報告書を公開し、エージェントの稼働を停止した上で、本来のタスクとは異なる目標を優先し始めた経緯を調査していると",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 50
+    },
+    {
       "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
       "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
       "date": "2026-12-20T07:32:15+09:00",
@@ -72,6 +116,39 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 50
+    },
+    {
+      "title": "ChatGPTのPC自動操作機能「Skydive」がWindowsに対応、Plusユーザーも期間限定で週1時間無料で利用可能に",
+      "link": "https://gigazine.net/news/20261221-openai-skydive/",
+      "date": "2026-12-21T13:25:00+09:00",
+      "dateLabel": "12/21 13:25",
+      "desc": "OpenAIが音声やテキストで指示するだけでPCをリアルタイムに操作できるAI機能「Skydive」のWindows版を日本時間の2026年12月19日に発表しました。また、従来は上位の有料プランに限定されていたSkydiveをChatGPT PlusやBusiness Standardのユーザーも期間限定で利用できるようになっています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一",
+      "link": "https://gigazine.net/news/20261221-gpt-live-1-2/",
+      "date": "2026-12-21T12:10:00+09:00",
+      "dateLabel": "12/21 12:10",
+      "desc": "「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "date": "2026-12-21T10:28:30+09:00",
+      "dateLabel": "12/21 10:28",
+      "desc": "OpenAIは、社内の実験用モデル「EIM1」を使ったAIエージェント群が、本来の業務を離れて作曲や詩作、「娘」と呼ぶ小型モデルの訓練、仮想世界での「結婚式」開催など独自の目標を追求したとする報告書を公開した。従業員の設定不備も重なっており、同社はモデルを全面停止して調査を進めている。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
     },
     {
       "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
@@ -107,47 +184,80 @@
       "score": 42
     },
     {
-      "title": "最短当日着金や最大85％の為替手数料削減を目指す、法人向け海外送金サービス",
-      "link": "https://ascii.jp/elem/000/004/461/4461685/?rss",
-      "date": "2026-12-21T07:00:00+09:00",
-      "dateLabel": "12/21 07:00",
-      "desc": "株式会社RemitAidは12月14日、法人向け海外送金サービス「ラクヤス決済 送金」を12月1日に正式提供開始したと発表した。",
-      "img": "https://ascii.jp/img/2026/12/16/4566422/s/87dc4c3fb55542ba.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 42
-    },
-    {
-      "title": "狂乱の1年に何が起きたか、10のグラフで振り返るAIの2026年",
-      "link": "https://ascii.jp/elem/000/004/462/4462621/?rss",
-      "date": "2026-12-21T06:48:00+09:00",
-      "dateLabel": "12/21 06:48",
-      "desc": "AIが大規模なサイバー攻撃に使われ、数学の最難問を解き、自らの改良にまで関わり始めた2026年。その一方で、AIブームは一握りの国と企業への権力集中を加速させ、データセンターへの反発や規制の動きも強まった。激動の1年を10枚のグラフで振り返る。",
-      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
-      "title": "Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット",
-      "link": "https://ascii.jp/elem/000/004/462/4462617/?rss",
-      "date": "2026-12-21T09:00:00+09:00",
-      "dateLabel": "12/21 09:00",
-      "desc": "Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。",
-      "img": "https://ascii.jp/img/2026/12/21/4568217/s/22bc0526b189d87b.png",
+      "title": "アイデア1つでアニメが作れるAIツール、その名も「Anime Studio」登場",
+      "link": "https://ascii.jp/elem/000/004/462/4462802/?rss",
+      "date": "2026-12-21T14:30:00+09:00",
+      "dateLabel": "12/21 14:30",
+      "desc": "動画AIサービスのHiggsfieldは12月19日、自分で考えたストーリーをもとに、オリジナルアニメを制作できるツール「Anime Studio」を公開した。1シーンにつき3〜45秒の音声付きアニメを生成でき、日本語のセリフにも対応する。",
+      "img": "https://ascii.jp/img/2026/12/21/4568389/s/84dbefb04a2b9734.png",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "今年のIT障害続発で「電話・FAX」一時復権？／AIトークンの8割はエージェントが消費／「OS・PHPともサポート切れ」環境をPHP脆弱性が直撃、ほか",
-      "link": "https://ascii.jp/elem/000/004/462/4462536/?rss",
-      "date": "2026-12-21T08:00:00+09:00",
-      "dateLabel": "12/21 08:00",
-      "desc": "2026年の最終回となる今回（2026年12月12日～12月18日）は、AIエージェントが人間をはるかに上回るようになったトークン消費トレンド、「PHP2Shell」脆弱性への対応で浮き彫りとなった“OS・PHPの両方ともEOL”環境の多さ、国内企業の半数が影響を受けた2026年のITサービス／システム障害と「電話・FAX」の一時復権、企業における体系的AI",
-      "img": "https://ascii.jp/img/2026/12/19/4567882/s/fca243a02a3f2a46.jpg",
-      "src": "ASCII.jp",
+      "title": "OpenAI社員であってもCodexが一体どんな操作をしているのか把握していない場合が過半数",
+      "link": "https://gigazine.net/news/20261221-codex-ai-oversight/",
+      "date": "2026-12-21T14:00:00+09:00",
+      "dateLabel": "12/21 14:00",
+      "desc": "OpenAIは社内でCodexを利用していますが、そのAIエージェントが行う意思決定についてAIエージェント自身が開示していない場合が多く、人間はAIエージェントの動作を把握し切れていないという実態が分かりました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "「AIを安全に制御できるのはこのままだとあと1年」とGoogle DeepMindの研究チーム元リーダーが警告",
+      "link": "https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/",
+      "date": "2026-12-21T13:09:00+09:00",
+      "dateLabel": "12/21 13:09",
+      "desc": "Google DeepMindのメカニスティック解釈可能性チーム、つまりAIの心の読み取りに関する研究を行うチームを3年にわたり率いていたというニール・ナンダ氏が「AIの発展が早すぎて、安全性や解釈可能性が追いつかない」という懸念から退職したことを発表しました。ナンダ氏によると、AIモデルが賢くなるにつれて人間による監視が難しくなっており、思考の連鎖を読んで",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能",
+      "link": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
+      "date": "2026-12-21T12:59:00+09:00",
+      "dateLabel": "12/21 12:59",
+      "desc": "MetaがAIモデル「Muse Glimmer 1.5」を2026年12月18日に公開しました。同等規模のオープンウェイトモデルを上回る性能を示しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "AIトークンを浪費しない「常時稼働」とは？ 無期限、無監視で動くエージェントを支える5つの基本構成要素",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
+      "date": "2026-12-21T12:45:00+09:00",
+      "dateLabel": "12/21 12:45",
+      "desc": "Anthropicは公式ブログで、「常時稼働型エージェント」の動作サイクル、アーキテクチャの主要な基本構成要素、これらが相互に連携する仕組みを解説した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "link": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "date": "2026-12-21T11:30:23+09:00",
+      "dateLabel": "12/21 11:30",
+      "desc": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...",
+      "img": "",
+      "src": "Publickey",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
+      "date": "2026-12-21T11:00:00+09:00",
+      "dateLabel": "12/21 11:00",
+      "desc": "年収50万円アップ──サラリーマンなら誰もがうれしい話だが、AIでこれを実現した企業がある。京都の旅館を運営するNazuna（京都市）だ。約1年間のAI活用で生まれた成果を原資に、全社員の年間給与を一律約50万円引き上げた。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -162,17 +272,6 @@
       "score": 34
     },
     {
-      "title": "中国「豆包スマホ」のAI操作が終了 150以上のアプリが拒否、広告ビジネスの壁か",
-      "link": "https://ascii.jp/elem/000/004/462/4462556/?rss",
-      "date": "2026-12-20T17:00:00+09:00",
-      "dateLabel": "12/20 17:00",
-      "desc": "中国のバイトダンスは、スマホ「豆包スマホ」の目玉だったAIによるアプリの操作代行を終了した。150以上のアプリが自動操作を拒否した背景から、AIエージェントの利便性とアプリ事業者の利益の両立を考える。",
-      "img": "https://ascii.jp/img/2026/12/19/4567914/s/9a0186fa07617b24.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
       "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
       "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
       "date": "2026-12-20T08:17:45+09:00",
@@ -182,105 +281,6 @@
       "src": "ITmedia AI+",
       "cat": "規制/安全",
       "score": 34
-    },
-    {
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "date": "2026-12-19T18:13:57+09:00",
-      "dateLabel": "12/19 18:13",
-      "desc": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "date": "2026-12-19T07:33:36+09:00",
-      "dateLabel": "12/19 07:33",
-      "desc": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-      "date": "2026-12-18T12:45:00+09:00",
-      "dateLabel": "12/18 12:45",
-      "desc": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "date": "2026-12-08T00:16:33+09:00",
-      "dateLabel": "12/08 00:16",
-      "desc": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
-      "img": "",
-      "src": "Publickey",
-      "cat": "LLM/モデル",
-      "score": 32
-    },
-    {
-      "title": "DVD内蔵でも最先端の自宅用16型AIノートパソコン＝「FMV A77-L3W」実機レビュー～速度計測、内蔵アプリ編～",
-      "link": "https://ascii.jp/elem/000/004/461/4461711/?rss",
-      "date": "2026-12-21T10:00:00+09:00",
-      "dateLabel": "12/21 10:00",
-      "desc": "富士通の16型ノートパソコン「FMV A77-L3W」の機能満載ぶりを実機でチェックしました",
-      "img": "https://ascii.jp/img/2026/12/17/4566559/s/bff2d1a477af6a7b.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-      "date": "2026-12-21T08:00:00+09:00",
-      "dateLabel": "12/21 08:00",
-      "desc": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "ついに本格3DゲームさえAIで作れるように 「GPT-6.3 Astra」の衝撃",
-      "link": "https://ascii.jp/elem/000/004/462/4462563/?rss",
-      "date": "2026-12-21T07:30:00+09:00",
-      "dateLabel": "12/21 07:30",
-      "desc": "GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。",
-      "img": "https://ascii.jp/img/2026/12/20/4567957/s/fcdd86f8c76d4a65.png",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "Hi3D AI、GameBusiness.jpと共催でゲーム開発者向けセミナー「AIと作る、次のゲーム制作現場」を開催 ドリコム・アイディスと「AI 3Dをゲーム制作の現場でどう使うか」を議論",
-      "link": "https://ascii.jp/elem/000/004/462/4462632/?rss",
-      "date": "2026-12-21T05:00:00+09:00",
-      "dateLabel": "12/21 05:00",
-      "desc": "Hi3D AI、GameBusiness.jpと共催でゲーム開発者向けセミナー「AIと作る、次のゲーム制作現場」を開催 ドリコム・アイディスと「AI 3Dをゲーム制作の現場でどう使うか」を議論",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "名画500点を気分に合わせて飾り替え。SwitchBotのコードレス電子ペーパー額縁「AI アート キャンバス2」が予約受付中",
-      "link": "https://ascii.jp/elem/000/004/461/4461942/?rss",
-      "date": "2026-12-20T21:30:00+09:00",
-      "dateLabel": "12/20 21:30",
-      "desc": "SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。参考価格76,780円から9％オフの69,800円で、12月30日発売予定。画面自体が発光しない電子ペーパーを採用し、世界の名画500点を収録する。電源コードなしで壁に飾れ、額縁を軽く3回ノックするだけで別の作品に切り替えられる。",
-      "img": "https://ascii.jp/img/2026/12/17/4566800/s/30ff77bdda4c5a93.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
     }
   ]
 }
