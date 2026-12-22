@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T17:10:58.477213+09:00",
-  "generatedLabel": "2026/12/22 17:10",
+  "generatedAt": "2026-12-23T01:18:45.227007+09:00",
+  "generatedLabel": "2026/12/23 01:18",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 61,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 22
+      "items": 23
     },
     {
       "source": "CNET Japan",
@@ -74,14 +74,14 @@
       "score": 74
     },
     {
-      "title": "Anthropic「Claude Opus 5.6」がすごい 3D映像やゲームが新次元に",
-      "link": "https://ascii.jp/elem/000/004/463/4463270/?rss",
-      "date": "2026-12-22T15:45:00+09:00",
-      "dateLabel": "12/22 15:45",
-      "desc": "Anthropicが米国時間12月21日に発表した新しいAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」は、さまざまな分野で大幅な性能向上を果たしている。",
-      "img": "https://ascii.jp/img/2026/12/22/4569267/s/e224ca9bcdfad25e.png",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
+      "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
+      "link": "https://gigazine.net/news/20261222-vending-bench-3/",
+      "date": "2026-12-22T20:00:00+09:00",
+      "dateLabel": "12/22 20:00",
+      "desc": "AIの評価を手がけるAndon Labsが、AIエージェントに仮想空間で自動販売機事業を1年間経営させ、その経営能力を評価するベンチマーク「Vending-Bench 3」を公開しました。19種類のAIモデルを対象にテストした結果、OpenAIの「GPT-6.3 Astra」が2位の「Claude Fable 5.2」の5倍以上に相当する事業価値を達成しまし",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
       "score": 58
     },
     {
@@ -118,17 +118,6 @@
       "score": 58
     },
     {
-      "title": "AIのベンチマークテストは機能不全で性能を正しく測定できないという指摘、複数のベンチマークの欠陥例はこんな感じ",
-      "link": "https://gigazine.net/news/20261221-ai-benchmark-lies/",
-      "date": "2026-12-21T19:01:00+09:00",
-      "dateLabel": "12/21 19:01",
-      "desc": "新型AIが発表される際はコーディング性能やエージェント性能を測定するベンチマークテストのスコアも同時に発表されるのが通例となっています。ベンチマークスコアはAIの性能を判断する指標として広く用いられているわけですが、OpenAIに所属するHamel Husain氏とAI研究者のAntaripa Saha氏が「嘘、大嘘、そしてAIベンチマーク」と題したレポート",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 58
-    },
-    {
       "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
       "link": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
       "date": "2026-12-22T16:40:00+09:00",
@@ -160,6 +149,17 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 50
+    },
+    {
+      "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+      "link": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+      "date": "2026-12-22T22:30:00+09:00",
+      "dateLabel": "12/22 22:30",
+      "desc": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 42
     },
     {
       "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
@@ -217,6 +217,50 @@
       "score": 42
     },
     {
+      "title": "見た目はレトロ、処理性能は従来の2倍以上！ 3.5型Androidゲーム機「AYANEO POCKET Micro2」が予約受付中",
+      "link": "https://ascii.jp/elem/000/004/463/4463116/?rss",
+      "date": "2026-12-22T21:30:00+09:00",
+      "dateLabel": "12/22 21:30",
+      "desc": "AYANEOの3.5型Androidゲーム機「AYANEO POCKET Micro2」がAmazonで予約受付中。価格は69,800円で、2027年1月6日発売予定。Snapdragon 865アーキテクチャをベースにしたカスタムプロセッサーを搭載し、従来モデルの2倍以上の処理性能を実現した。4倍整数スケーリング表示にも対応し、懐かしいゲームのドット絵を鮮",
+      "img": "https://ascii.jp/img/2026/12/22/4569064/s/5889c931cee3aed7.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "最新モデルにこだわらないならアリ！「VAIO SX14-R」がアウトレット特価に",
+      "link": "https://ascii.jp/elem/000/004/463/4463268/?rss",
+      "date": "2026-12-22T19:00:00+09:00",
+      "dateLabel": "12/22 19:00",
+      "desc": "VAIOの14型ノートPC「VAIO SX14-R」がアウトレット特価20万9800円に。Core Ultra 7や16GBメモリー、512GB SSDを搭載した人気構成を、2027年1月28日までの期間限定で販売します。",
+      "img": "https://ascii.jp/img/2026/12/22/4569246/s/d58380ad94743311.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "【楽天市場新規オープン記念】RebotAi、高性能11インチタブレット「AG11」をクーポン利用で19,999円に。T7300搭載・AnTuTu 60万点超・IP54防水対応",
+      "link": "https://ascii.jp/elem/000/004/463/4463384/?rss",
+      "date": "2026-12-22T18:46:29+09:00",
+      "dateLabel": "12/22 18:46",
+      "desc": "【楽天市場新規オープン記念】RebotAi、高性能11インチタブレット「AG11」をクーポン利用で19,999円に。T7300搭載・AnTuTu 60万点超・IP54防水対応",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "住宅設計支援ソフト「ホームズ君」がAI機能を拡充、間取りの評価・改善提案を行う「工務店AIアドバイザー」をリリース",
+      "link": "https://ascii.jp/elem/000/004/463/4463385/?rss",
+      "date": "2026-12-22T18:03:50+09:00",
+      "dateLabel": "12/22 18:03",
+      "desc": "住宅設計支援ソフト「ホームズ君」がAI機能を拡充、間取りの評価・改善提案を行う「工務店AIアドバイザー」をリリース",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 34
+    },
+    {
       "title": "AIチップの中国向け輸出規制を強化する法案がアメリカ議会両院を通過",
       "link": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
       "date": "2026-12-22T15:54:00+09:00",
@@ -235,50 +279,6 @@
       "desc": "Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せることが可能になります。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
-      "date": "2026-12-22T11:28:52+09:00",
-      "dateLabel": "12/22 11:28",
-      "desc": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "大塚商会が「AI社員」にAIエージェントを組み込み メール処理1日100件超、通話分析も自動化",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
-      "date": "2026-12-22T11:25:00+09:00",
-      "dateLabel": "12/22 11:25",
-      "desc": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-      "date": "2026-12-22T11:14:07+09:00",
-      "dateLabel": "12/22 11:14",
-      "desc": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
-      "date": "2026-12-22T09:05:35+09:00",
-      "dateLabel": "12/22 09:05",
-      "desc": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。クラウド環境でエージェントにタスクを任せる機能と、ローカルマシンをスマートフォンから遠隔操作する機能を利用できる。",
-      "img": "",
-      "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 34
     }
