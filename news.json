@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:18:45.227007+09:00",
-  "generatedLabel": "2026/12/23 01:18",
+  "generatedAt": "2026-12-23T06:43:59.246897+09:00",
+  "generatedLabel": "2026/12/23 06:43",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 61,
@@ -217,6 +217,17 @@
       "score": 42
     },
     {
+      "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
+      "link": "https://gigazine.net/news/20261223-pi-roam/",
+      "date": "2026-12-23T06:00:00+09:00",
+      "dateLabel": "12/23 06:00",
+      "desc": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。 続",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
       "title": "見た目はレトロ、処理性能は従来の2倍以上！ 3.5型Androidゲーム機「AYANEO POCKET Micro2」が予約受付中",
       "link": "https://ascii.jp/elem/000/004/463/4463116/?rss",
       "date": "2026-12-22T21:30:00+09:00",
@@ -269,17 +280,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
-      "link": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
-      "date": "2026-12-22T12:04:00+09:00",
-      "dateLabel": "12/22 12:04",
-      "desc": "Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せることが可能になります。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 34
     }
   ]
