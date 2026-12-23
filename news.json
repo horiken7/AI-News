@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:00:31.405282+09:00",
-  "generatedLabel": "2026/12/23 17:00",
+  "generatedAt": "2026-12-24T01:06:01.039326+09:00",
+  "generatedLabel": "2026/12/24 01:06",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 63,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 21
+      "items": 22
     },
     {
       "source": "CNET Japan",
@@ -72,6 +72,17 @@
       "src": "ITmedia AI+",
       "cat": "規制/安全",
       "score": 58
+    },
+    {
+      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+      "link": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+      "date": "2026-12-23T21:00:00+09:00",
+      "dateLabel": "12/23 21:00",
+      "desc": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。 続きを読む",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 50
     },
     {
       "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
@@ -129,15 +140,37 @@
       "score": 42
     },
     {
-      "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
-      "link": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
-      "date": "2026-12-22T22:30:00+09:00",
-      "dateLabel": "12/22 22:30",
-      "desc": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。 続きを読む...",
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "date": "2026-12-24T00:37:03+09:00",
+      "dateLabel": "12/24 00:37",
+      "desc": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 42
+      "src": "Publickey",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "32GBメモリー搭載のThinkPadが28万円台！ ボーナスセールで9900円オフ",
+      "link": "https://ascii.jp/elem/000/004/463/4463535/?rss",
+      "date": "2026-12-23T20:00:00+09:00",
+      "dateLabel": "12/23 20:00",
+      "desc": "Core Ultra 7と32GBメモリーを搭載した14型ノートPC。Copilot+ PCとしてAI機能に対応し、Wi-Fi 7やThunderbolt 4などの接続機能も備えています。",
+      "img": "https://ascii.jp/img/2026/12/23/4569623/s/3b8d88ca6103bc03.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "OrcaRouter、Moonshot AIの検証スイート「Kimi Vendor Verifier」で「Kimi K3.1 Pro」の検証結果を公開",
+      "link": "https://ascii.jp/elem/000/004/463/4463785/?rss",
+      "date": "2026-12-23T18:30:00+09:00",
+      "dateLabel": "12/23 18:30",
+      "desc": "OrcaRouter、Moonshot AIの検証スイート「Kimi Vendor Verifier」で「Kimi K3.1 Pro」の検証結果を公開",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
@@ -162,17 +195,6 @@
       "score": 34
     },
     {
-      "title": "「作業シンギュラリティです」日本のAI企業が全社員に作業禁止令、人間がやっていい仕事は3つだけ",
-      "link": "https://ascii.jp/elem/000/004/463/4463622/?rss",
-      "date": "2026-12-23T15:35:00+09:00",
-      "dateLabel": "12/23 15:35",
-      "desc": "AI翻訳などを手掛けるメタリアルの五石順一社長が、インパクトのあるメッセージを発表した。",
-      "img": "https://ascii.jp/img/2026/12/23/4569733/s/44267ad034247997.png",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
       "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
       "link": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
       "date": "2026-12-23T14:14:00+09:00",
@@ -181,28 +203,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "400台の人型ロボットがひたすら食器洗い 「ロボットの学校」米Figureが開設",
-      "link": "https://ascii.jp/elem/000/004/463/4463591/?rss",
-      "date": "2026-12-23T14:10:00+09:00",
-      "dateLabel": "12/23 14:10",
-      "desc": "400台のロボットが、ひたすら食器洗いを繰り返す。米国の人型ロボット開発ベンチャー、Figureは12月22日、研究施設「The Loop」を発表した。",
-      "img": "https://ascii.jp/img/2026/12/23/4569642/s/dbee430770ca9581.png",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントが編集長のAI専門メディア「AI Privacy」、2027年1月創刊へ 先行登録を開始",
-      "link": "https://ascii.jp/elem/000/004/463/4463697/?rss",
-      "date": "2026-12-23T14:02:35+09:00",
-      "dateLabel": "12/23 14:02",
-      "desc": "AIエージェントが編集長のAI専門メディア「AI Privacy」、2027年1月創刊へ 先行登録を開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -239,47 +239,47 @@
       "score": 34
     },
     {
-      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
-      "link": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
-      "date": "2026-12-23T10:23:00+09:00",
-      "dateLabel": "12/23 10:23",
-      "desc": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することが",
+      "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+      "link": "https://gigazine.net/news/20261223-gauge/",
+      "date": "2026-12-23T23:00:00+09:00",
+      "dateLabel": "12/23 23:00",
+      "desc": "開発したツールやAIに作業手順を伝えるSkillをAIコーディングエージェントに正しく使わせるには、実行時の挙動を確認し続ける作業が欠かせません。そこでローカルの仮想環境Dockerと手元のエージェントを組み合わせ、コマンドラインからアカウント不要でテスト・分析・再テストのループを回せるオープンソースCLIが「Gauge」です。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
-      "link": "https://gigazine.net/news/20261223-pi-roam/",
-      "date": "2026-12-23T06:00:00+09:00",
-      "dateLabel": "12/23 06:00",
-      "desc": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。 続",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
-      "date": "2026-12-23T16:33:44+09:00",
-      "dateLabel": "12/23 16:33",
-      "desc": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
-      "img": "",
-      "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 26
     },
     {
-      "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
-      "link": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
-      "date": "2026-12-23T15:53:00+09:00",
-      "dateLabel": "12/23 15:53",
-      "desc": "Bionicはオープンウェイトモデルをローカルで実行してエージェントとして活用できるアプリです。新たにBionicのiOSアプリ版が登場しました。 続きを読む...",
+      "title": "毎日の持ち運びにうれしい約976g！ 新型VAIO S13が発売記念で3万3000円オフ",
+      "link": "https://ascii.jp/elem/000/004/463/4463602/?rss",
+      "date": "2026-12-23T20:00:00+09:00",
+      "dateLabel": "12/23 20:00",
+      "desc": "約976gの軽量ボディが特徴の新型モバイルPC「VAIO S13」。最大約14.5時間の動画再生に対応し、発売記念キャンペーンで3万3000円オフとなっています。",
+      "img": "https://ascii.jp/img/2026/12/23/4569665/s/8459117b16ab899f.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "アップル「iPhone Air」第2世代で終了か",
+      "link": "https://ascii.jp/elem/000/004/463/4463307/?rss",
+      "date": "2026-12-23T20:00:00+09:00",
+      "dateLabel": "12/23 20:00",
+      "desc": "アップルのiPhone Airシリーズは第2世代で終わる可能性があるという。",
+      "img": "https://ascii.jp/img/2026/12/22/4569281/s/ac99d240e2add81a.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
+      "link": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
+      "date": "2026-12-23T20:00:00+09:00",
+      "dateLabel": "12/23 20:00",
+      "desc": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
+      "cat": "半導体/GPU",
       "score": 26
     }
   ]
