@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T10:51:56.008963+09:00",
-  "generatedLabel": "2026/12/23 10:51",
+  "generatedAt": "2026-12-23T17:00:31.405282+09:00",
+  "generatedLabel": "2026/12/23 17:00",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 65,
+  "candidates": 60,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 8
+      "items": 4
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 22
+      "items": 21
     },
     {
       "source": "CNET Japan",
@@ -63,17 +63,6 @@
   ],
   "articles": [
     {
-      "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
-      "link": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
-      "date": "2026-12-22T10:56:00+09:00",
-      "dateLabel": "12/22 10:56",
-      "desc": "Anthropicが新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を2026年12月21日に発表しました。コーディングや分析、デザインなどの能力が向上したほか、自然言語による指示で3Dモデルを設計できる新機能「Claude 3D Builds」もベータ版として公開されています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 74
-    },
-    {
       "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
       "date": "2026-12-23T08:39:45+09:00",
@@ -85,37 +74,48 @@
       "score": 58
     },
     {
-      "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
-      "link": "https://gigazine.net/news/20261222-vending-bench-3/",
-      "date": "2026-12-22T20:00:00+09:00",
-      "dateLabel": "12/22 20:00",
-      "desc": "AIの評価を手がけるAndon Labsが、AIエージェントに仮想空間で自動販売機事業を1年間経営させ、その経営能力を評価するベンチマーク「Vending-Bench 3」を公開しました。19種類のAIモデルを対象にテストした結果、OpenAIの「GPT-6.3 Astra」が2位の「Claude Fable 5.2」の5倍以上に相当する事業価値を達成しまし",
+      "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
+      "link": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/",
+      "date": "2026-12-23T12:56:00+09:00",
+      "dateLabel": "12/23 12:56",
+      "desc": "AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 58
-    },
-    {
-      "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
-      "link": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
-      "date": "2026-12-22T16:40:00+09:00",
-      "dateLabel": "12/22 16:40",
-      "desc": "AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「他人から学んだことの恩返しにしては良い方法ではない」と痛烈な批判を浴びせています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
+      "cat": "規制/安全",
       "score": 50
     },
     {
-      "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-      "link": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-      "date": "2026-12-22T14:00:00+09:00",
-      "dateLabel": "12/22 14:00",
-      "desc": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練されてわかりやすくなっているほか、「他のAI",
+      "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
+      "link": "https://gigazine.net/news/20261223-software-singularity/",
+      "date": "2026-12-23T15:45:00+09:00",
+      "dateLabel": "12/23 15:45",
+      "desc": "AIの進化によってソフトウェアの開発速度が飛躍的に向上しています。AnthropicのAIコーディングツール「Claude Code」の生みの親であるボリス・チェルニー氏は2026年12月21日に公開したブログ記事で、ソフトウェアを開発する速度が開発計画を立てる速度を上回る「ソフトウェアのシンギュラリティ」に突入しつつあるとの見解を示しました。 続きを読む.",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 50
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+      "link": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+      "date": "2026-12-23T14:30:00+09:00",
+      "dateLabel": "12/23 14:30",
+      "desc": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
+      "link": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
+      "date": "2026-12-23T14:00:00+09:00",
+      "dateLabel": "12/23 14:00",
+      "desc": "高性能AI「Claude」の開発で知られるAnthropicは、特定のAIモデルで出力が生成されたことを証明する仕組み「FlashProve」を開発しています。新たにAnthropicが、FlashProveの安全対策や効率性を向上させるアップデートを行いました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
     },
     {
       "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
@@ -140,37 +140,103 @@
       "score": 42
     },
     {
-      "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
-      "link": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
-      "date": "2026-12-22T13:32:00+09:00",
-      "dateLabel": "12/22 13:32",
-      "desc": "中国企業のMoonshot AIがAIモデル「Kimi K3.2 Flash」を発表しました。Kimiシリーズで初のコスト効率を重視したFlashモデルです。 続きを読む...",
+      "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
+      "link": "https://gigazine.net/news/20261223-subq-savant-1-5/",
+      "date": "2026-12-23T16:24:00+09:00",
+      "dateLabel": "12/23 16:24",
+      "desc": "現地時間の2026年12月21日、アメリカのAI研究企業であるSubquadraticが400万トークンの長大コンテキストウィンドウを備えた低コスト推論モデルの「SubQ Savant 1.5」を発表しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AI全般",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
-      "link": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
-      "date": "2026-12-22T11:14:00+09:00",
-      "dateLabel": "12/22 11:14",
-      "desc": "OpenAIが、企業や研究機関をAIの最前線へとつなぐ新しいプログラム「OpenAI Voyager」を発表しました。このプログラムを通じて最初に提供されるモデル「GPT-Ada」も公開されています。 続きを読む...",
+      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+      "date": "2026-12-23T16:23:43+09:00",
+      "dateLabel": "12/23 16:23",
+      "desc": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "「作業シンギュラリティです」日本のAI企業が全社員に作業禁止令、人間がやっていい仕事は3つだけ",
+      "link": "https://ascii.jp/elem/000/004/463/4463622/?rss",
+      "date": "2026-12-23T15:35:00+09:00",
+      "dateLabel": "12/23 15:35",
+      "desc": "AI翻訳などを手掛けるメタリアルの五石順一社長が、インパクトのあるメッセージを発表した。",
+      "img": "https://ascii.jp/img/2026/12/23/4569733/s/44267ad034247997.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
+      "link": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
+      "date": "2026-12-23T14:14:00+09:00",
+      "dateLabel": "12/23 14:14",
+      "desc": "AI企業のAnthropicが、AIによってより高性能なAIを開発する「再帰的自己改善(RSI)」が早ければ2027年夏までに実現し、ホワイトカラーの仕事をこなせるAIモデルを開発できるようになると予測していることが、Financial Timesの報道で明らかになりました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
     },
     {
-      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
-      "date": "2026-12-22T09:30:17+09:00",
-      "dateLabel": "12/22 09:30",
-      "desc": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
+      "title": "400台の人型ロボットがひたすら食器洗い 「ロボットの学校」米Figureが開設",
+      "link": "https://ascii.jp/elem/000/004/463/4463591/?rss",
+      "date": "2026-12-23T14:10:00+09:00",
+      "dateLabel": "12/23 14:10",
+      "desc": "400台のロボットが、ひたすら食器洗いを繰り返す。米国の人型ロボット開発ベンチャー、Figureは12月22日、研究施設「The Loop」を発表した。",
+      "img": "https://ascii.jp/img/2026/12/23/4569642/s/dbee430770ca9581.png",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 34
+    },
+    {
+      "title": "AIエージェントが編集長のAI専門メディア「AI Privacy」、2027年1月創刊へ 先行登録を開始",
+      "link": "https://ascii.jp/elem/000/004/463/4463697/?rss",
+      "date": "2026-12-23T14:02:35+09:00",
+      "dateLabel": "12/23 14:02",
+      "desc": "AIエージェントが編集長のAI専門メディア「AI Privacy」、2027年1月創刊へ 先行登録を開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆",
+      "link": "https://gigazine.net/news/20261223-china-warns-retaliation/",
+      "date": "2026-12-23T12:40:00+09:00",
+      "dateLabel": "12/23 12:40",
+      "desc": "アメリカ議会がAIチップの中国向け輸出規制を強化する法案を可決したことを受けて、中国側が対抗措置の実施を示唆しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
+      "link": "https://gigazine.net/news/20261223-claude-opus-block-research/",
+      "date": "2026-12-23T11:20:00+09:00",
+      "dateLabel": "12/23 11:20",
+      "desc": "AnthropicのAIモデル「Claude Opus 5.6」に自分の家系図を調べさせようとしたところ、安全対策が作動して回答がブロックされたという報告がソーシャルニュースサイトのHacker Newsに投稿されました。投稿にはAIを使って家系図を調査しているユーザーから同様の報告が寄せられています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "date": "2026-12-23T11:16:25+09:00",
+      "dateLabel": "12/23 11:16",
+      "desc": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
     },
     {
       "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
@@ -181,28 +247,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "36万円超えのThinkPadが44％オフ！ 14型Copilot+ PCが19万円台に",
-      "link": "https://ascii.jp/elem/000/004/463/4463245/?rss",
-      "date": "2026-12-23T07:00:00+09:00",
-      "dateLabel": "12/23 07:00",
-      "desc": "Lenovoの14型ノートPC「ThinkPad T14s Gen 6 ILL」がボーナスセールで44％オフ。Core Ultra 5やCopilot+に対応し、通常36万2670円のところ19万9870円で販売中です。",
-      "img": "https://ascii.jp/img/2026/12/22/4569211/s/88daf9ef939f494f.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIデータセンター建設ラッシュに潜む、メタン漏出という盲点",
-      "link": "https://ascii.jp/elem/000/004/463/4463395/?rss",
-      "date": "2026-12-23T06:42:42+09:00",
-      "dateLabel": "12/23 06:42",
-      "desc": "AIデータセンターの建設ラッシュが続く中、送電網への接続を待てない開発業者は、敷地内のガスエンジンで電力をまかなおうとしている。だがこのエンジンは、燃え残ったメタンが大気中に出る「メタンスリップ」で知られる。送電網の電力を使う場合より、排出量が最大7割増えるとの分析もある。",
-      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -217,70 +261,26 @@
       "score": 34
     },
     {
-      "title": "見た目はレトロ、処理性能は従来の2倍以上！ 3.5型Androidゲーム機「AYANEO POCKET Micro2」が予約受付中",
-      "link": "https://ascii.jp/elem/000/004/463/4463116/?rss",
-      "date": "2026-12-22T21:30:00+09:00",
-      "dateLabel": "12/22 21:30",
-      "desc": "AYANEOの3.5型Androidゲーム機「AYANEO POCKET Micro2」がAmazonで予約受付中。価格は69,800円で、2027年1月6日発売予定。Snapdragon 865アーキテクチャをベースにしたカスタムプロセッサーを搭載し、従来モデルの2倍以上の処理性能を実現した。4倍整数スケーリング表示にも対応し、懐かしいゲームのドット絵を鮮",
-      "img": "https://ascii.jp/img/2026/12/22/4569064/s/5889c931cee3aed7.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "最新モデルにこだわらないならアリ！「VAIO SX14-R」がアウトレット特価に",
-      "link": "https://ascii.jp/elem/000/004/463/4463268/?rss",
-      "date": "2026-12-22T19:00:00+09:00",
-      "dateLabel": "12/22 19:00",
-      "desc": "VAIOの14型ノートPC「VAIO SX14-R」がアウトレット特価20万9800円に。Core Ultra 7や16GBメモリー、512GB SSDを搭載した人気構成を、2027年1月28日までの期間限定で販売します。",
-      "img": "https://ascii.jp/img/2026/12/22/4569246/s/d58380ad94743311.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AIチップの中国向け輸出規制を強化する法案がアメリカ議会両院を通過",
-      "link": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
-      "date": "2026-12-22T15:54:00+09:00",
-      "dateLabel": "12/22 15:54",
-      "desc": "人工知能向けに用いられる半導体の対中輸出規制を強化する内容の「2026年輸出規制近代化法」法案が、アメリカ上院での満場一致での可決に続いて、下院も331対0の満場一致で可決しました。法案はドナルド・トランプ大統領に回され、大統領が署名すると法律として成立します。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
-      "link": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
-      "date": "2026-12-22T12:04:00+09:00",
-      "dateLabel": "12/22 12:04",
-      "desc": "Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せることが可能になります。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
-      "date": "2026-12-22T11:28:52+09:00",
-      "dateLabel": "12/22 11:28",
-      "desc": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "大塚商会が「AI社員」にAIエージェントを組み込み メール処理1日100件超、通話分析も自動化",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
-      "date": "2026-12-22T11:25:00+09:00",
-      "dateLabel": "12/22 11:25",
-      "desc": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。",
+      "title": "個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+      "date": "2026-12-23T16:33:44+09:00",
+      "dateLabel": "12/23 16:33",
+      "desc": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 34
+      "score": 26
+    },
+    {
+      "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
+      "link": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+      "date": "2026-12-23T15:53:00+09:00",
+      "dateLabel": "12/23 15:53",
+      "desc": "Bionicはオープンウェイトモデルをローカルで実行してエージェントとして活用できるアプリです。新たにBionicのiOSアプリ版が登場しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
     }
   ]
 }
