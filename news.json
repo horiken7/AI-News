@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T06:42:25.537128+09:00",
-  "generatedLabel": "2026/12/24 06:42",
+  "generatedAt": "2026-12-24T11:02:56.224133+09:00",
+  "generatedLabel": "2026/12/24 11:02",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 63,
+  "candidates": 69,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 20
+      "items": 19
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 5
+      "items": 11
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 22
+      "items": 23
     },
     {
       "source": "CNET Japan",
@@ -63,15 +63,15 @@
   ],
   "articles": [
     {
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "date": "2026-12-23T08:39:45+09:00",
-      "dateLabel": "12/23 08:39",
-      "desc": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 58
+      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、音声合成と文字起こしに対応した「ZONOS3-Small」を国内最速で提供開始",
+      "link": "https://ascii.jp/elem/000/004/463/4463835/?rss",
+      "date": "2026-12-24T09:04:11+09:00",
+      "dateLabel": "12/24 09:04",
+      "desc": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、音声合成と文字起こしに対応した「ZONOS3-Small」を国内最速で提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 50
     },
     {
       "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
@@ -94,6 +94,28 @@
       "src": "GIGAZINE",
       "cat": "規制/安全",
       "score": 50
+    },
+    {
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "date": "2026-12-23T08:39:45+09:00",
+      "dateLabel": "12/23 08:39",
+      "desc": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 50
+    },
+    {
+      "title": "【建設業界向け無料資料】協力会社の安全書類・工事写真台帳・見積照合をAIに任せる「建設業界のClaude Code活用ガイド」を公開",
+      "link": "https://ascii.jp/elem/000/004/463/4463842/?rss",
+      "date": "2026-12-24T09:00:00+09:00",
+      "dateLabel": "12/24 09:00",
+      "desc": "【建設業界向け無料資料】協力会社の安全書類・工事写真台帳・見積照合をAIに任せる「建設業界のClaude Code活用ガイド」を公開",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 42
     },
     {
       "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
@@ -129,15 +151,81 @@
       "score": 42
     },
     {
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "date": "2026-12-23T07:01:37+09:00",
-      "dateLabel": "12/23 07:01",
-      "desc": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+      "title": "AnthropicがOSSの脆弱性をスキャンして2万1000件以上の修正パッチを提出したことを報告",
+      "link": "https://gigazine.net/news/20261224-oss-scanner-report/",
+      "date": "2026-12-24T10:51:00+09:00",
+      "dateLabel": "12/24 10:51",
+      "desc": "Anthropicが提供している無料AIセキュリティスキャンサービスの「OSS Scanner」が、リリースから2カ月で594のプロジェクトに使われたことが分かりました。合計で2万1337件のパッチ適用に役立ったそうです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
+      "link": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
+      "date": "2026-12-24T10:30:00+09:00",
+      "dateLabel": "12/24 10:30",
+      "desc": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "【調査】人事評価の相談、約6社に1社が「生成AI」に言及 AIに触れた企業の4社に1社は「Claude」を名指し──当社に相談のあった507社の分析",
+      "link": "https://ascii.jp/elem/000/004/463/4463832/?rss",
+      "date": "2026-12-24T10:00:00+09:00",
+      "dateLabel": "12/24 10:00",
+      "desc": "【調査】人事評価の相談、約6社に1社が「生成AI」に言及 AIに触れた企業の4社に1社は「Claude」を名指し──当社に相談のあった507社の分析",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "株式会社HelloAI、パーソナルアシスタントサービス「Hello」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/463/4463830/?rss",
+      "date": "2026-12-24T10:00:00+09:00",
+      "dateLabel": "12/24 10:00",
+      "desc": "株式会社HelloAI、パーソナルアシスタントサービス「Hello」を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "date": "2026-12-24T09:40:42+09:00",
+      "dateLabel": "12/24 09:40",
+      "desc": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
+    },
+    {
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "date": "2026-12-24T09:23:21+09:00",
+      "dateLabel": "12/24 09:23",
+      "desc": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "date": "2026-12-24T07:00:00+09:00",
+      "dateLabel": "12/24 07:00",
+      "desc": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
     },
     {
       "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
@@ -148,28 +236,6 @@
       "img": "",
       "src": "Publickey",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "32GBメモリー搭載のThinkPadが28万円台！ ボーナスセールで9900円オフ",
-      "link": "https://ascii.jp/elem/000/004/463/4463535/?rss",
-      "date": "2026-12-23T20:00:00+09:00",
-      "dateLabel": "12/23 20:00",
-      "desc": "Core Ultra 7と32GBメモリーを搭載した14型ノートPC。Copilot+ PCとしてAI機能に対応し、Wi-Fi 7やThunderbolt 4などの接続機能も備えています。",
-      "img": "https://ascii.jp/img/2026/12/23/4569623/s/3b8d88ca6103bc03.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "OrcaRouter、Moonshot AIの検証スイート「Kimi Vendor Verifier」で「Kimi K3.1 Pro」の検証結果を公開",
-      "link": "https://ascii.jp/elem/000/004/463/4463785/?rss",
-      "date": "2026-12-23T18:30:00+09:00",
-      "dateLabel": "12/23 18:30",
-      "desc": "OrcaRouter、Moonshot AIの検証スイート「Kimi Vendor Verifier」で「Kimi K3.1 Pro」の検証結果を公開",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -215,72 +281,6 @@
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 34
-    },
-    {
-      "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
-      "link": "https://gigazine.net/news/20261223-claude-opus-block-research/",
-      "date": "2026-12-23T11:20:00+09:00",
-      "dateLabel": "12/23 11:20",
-      "desc": "AnthropicのAIモデル「Claude Opus 5.6」に自分の家系図を調べさせようとしたところ、安全対策が作動して回答がブロックされたという報告がソーシャルニュースサイトのHacker Newsに投稿されました。投稿にはAIを使って家系図を調査しているユーザーから同様の報告が寄せられています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "date": "2026-12-23T11:16:25+09:00",
-      "dateLabel": "12/23 11:16",
-      "desc": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
-      "link": "https://gigazine.net/news/20261223-gauge/",
-      "date": "2026-12-23T23:00:00+09:00",
-      "dateLabel": "12/23 23:00",
-      "desc": "開発したツールやAIに作業手順を伝えるSkillをAIコーディングエージェントに正しく使わせるには、実行時の挙動を確認し続ける作業が欠かせません。そこでローカルの仮想環境Dockerと手元のエージェントを組み合わせ、コマンドラインからアカウント不要でテスト・分析・再テストのループを回せるオープンソースCLIが「Gauge」です。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "毎日の持ち運びにうれしい約976g！ 新型VAIO S13が発売記念で3万3000円オフ",
-      "link": "https://ascii.jp/elem/000/004/463/4463602/?rss",
-      "date": "2026-12-23T20:00:00+09:00",
-      "dateLabel": "12/23 20:00",
-      "desc": "約976gの軽量ボディが特徴の新型モバイルPC「VAIO S13」。最大約14.5時間の動画再生に対応し、発売記念キャンペーンで3万3000円オフとなっています。",
-      "img": "https://ascii.jp/img/2026/12/23/4569665/s/8459117b16ab899f.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "アップル「iPhone Air」第2世代で終了か",
-      "link": "https://ascii.jp/elem/000/004/463/4463307/?rss",
-      "date": "2026-12-23T20:00:00+09:00",
-      "dateLabel": "12/23 20:00",
-      "desc": "アップルのiPhone Airシリーズは第2世代で終わる可能性があるという。",
-      "img": "https://ascii.jp/img/2026/12/22/4569281/s/ac99d240e2add81a.png",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
-      "link": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
-      "date": "2026-12-23T20:00:00+09:00",
-      "dateLabel": "12/23 20:00",
-      "desc": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 26
     }
   ]
 }
