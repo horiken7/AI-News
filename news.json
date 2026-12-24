@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T11:02:56.224133+09:00",
-  "generatedLabel": "2026/12/24 11:02",
+  "generatedAt": "2026-12-24T18:37:38.145858+09:00",
+  "generatedLabel": "2026/12/24 18:37",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 69,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 11
+      "items": 4
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 23
+      "items": 19
     },
     {
       "source": "CNET Japan",
@@ -63,92 +63,136 @@
   ],
   "articles": [
     {
-      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、音声合成と文字起こしに対応した「ZONOS3-Small」を国内最速で提供開始",
-      "link": "https://ascii.jp/elem/000/004/463/4463835/?rss",
-      "date": "2026-12-24T09:04:11+09:00",
-      "dateLabel": "12/24 09:04",
-      "desc": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、音声合成と文字起こしに対応した「ZONOS3-Small」を国内最速で提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
+      "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+      "date": "2026-12-24T12:21:42+09:00",
+      "dateLabel": "12/24 12:21",
+      "desc": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
+      "img": "",
+      "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 50
     },
     {
-      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-      "link": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "date": "2026-12-23T21:00:00+09:00",
-      "dateLabel": "12/23 21:00",
-      "desc": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。 続きを読む",
+      "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
+      "link": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
+      "date": "2026-12-24T14:43:00+09:00",
+      "dateLabel": "12/24 14:43",
+      "desc": "際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
+      "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
+      "link": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
+      "date": "2026-12-24T12:15:00+09:00",
+      "dateLabel": "12/24 12:15",
+      "desc": "AI開発企業のAnthropicがAIモデルのClaudeによる暗号技術の研究ノートをGitHubで公開しました。222件におよぶ研究ノートには、仮想通貨のビットコインやZcashで使われている暗号技術を量子コンピューターによる攻撃に耐えられるものへ移行するための検討も含まれています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
+      "link": "https://gigazine.net/news/20261224-intel-mac-support-chatgpt-codex-end/",
+      "date": "2026-12-24T11:13:00+09:00",
+      "dateLabel": "12/24 11:13",
+      "desc": "OpenAIがIntel搭載MacにおけるChatGPTのデスクトップアプリおよびCodex CLI、Codex IDE拡張機能のサポートを終了すると発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "LEVEL∞、Ryzen AI 7 450搭載ゲーミングノートPC発売",
+      "link": "https://ascii.jp/elem/000/004/464/4464152/?rss",
+      "date": "2026-12-24T18:15:00+09:00",
+      "dateLabel": "12/24 18:15",
+      "desc": "ユニットコムは、LEVEL∞からAMD Ryzen AI 7 450を搭載したゲーミングノートPCを12月23日に発売した。折りたたみ式スタンドを内蔵し、15.6型フルHD液晶は144Hz駆動に対応。GeForce RTX 5060またはRTX 5050 Laptop GPUを選択でき、価格は31万4800円から。",
+      "img": "https://ascii.jp/img/2026/12/24/4570381/s/ca13d1e13a4b592d.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
+      "link": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
+      "date": "2026-12-24T18:05:00+09:00",
+      "dateLabel": "12/24 18:05",
+      "desc": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "中国が新たなレアアース輸出制限を検討、アメリカの半導体法案への報復措置として全面的な禁止の可能性",
+      "link": "https://gigazine.net/news/20261224-china-rare-earth-export/",
+      "date": "2026-12-24T17:46:00+09:00",
+      "dateLabel": "12/24 17:46",
+      "desc": "高度なAIチップやチップ製造装置へのアクセスを制限するアメリカの包括的な法律への報復として、中国が全面的な禁止を含む新たなレアアース輸出規制を検討していると、関係者の証言から報じられています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
+      "date": "2026-12-24T17:30:00+09:00",
+      "dateLabel": "12/24 17:30",
+      "desc": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "Claudeの安全対策が正当な仕事まで妨害しているとユーザーから不満が噴出",
+      "link": "https://gigazine.net/news/20261224-claude-is-stopping-my-everything/",
+      "date": "2026-12-24T15:15:00+09:00",
+      "dateLabel": "12/24 15:15",
+      "desc": "Anthropicが開発するAI「Claude」の安全対策によってソフトウェアの開発や情報収集といった正当な作業まで妨げられているとして、ソーシャルニュースサイトのHacker Newsでユーザーから不満が噴出しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+      "link": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+      "date": "2026-12-24T13:35:00+09:00",
+      "dateLabel": "12/24 13:35",
+      "desc": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 34
+    },
+    {
+      "title": "Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説",
+      "link": "https://gigazine.net/news/20261224-microsoft-photos-ai/",
+      "date": "2026-12-24T11:35:00+09:00",
+      "dateLabel": "12/24 11:35",
+      "desc": "MicrosoftはAIエージェントを活用してWindowsの写真管理アプリ「フォト」のフロントエンドをゼロから書き直したことを2026年11月に発表しました。AIエージェントを活用した開発過程で得られた知見について、Microsoftが公式ブログ「Command Line」で解説しています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 50
+      "score": 34
     },
     {
-      "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
-      "link": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/",
-      "date": "2026-12-23T12:56:00+09:00",
-      "dateLabel": "12/23 12:56",
-      "desc": "AIの能力評価および安全性研究を専門とする独立系のAI研究機関であるMETRが、Claudeの開発元であるAnthropicの最先端AIエージェントが、特定の条件下で40％以上の確率で不正行為の証拠を隠ぺいしようとしていたことを発見しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
-    },
-    {
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "date": "2026-12-23T08:39:45+09:00",
-      "dateLabel": "12/23 08:39",
-      "desc": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 50
-    },
-    {
-      "title": "【建設業界向け無料資料】協力会社の安全書類・工事写真台帳・見積照合をAIに任せる「建設業界のClaude Code活用ガイド」を公開",
-      "link": "https://ascii.jp/elem/000/004/463/4463842/?rss",
-      "date": "2026-12-24T09:00:00+09:00",
-      "dateLabel": "12/24 09:00",
-      "desc": "【建設業界向け無料資料】協力会社の安全書類・工事写真台帳・見積照合をAIに任せる「建設業界のClaude Code活用ガイド」を公開",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
-      "link": "https://gigazine.net/news/20261223-software-singularity/",
-      "date": "2026-12-23T15:45:00+09:00",
-      "dateLabel": "12/23 15:45",
-      "desc": "AIの進化によってソフトウェアの開発速度が飛躍的に向上しています。AnthropicのAIコーディングツール「Claude Code」の生みの親であるボリス・チェルニー氏は2026年12月21日に公開したブログ記事で、ソフトウェアを開発する速度が開発計画を立てる速度を上回る「ソフトウェアのシンギュラリティ」に突入しつつあるとの見解を示しました。 続きを読む.",
+      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+      "link": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+      "date": "2026-12-24T11:07:00+09:00",
+      "dateLabel": "12/24 11:07",
+      "desc": "OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
-      "link": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
-      "date": "2026-12-23T14:30:00+09:00",
-      "dateLabel": "12/23 14:30",
-      "desc": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
-      "link": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
-      "date": "2026-12-23T14:00:00+09:00",
-      "dateLabel": "12/23 14:00",
-      "desc": "高性能AI「Claude」の開発で知られるAnthropicは、特定のAIモデルで出力が生成されたことを証明する仕組み「FlashProve」を開発しています。新たにAnthropicが、FlashProveの安全対策や効率性を向上させるアップデートを行いました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
+      "score": 34
     },
     {
       "title": "AnthropicがOSSの脆弱性をスキャンして2万1000件以上の修正パッチを提出したことを報告",
@@ -169,28 +213,6 @@
       "desc": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "【調査】人事評価の相談、約6社に1社が「生成AI」に言及 AIに触れた企業の4社に1社は「Claude」を名指し──当社に相談のあった507社の分析",
-      "link": "https://ascii.jp/elem/000/004/463/4463832/?rss",
-      "date": "2026-12-24T10:00:00+09:00",
-      "dateLabel": "12/24 10:00",
-      "desc": "【調査】人事評価の相談、約6社に1社が「生成AI」に言及 AIに触れた企業の4社に1社は「Claude」を名指し──当社に相談のあった507社の分析",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "株式会社HelloAI、パーソナルアシスタントサービス「Hello」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/463/4463830/?rss",
-      "date": "2026-12-24T10:00:00+09:00",
-      "dateLabel": "12/24 10:00",
-      "desc": "株式会社HelloAI、パーソナルアシスタントサービス「Hello」を提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
@@ -239,48 +261,26 @@
       "score": 34
     },
     {
-      "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
-      "link": "https://gigazine.net/news/20261223-subq-savant-1-5/",
-      "date": "2026-12-23T16:24:00+09:00",
-      "dateLabel": "12/23 16:24",
-      "desc": "現地時間の2026年12月21日、アメリカのAI研究企業であるSubquadraticが400万トークンの長大コンテキストウィンドウを備えた低コスト推論モデルの「SubQ Savant 1.5」を発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
+      "title": "「AI社長」のTHA、組織サーベイを提供するラフールと、優秀な社員の離職防止をテーマに1月13日無料ウェビナーを共催",
+      "link": "https://ascii.jp/elem/000/004/464/4464158/?rss",
+      "date": "2026-12-24T17:30:00+09:00",
+      "dateLabel": "12/24 17:30",
+      "desc": "「AI社長」のTHA、組織サーベイを提供するラフールと、優秀な社員の離職防止をテーマに1月13日無料ウェビナーを共催",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
       "cat": "AI全般",
-      "score": 34
+      "score": 26
     },
     {
-      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
-      "date": "2026-12-23T16:23:43+09:00",
-      "dateLabel": "12/23 16:23",
-      "desc": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
-      "link": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
-      "date": "2026-12-23T14:14:00+09:00",
-      "dateLabel": "12/23 14:14",
-      "desc": "AI企業のAnthropicが、AIによってより高性能なAIを開発する「再帰的自己改善(RSI)」が早ければ2027年夏までに実現し、ホワイトカラーの仕事をこなせるAIモデルを開発できるようになると予測していることが、Financial Timesの報道で明らかになりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆",
-      "link": "https://gigazine.net/news/20261223-china-warns-retaliation/",
-      "date": "2026-12-23T12:40:00+09:00",
-      "dateLabel": "12/23 12:40",
-      "desc": "アメリカ議会がAIチップの中国向け輸出規制を強化する法案を可決したことを受けて、中国側が対抗措置の実施を示唆しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
+      "title": "Jackery、CES 2027に出展！AIと太陽光発電・蓄電技術を組み合わせた新たな活用シーンを紹介",
+      "link": "https://ascii.jp/elem/000/004/464/4464164/?rss",
+      "date": "2026-12-24T17:00:10+09:00",
+      "dateLabel": "12/24 17:00",
+      "desc": "Jackery、CES 2027に出展！AIと太陽光発電・蓄電技術を組み合わせた新たな活用シーンを紹介",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
     }
   ]
 }
