@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T01:55:07.191643+09:00",
-  "generatedLabel": "2026/12/25 01:55",
+  "generatedAt": "2026-12-25T06:43:58.375525+09:00",
+  "generatedLabel": "2026/12/25 06:43",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 53,
+  "candidates": 52,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 17
+      "items": 16
     },
     {
       "source": "CNET Japan",
