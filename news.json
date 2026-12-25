@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T10:58:40.816773+09:00",
-  "generatedLabel": "2026/12/25 10:58",
+  "generatedAt": "2026-12-25T17:36:19.846203+09:00",
+  "generatedLabel": "2026/12/25 17:36",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 58,
+  "candidates": 63,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 9
+      "items": 10
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 16
+      "items": 20
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,39 @@
   ],
   "articles": [
     {
+      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+      "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+      "date": "2026-12-25T15:30:00+09:00",
+      "dateLabel": "12/25 15:30",
+      "desc": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+      "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+      "date": "2026-12-25T12:49:00+09:00",
+      "dateLabel": "12/25 12:49",
+      "desc": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
+      "link": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
+      "date": "2026-12-25T11:56:00+09:00",
+      "dateLabel": "12/25 11:56",
+      "desc": "NVIDIAがAIモデル「Dory2.0 4B」をオープンウェイトモデルとして無償公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 50
+    },
+    {
       "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
       "link": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
       "date": "2026-12-24T22:00:00+09:00",
@@ -74,15 +107,37 @@
       "score": 50
     },
     {
-      "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-      "date": "2026-12-24T12:21:42+09:00",
-      "dateLabel": "12/24 12:21",
-      "desc": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
+      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+      "link": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+      "date": "2026-12-25T13:19:00+09:00",
+      "dateLabel": "12/25 13:19",
+      "desc": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
+      "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
+      "date": "2026-12-25T12:25:00+09:00",
+      "dateLabel": "12/25 12:25",
+      "desc": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 42
+    },
+    {
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "date": "2026-12-25T10:38:45+09:00",
+      "dateLabel": "12/25 10:38",
+      "desc": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 50
+      "cat": "AIエージェント/業務",
+      "score": 42
     },
     {
       "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
@@ -107,17 +162,6 @@
       "score": 42
     },
     {
-      "title": "来年にはMacBook Proで「Claude Fable 5」レベルのAIモデルが動いている可能性",
-      "link": "https://ascii.jp/elem/000/004/464/4464224/?rss",
-      "date": "2026-12-25T10:00:00+09:00",
-      "dateLabel": "12/25 10:00",
-      "desc": "Epoch AIは12月22日、ノートPCに収まるオープンウェイトAIモデルが、最先端モデルと同等のスコアに平均11.2ヵ月遅れで到達したとする分析を公開した。",
-      "img": "https://ascii.jp/img/2026/12/25/4570732/s/01586425bb9581f7.png",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
       "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
       "date": "2026-12-25T09:10:01+09:00",
@@ -129,157 +173,113 @@
       "score": 42
     },
     {
-      "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
-      "link": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-      "date": "2026-12-24T18:37:00+09:00",
-      "dateLabel": "12/24 18:37",
-      "desc": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。 続きを読む...",
+      "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+      "date": "2026-12-24T12:21:42+09:00",
+      "dateLabel": "12/24 12:21",
+      "desc": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
       "img": "",
-      "src": "GIGAZINE",
+      "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 42
     },
     {
-      "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
-      "link": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
-      "date": "2026-12-24T14:43:00+09:00",
-      "dateLabel": "12/24 14:43",
-      "desc": "際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 42
+      "title": "899gの超軽量ボディで楽々持ち運べる！ASUSの14型AIノートPC「Zenbook SORA」",
+      "link": "https://ascii.jp/elem/000/004/464/4464466/?rss",
+      "date": "2026-12-25T17:00:00+09:00",
+      "dateLabel": "12/25 17:00",
+      "desc": "Amazon.co.jpにて、ASUSのノートパソコン「Zenbook SORA」がタイムセール中です。過去価格24万9800円のところ20万9800円となっています。",
+      "img": "https://ascii.jp/img/2026/12/25/4571049/s/4b2c6a5ff77940c1.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 34
     },
     {
-      "title": "Stella AI for Biz、頼むだけで“会社の資料”が仕上がる「Stella Agent」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/464/4464240/?rss",
-      "date": "2026-12-25T09:52:14+09:00",
-      "dateLabel": "12/25 09:52",
-      "desc": "Stella AI for Biz、頼むだけで“会社の資料”が仕上がる「Stella Agent」を提供開始",
+      "title": "VRAM 12GBのAMD Radeon™ RX 9070 GREと16GBのRX 9060 XTはどっちが強い？",
+      "link": "https://ascii.jp/elem/000/004/462/4462102/?rss",
+      "date": "2026-12-25T16:36:00+09:00",
+      "dateLabel": "12/25 16:36",
+      "desc": "「VRAM 12GBのRadeon RX 9070 GREと、16GBのRX 9060 XTのどちらにすべきか？」と誰しも疑問を抱くはずだ。ゲームだけでなくAI性能も含めて最新環境で比較してみよう。",
+      "img": "https://ascii.jp/img/2026/12/18/4567207/s/4516c23ad661eba0.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開",
+      "link": "https://ascii.jp/elem/000/004/464/4464515/?rss",
+      "date": "2026-12-25T16:00:00+09:00",
+      "dateLabel": "12/25 16:00",
+      "desc": "日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "調査も資料作成もAIの時代、営業に残る仕事とは。NTTデータが、大型案件を動かす営業の「裏側」を明かす【BtoB Growth EXPO for Sales -営業は人に戻る-】",
-      "link": "https://ascii.jp/elem/000/004/464/4464239/?rss",
-      "date": "2026-12-25T09:51:50+09:00",
-      "dateLabel": "12/25 09:51",
-      "desc": "調査も資料作成もAIの時代、営業に残る仕事とは。NTTデータが、大型案件を動かす営業の「裏側」を明かす【BtoB Growth EXPO for Sales -営業は人に戻る-】",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "title": "薄くて軽くて性能も妥協ナシ！「iPhone Air 256GB」がタイムセールで21％オフ",
+      "link": "https://ascii.jp/elem/000/004/464/4464441/?rss",
+      "date": "2026-12-25T16:00:00+09:00",
+      "dateLabel": "12/25 16:00",
+      "desc": "Amazon.co.jpにて、「iPhone Air」がタイムセール中。参考価格18万9800円のところ21％オフの14万9800円となっています。",
+      "img": "https://ascii.jp/img/2026/12/25/4571031/s/ddf6384d27e450a4.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "株式会社Co-Labo AI、東京・福岡に続きAIエージェント博 2026でも講演が満席に。RAGの壁を越える「監査とオントロジー」を紹介",
-      "link": "https://ascii.jp/elem/000/004/464/4464243/?rss",
-      "date": "2026-12-25T09:40:00+09:00",
-      "dateLabel": "12/25 09:40",
-      "desc": "株式会社Co-Labo AI、東京・福岡に続きAIエージェント博 2026でも講演が満席に。RAGの壁を越える「監査とオントロジー」を紹介",
+      "title": "「目指せ100件」から800件超の出願でライセンスを展開。FLOSFIAは特許の束を事業にどう生かすのか",
+      "link": "https://ascii.jp/elem/000/004/462/4462161/?rss",
+      "date": "2026-12-25T16:00:00+09:00",
+      "dateLabel": "12/25 16:00",
+      "desc": "京都大学発のスタートアップ、株式会社FLOSFIAは、電力変換時のエネルギー損失を抑える酸化ガリウム半導体技術を開発する企業だ。これまでに800件以上の特許を出願し、400件以上を権利化するなど、事業戦略と連動した知財ポートフォリオを構築してきた。限られたリソースの中で、どのように知財を積み上げ、事業の武器に変えてきたのか。創業者で取締役会長の人羅俊実氏と、",
+      "img": "https://ascii.jp/img/2026/12/18/4567335/s/b3d06632837dd578.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+      "link": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+      "date": "2026-12-25T15:20:00+09:00",
+      "dateLabel": "12/25 15:20",
+      "desc": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
+      "title": "Gisium、秋田・大曲AIデータセンタープロジェクトの開発を推進",
+      "link": "https://ascii.jp/elem/000/004/464/4464527/?rss",
+      "date": "2026-12-25T15:00:11+09:00",
+      "dateLabel": "12/25 15:00",
+      "desc": "Gisium、秋田・大曲AIデータセンタープロジェクトの開発を推進",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-      "date": "2026-12-25T08:30:00+09:00",
-      "dateLabel": "12/25 08:30",
-      "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
       "cat": "半導体/GPU",
       "score": 34
     },
     {
-      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-      "date": "2026-12-25T07:00:00+09:00",
-      "dateLabel": "12/25 07:00",
-      "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
+      "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
+      "link": "https://ascii.jp/elem/000/004/464/4464533/?rss",
+      "date": "2026-12-25T15:00:00+09:00",
+      "dateLabel": "12/25 15:00",
+      "desc": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
       "score": 34
     },
     {
-      "title": "ChatGPTのAIエージェントとは？使い方やdots、料金を解説",
-      "link": "https://ainow.ai/2026/12/25/278731/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt%25e3%2581%25aeai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2584dots%25e3%2580%2581%25e6%2596%2599%25e9%2587%2591%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac",
-      "date": "2026-12-25T01:06:54+09:00",
-      "dateLabel": "12/25 01:06",
-      "desc": "ChatGPTのAIエージェントを使ってみたいものの、記事ごとに機能名や手順が違い、どれが最新なのかわからない。本記事では、現在の使い方と常駐型の「dots」を、2026年12月時点の情報をもとに解説します。 ChatG... The post ChatGPTのAIエージェントとは？使い方やdots、料金を解説 first appeared on AI専門ニ",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
-      "link": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
-      "date": "2026-12-24T21:00:00+09:00",
-      "dateLabel": "12/24 21:00",
-      "desc": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
-      "link": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
-      "date": "2026-12-24T19:00:00+09:00",
-      "dateLabel": "12/24 19:00",
-      "desc": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
-      "link": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
-      "date": "2026-12-24T18:05:00+09:00",
-      "dateLabel": "12/24 18:05",
-      "desc": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "中国が新たなレアアース輸出制限を検討、アメリカの半導体法案への報復措置として全面的な禁止の可能性",
-      "link": "https://gigazine.net/news/20261224-china-rare-earth-export/",
-      "date": "2026-12-24T17:46:00+09:00",
-      "dateLabel": "12/24 17:46",
-      "desc": "高度なAIチップやチップ製造装置へのアクセスを制限するアメリカの包括的な法律への報復として、中国が全面的な禁止を含む新たなレアアース輸出規制を検討していると、関係者の証言から報じられています。 続きを読む...",
+      "title": "トランプ大統領が半導体輸出規制法案に懸念を示しつつ署名する方針",
+      "link": "https://gigazine.net/news/20261225-trump-will-sign-export-control-bill/",
+      "date": "2026-12-25T11:35:00+09:00",
+      "dateLabel": "12/25 11:35",
+      "desc": "成立に必要なドナルド・トランプ大統領の署名を残すのみとなっているアメリカの対中輸出規制強化法案「2026年輸出規制近代化法」について、トランプ大統領が署名の意向を示しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-      "date": "2026-12-24T17:30:00+09:00",
-      "dateLabel": "12/24 17:30",
-      "desc": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "Claudeの安全対策が正当な仕事まで妨害しているとユーザーから不満が噴出",
-      "link": "https://gigazine.net/news/20261224-claude-is-stopping-my-everything/",
-      "date": "2026-12-24T15:15:00+09:00",
-      "dateLabel": "12/24 15:15",
-      "desc": "Anthropicが開発するAI「Claude」の安全対策によってソフトウェアの開発や情報収集といった正当な作業まで妨げられているとして、ソーシャルニュースサイトのHacker Newsでユーザーから不満が噴出しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
       "score": 34
     }
   ]
