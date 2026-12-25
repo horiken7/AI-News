@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T06:43:58.375525+09:00",
-  "generatedLabel": "2026/12/25 06:43",
+  "generatedAt": "2026-12-25T10:58:40.816773+09:00",
+  "generatedLabel": "2026/12/25 10:58",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 52,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 3
+      "items": 9
     },
     {
       "source": "PC Watch",
@@ -85,14 +85,47 @@
       "score": 50
     },
     {
-      "title": "「Aerominum」で16型で1199gを実現したモバイルノートPC「LG gram Pro」シリーズ発表",
-      "link": "https://ascii.jp/elem/000/004/464/4464068/?rss",
-      "date": "2026-12-25T01:00:00+09:00",
-      "dateLabel": "12/25 01:00",
-      "desc": "大画面と軽量性、AI処理性能を兼ね備えたのが特徴で、17型と16型の計3モデルです",
-      "img": "https://ascii.jp/img/2026/12/24/4570397/s/5a6804498d3ec9d2.png",
+      "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
+      "link": "https://gigazine.net/news/20261225-most-condescending-model/",
+      "date": "2026-12-25T10:20:00+09:00",
+      "dateLabel": "12/25 10:20",
+      "desc": "AIモデルの性能を比較するランキングは数多く存在しますが、AIがどれだけ上から目線でユーザーに接するのかを比較したユニークなランキングが公開されています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "date": "2026-12-25T10:04:20+09:00",
+      "dateLabel": "12/25 10:04",
+      "desc": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "来年にはMacBook Proで「Claude Fable 5」レベルのAIモデルが動いている可能性",
+      "link": "https://ascii.jp/elem/000/004/464/4464224/?rss",
+      "date": "2026-12-25T10:00:00+09:00",
+      "dateLabel": "12/25 10:00",
+      "desc": "Epoch AIは12月22日、ノートPCに収まるオープンウェイトAIモデルが、最先端モデルと同等のスコアに平均11.2ヵ月遅れで到達したとする分析を公開した。",
+      "img": "https://ascii.jp/img/2026/12/25/4570732/s/01586425bb9581f7.png",
       "src": "ASCII.jp",
-      "cat": "AI全般",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "date": "2026-12-25T09:10:01+09:00",
+      "dateLabel": "12/25 09:10",
+      "desc": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
       "score": 42
     },
     {
@@ -118,15 +151,59 @@
       "score": 42
     },
     {
-      "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
-      "link": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
-      "date": "2026-12-24T12:15:00+09:00",
-      "dateLabel": "12/24 12:15",
-      "desc": "AI開発企業のAnthropicがAIモデルのClaudeによる暗号技術の研究ノートをGitHubで公開しました。222件におよぶ研究ノートには、仮想通貨のビットコインやZcashで使われている暗号技術を量子コンピューターによる攻撃に耐えられるものへ移行するための検討も含まれています。 続きを読む...",
+      "title": "Stella AI for Biz、頼むだけで“会社の資料”が仕上がる「Stella Agent」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/464/4464240/?rss",
+      "date": "2026-12-25T09:52:14+09:00",
+      "dateLabel": "12/25 09:52",
+      "desc": "Stella AI for Biz、頼むだけで“会社の資料”が仕上がる「Stella Agent」を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "調査も資料作成もAIの時代、営業に残る仕事とは。NTTデータが、大型案件を動かす営業の「裏側」を明かす【BtoB Growth EXPO for Sales -営業は人に戻る-】",
+      "link": "https://ascii.jp/elem/000/004/464/4464239/?rss",
+      "date": "2026-12-25T09:51:50+09:00",
+      "dateLabel": "12/25 09:51",
+      "desc": "調査も資料作成もAIの時代、営業に残る仕事とは。NTTデータが、大型案件を動かす営業の「裏側」を明かす【BtoB Growth EXPO for Sales -営業は人に戻る-】",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "株式会社Co-Labo AI、東京・福岡に続きAIエージェント博 2026でも講演が満席に。RAGの壁を越える「監査とオントロジー」を紹介",
+      "link": "https://ascii.jp/elem/000/004/464/4464243/?rss",
+      "date": "2026-12-25T09:40:00+09:00",
+      "dateLabel": "12/25 09:40",
+      "desc": "株式会社Co-Labo AI、東京・福岡に続きAIエージェント博 2026でも講演が満席に。RAGの壁を越える「監査とオントロジー」を紹介",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "date": "2026-12-25T08:30:00+09:00",
+      "dateLabel": "12/25 08:30",
+      "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
       "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "date": "2026-12-25T07:00:00+09:00",
+      "dateLabel": "12/25 07:00",
+      "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
     },
     {
       "title": "ChatGPTのAIエージェントとは？使い方やdots、料金を解説",
@@ -159,17 +236,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "LEVEL∞、Ryzen AI 7 450搭載ゲーミングノートPC発売",
-      "link": "https://ascii.jp/elem/000/004/464/4464152/?rss",
-      "date": "2026-12-24T18:15:00+09:00",
-      "dateLabel": "12/24 18:15",
-      "desc": "ユニットコムは、LEVEL∞からAMD Ryzen AI 7 450を搭載したゲーミングノートPCを12月23日に発売した。折りたたみ式スタンドを内蔵し、15.6型フルHD液晶は144Hz駆動に対応。GeForce RTX 5060またはRTX 5050 Laptop GPUを選択でき、価格は31万4800円から。",
-      "img": "https://ascii.jp/img/2026/12/24/4570381/s/ca13d1e13a4b592d.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -215,72 +281,6 @@
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 34
-    },
-    {
-      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
-      "link": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
-      "date": "2026-12-24T13:35:00+09:00",
-      "dateLabel": "12/24 13:35",
-      "desc": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "date": "2026-12-24T09:40:42+09:00",
-      "dateLabel": "12/24 09:40",
-      "desc": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "date": "2026-12-24T09:23:21+09:00",
-      "dateLabel": "12/24 09:23",
-      "desc": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-      "date": "2026-12-24T07:00:00+09:00",
-      "dateLabel": "12/24 07:00",
-      "desc": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントで文書管理はどう変わる？できることや事例、導入手順を解説",
-      "link": "https://ainow.ai/2026/12/25/278739/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a7%25e6%2596%2587%25e6%259b%25b8%25e7%25ae%25a1%25e7%2590%2586%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593",
-      "date": "2026-12-25T01:19:00+09:00",
-      "dateLabel": "12/25 01:19",
-      "desc": "契約書や規程がフォルダのあちこちに散らばり、最新版を探すだけで時間が過ぎてしまう。本記事では、AIエージェントに任せられる文書管理の作業と進め方を、2026年12月時点の情報をもとに解説します。 AIエージェントを使うと... The post AIエージェントで文書管理はどう変わる？できることや事例、導入手順を解説 first appeared on AI",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
-      "link": "https://gigazine.net/news/20261224-octomind/",
-      "date": "2026-12-24T23:00:00+09:00",
-      "dateLabel": "12/24 23:00",
-      "desc": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。 続きを読",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 26
     }
   ]
 }
