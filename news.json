@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T17:36:19.846203+09:00",
-  "generatedLabel": "2026/12/25 17:36",
+  "generatedAt": "2026-12-26T01:04:59.046855+09:00",
+  "generatedLabel": "2026/12/26 01:04",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 63,
+  "candidates": 55,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 10
+      "items": 5
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 20
+      "items": 17
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,28 @@
   ],
   "articles": [
     {
+      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+      "link": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+      "date": "2026-12-25T19:00:00+09:00",
+      "dateLabel": "12/25 19:00",
+      "desc": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognition",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "ゲットワークス、最新GPU「NVIDIA HGX B300」ノードを閉域網「GWX」（PQC対応版）経由で台数限定提供開始。NASサービスとハウジングも拡充",
+      "link": "https://ascii.jp/elem/000/004/464/4464608/?rss",
+      "date": "2026-12-25T18:00:23+09:00",
+      "dateLabel": "12/25 18:00",
+      "desc": "ゲットワークス、最新GPU「NVIDIA HGX B300」ノードを閉域網「GWX」（PQC対応版）経由で台数限定提供開始。NASサービスとハウジングも拡充",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 50
+    },
+    {
       "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
       "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
       "date": "2026-12-25T15:30:00+09:00",
@@ -96,15 +118,15 @@
       "score": 50
     },
     {
-      "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
-      "link": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
-      "date": "2026-12-24T22:00:00+09:00",
-      "dateLabel": "12/24 22:00",
-      "desc": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。 続きを読",
+      "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
+      "link": "https://gigazine.net/news/20261225-openai-eci/",
+      "date": "2026-12-25T18:25:00+09:00",
+      "dateLabel": "12/25 18:25",
+      "desc": "OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大きく上昇していることを報告しました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
+      "cat": "LLM/モデル",
+      "score": 42
     },
     {
       "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
@@ -137,17 +159,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
-      "link": "https://gigazine.net/news/20261225-most-condescending-model/",
-      "date": "2026-12-25T10:20:00+09:00",
-      "dateLabel": "12/25 10:20",
-      "desc": "AIモデルの性能を比較するランキングは数多く存在しますが、AIがどれだけ上から目線でユーザーに接するのかを比較したユニークなランキングが公開されています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
       "score": 42
     },
     {
@@ -184,58 +195,14 @@
       "score": 42
     },
     {
-      "title": "899gの超軽量ボディで楽々持ち運べる！ASUSの14型AIノートPC「Zenbook SORA」",
-      "link": "https://ascii.jp/elem/000/004/464/4464466/?rss",
-      "date": "2026-12-25T17:00:00+09:00",
-      "dateLabel": "12/25 17:00",
-      "desc": "Amazon.co.jpにて、ASUSのノートパソコン「Zenbook SORA」がタイムセール中です。過去価格24万9800円のところ20万9800円となっています。",
-      "img": "https://ascii.jp/img/2026/12/25/4571049/s/4b2c6a5ff77940c1.jpg",
+      "title": "この赤、めちゃくちゃかっこいい！ 直販ストア限定色のVAIOがCore Ultra 7選択で1万円オフ",
+      "link": "https://ascii.jp/elem/000/004/464/4464465/?rss",
+      "date": "2026-12-25T20:00:00+09:00",
+      "dateLabel": "12/25 20:00",
+      "desc": "VAIOストア限定カラー「ファインレッド」が目を引く14型ノートPC。約958gの軽量ボディーやCopilot+ PC対応、大容量バッテリーを備え、Core Ultra 7選択で1万円オフになるキャンペーンも実施中です。",
+      "img": "https://ascii.jp/img/2026/12/25/4571036/s/80824f83c52072b3.jpg",
       "src": "ASCII.jp",
-      "cat": "生成AI/マルチモーダル",
-      "score": 34
-    },
-    {
-      "title": "VRAM 12GBのAMD Radeon™ RX 9070 GREと16GBのRX 9060 XTはどっちが強い？",
-      "link": "https://ascii.jp/elem/000/004/462/4462102/?rss",
-      "date": "2026-12-25T16:36:00+09:00",
-      "dateLabel": "12/25 16:36",
-      "desc": "「VRAM 12GBのRadeon RX 9070 GREと、16GBのRX 9060 XTのどちらにすべきか？」と誰しも疑問を抱くはずだ。ゲームだけでなくAI性能も含めて最新環境で比較してみよう。",
-      "img": "https://ascii.jp/img/2026/12/18/4567207/s/4516c23ad661eba0.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開",
-      "link": "https://ascii.jp/elem/000/004/464/4464515/?rss",
-      "date": "2026-12-25T16:00:00+09:00",
-      "dateLabel": "12/25 16:00",
-      "desc": "日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "薄くて軽くて性能も妥協ナシ！「iPhone Air 256GB」がタイムセールで21％オフ",
-      "link": "https://ascii.jp/elem/000/004/464/4464441/?rss",
-      "date": "2026-12-25T16:00:00+09:00",
-      "dateLabel": "12/25 16:00",
-      "desc": "Amazon.co.jpにて、「iPhone Air」がタイムセール中。参考価格18万9800円のところ21％オフの14万9800円となっています。",
-      "img": "https://ascii.jp/img/2026/12/25/4571031/s/ddf6384d27e450a4.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "「目指せ100件」から800件超の出願でライセンスを展開。FLOSFIAは特許の束を事業にどう生かすのか",
-      "link": "https://ascii.jp/elem/000/004/462/4462161/?rss",
-      "date": "2026-12-25T16:00:00+09:00",
-      "dateLabel": "12/25 16:00",
-      "desc": "京都大学発のスタートアップ、株式会社FLOSFIAは、電力変換時のエネルギー損失を抑える酸化ガリウム半導体技術を開発する企業だ。これまでに800件以上の特許を出願し、400件以上を権利化するなど、事業戦略と連動した知財ポートフォリオを構築してきた。限られたリソースの中で、どのように知財を積み上げ、事業の武器に変えてきたのか。創業者で取締役会長の人羅俊実氏と、",
-      "img": "https://ascii.jp/img/2026/12/18/4567335/s/b3d06632837dd578.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
+      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -250,28 +217,6 @@
       "score": 34
     },
     {
-      "title": "Gisium、秋田・大曲AIデータセンタープロジェクトの開発を推進",
-      "link": "https://ascii.jp/elem/000/004/464/4464527/?rss",
-      "date": "2026-12-25T15:00:11+09:00",
-      "dateLabel": "12/25 15:00",
-      "desc": "Gisium、秋田・大曲AIデータセンタープロジェクトの開発を推進",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
-      "link": "https://ascii.jp/elem/000/004/464/4464533/?rss",
-      "date": "2026-12-25T15:00:00+09:00",
-      "dateLabel": "12/25 15:00",
-      "desc": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 34
-    },
-    {
       "title": "トランプ大統領が半導体輸出規制法案に懸念を示しつつ署名する方針",
       "link": "https://gigazine.net/news/20261225-trump-will-sign-export-control-bill/",
       "date": "2026-12-25T11:35:00+09:00",
@@ -281,6 +226,61 @@
       "src": "GIGAZINE",
       "cat": "半導体/GPU",
       "score": 34
+    },
+    {
+      "title": "アメリカと中国が貿易休戦を6カ月延長することで合意、半導体輸出規制法案とは無関係か",
+      "link": "https://gigazine.net/news/20261225-us-china-trade-truce-by-six-months/",
+      "date": "2026-12-25T11:30:00+09:00",
+      "dateLabel": "12/25 11:30",
+      "desc": "アメリカと中国が貿易休戦に関する合意を6カ月延長しました。アメリカでは議会が半導体の対中輸出規制を厳格化する法案を両院とも全会一致で可決し、これに対して中国が対抗措置を示唆していたところで、衝突を避ける意図があるとみられますが政府高官は「合意延長と法案は無関係」という見解を示しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "date": "2026-12-25T08:30:00+09:00",
+      "dateLabel": "12/25 08:30",
+      "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "date": "2026-12-25T07:00:00+09:00",
+      "dateLabel": "12/25 07:00",
+      "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "ChatGPTのAIエージェントとは？使い方やdots、料金を解説",
+      "link": "https://ainow.ai/2026/12/25/278731/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt%25e3%2581%25aeai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2584dots%25e3%2580%2581%25e6%2596%2599%25e9%2587%2591%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac",
+      "date": "2026-12-25T01:06:54+09:00",
+      "dateLabel": "12/25 01:06",
+      "desc": "ChatGPTのAIエージェントを使ってみたいものの、記事ごとに機能名や手順が違い、どれが最新なのかわからない。本記事では、現在の使い方と常駐型の「dots」を、2026年12月時点の情報をもとに解説します。 ChatG... The post ChatGPTのAIエージェントとは？使い方やdots、料金を解説 first appeared on AI専門ニ",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "27型の液晶一体型PCが11万7000円！ Ryzen 5・メモリ16GB搭載のレノボ製モデル",
+      "link": "https://ascii.jp/elem/000/004/464/4464223/?rss",
+      "date": "2026-12-25T22:30:00+09:00",
+      "dateLabel": "12/25 22:30",
+      "desc": "レノボの液晶一体型PC「IdeaCentre AIO 27ARR9」がAmazonのタイムセール対象。過去価格189,800円から38％オフの117,000円で販売中。27型の非光沢IPS液晶にRyzen 5、メモリ16GB、SSD 512GBを搭載し、HARMANスピーカーや500万画素カメラも内蔵する。HDMI入力端子まで備え、キーボードとマウスも付属。",
+      "img": "https://ascii.jp/img/2026/12/25/4570707/s/31ff5748da0bcc9c.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
     }
   ]
 }
