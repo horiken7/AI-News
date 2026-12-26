@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T10:55:05.399729+09:00",
-  "generatedLabel": "2026/12/26 10:55",
+  "generatedAt": "2026-12-26T16:57:26.545124+09:00",
+  "generatedLabel": "2026/12/26 16:57",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 52,
+  "candidates": 50,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 16
+      "items": 14
     },
     {
       "source": "CNET Japan",
@@ -63,11 +63,11 @@
   ],
   "articles": [
     {
-      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、拒否応答を抑えた「Muse-Glimmer-1.5-30B-Uncensored」を提供開始",
-      "link": "https://ascii.jp/elem/000/004/464/4464627/?rss",
-      "date": "2026-12-25T19:23:52+09:00",
-      "dateLabel": "12/25 19:23",
-      "desc": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、拒否応答を抑えた「Muse-Glimmer-1.5-30B-Uncensored」を提供開始",
+      "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+      "link": "https://ascii.jp/elem/000/004/464/4464668/?rss",
+      "date": "2026-12-26T15:00:00+09:00",
+      "dateLabel": "12/26 15:00",
+      "desc": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "LLM/モデル",
@@ -85,39 +85,6 @@
       "score": 50
     },
     {
-      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
-      "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
-      "date": "2026-12-25T15:30:00+09:00",
-      "dateLabel": "12/25 15:30",
-      "desc": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 50
-    },
-    {
-      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-      "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-      "date": "2026-12-25T12:49:00+09:00",
-      "dateLabel": "12/25 12:49",
-      "desc": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
-      "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
-      "link": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
-      "date": "2026-12-25T11:56:00+09:00",
-      "dateLabel": "12/25 11:56",
-      "desc": "NVIDIAがAIモデル「Dory2.0 4B」をオープンウェイトモデルとして無償公開しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 50
-    },
-    {
       "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
       "link": "https://gigazine.net/news/20261225-openai-eci/",
       "date": "2026-12-25T18:25:00+09:00",
@@ -129,25 +96,25 @@
       "score": 42
     },
     {
-      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
-      "link": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
-      "date": "2026-12-25T13:19:00+09:00",
-      "dateLabel": "12/25 13:19",
-      "desc": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 続きを読む...",
+      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+      "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+      "date": "2026-12-25T15:30:00+09:00",
+      "dateLabel": "12/25 15:30",
+      "desc": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 42
     },
     {
-      "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
-      "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
-      "date": "2026-12-25T12:25:00+09:00",
-      "dateLabel": "12/25 12:25",
-      "desc": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。 続きを読む...",
+      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+      "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+      "date": "2026-12-25T12:49:00+09:00",
+      "dateLabel": "12/25 12:49",
+      "desc": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "半導体/GPU",
+      "cat": "LLM/モデル",
       "score": 42
     },
     {
@@ -162,25 +129,36 @@
       "score": 42
     },
     {
-      "title": "この赤、めちゃくちゃかっこいい！ 直販ストア限定色のVAIOがCore Ultra 7選択で1万円オフ",
-      "link": "https://ascii.jp/elem/000/004/464/4464465/?rss",
-      "date": "2026-12-25T20:00:00+09:00",
-      "dateLabel": "12/25 20:00",
-      "desc": "VAIOストア限定カラー「ファインレッド」が目を引く14型ノートPC。約958gの軽量ボディーやCopilot+ PC対応、大容量バッテリーを備え、Core Ultra 7選択で1万円オフになるキャンペーンも実施中です。",
-      "img": "https://ascii.jp/img/2026/12/25/4571036/s/80824f83c52072b3.jpg",
+      "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
+      "link": "https://ascii.jp/elem/000/004/464/4464669/?rss",
+      "date": "2026-12-26T15:00:00+09:00",
+      "dateLabel": "12/26 15:00",
+      "desc": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+      "link": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+      "date": "2026-12-25T13:19:00+09:00",
+      "dateLabel": "12/25 13:19",
+      "desc": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 34
     },
     {
-      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
-      "link": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
-      "date": "2026-12-25T15:20:00+09:00",
-      "dateLabel": "12/25 15:20",
-      "desc": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手",
+      "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
+      "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
+      "date": "2026-12-25T12:25:00+09:00",
+      "dateLabel": "12/25 12:25",
+      "desc": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
+      "cat": "半導体/GPU",
       "score": 34
     },
     {
@@ -217,6 +195,17 @@
       "score": 34
     },
     {
+      "title": "32GBメモリー＋1TB SSD搭載のVAIO F16が22万円切り！ 好評のアウトレット特選セールに2モデル追加",
+      "link": "https://ascii.jp/elem/000/004/464/4464268/?rss",
+      "date": "2026-12-26T12:00:00+09:00",
+      "dateLabel": "12/26 12:00",
+      "desc": "VAIOストアで開催中の「アウトレット特選セール」に、12月24日から「VAIO S13」と「VAIO F16」の2モデルが追加された。いずれもCore 7 150Uと1TB SSDを搭載した新品で、VAIO S13は189,800円から、32GBメモリーを搭載したVAIO F16は219,800円から購入できる。セール期間は2027年1月28日(木)9時5",
+      "img": "https://ascii.jp/img/2026/12/25/4570847/s/510acd5d99c470c6.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
       "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
       "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
       "date": "2026-12-26T09:00:00+09:00",
@@ -236,17 +225,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "27型の液晶一体型PCが11万7000円！ Ryzen 5・メモリ16GB搭載のレノボ製モデル",
-      "link": "https://ascii.jp/elem/000/004/464/4464223/?rss",
-      "date": "2026-12-25T22:30:00+09:00",
-      "dateLabel": "12/25 22:30",
-      "desc": "レノボの液晶一体型PC「IdeaCentre AIO 27ARR9」がAmazonのタイムセール対象。過去価格189,800円から38％オフの117,000円で販売中。27型の非光沢IPS液晶にRyzen 5、メモリ16GB、SSD 512GBを搭載し、HARMANスピーカーや500万画素カメラも内蔵する。HDMI入力端子まで備え、キーボードとマウスも付属。",
-      "img": "https://ascii.jp/img/2026/12/25/4570707/s/31ff5748da0bcc9c.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 26
     },
     {
@@ -272,14 +250,36 @@
       "score": 26
     },
     {
-      "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
-      "link": "https://gigazine.net/news/20261225-pangram-4-2/",
-      "date": "2026-12-25T12:31:00+09:00",
-      "dateLabel": "12/25 12:31",
-      "desc": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。 続きを読む...",
+      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+      "link": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+      "date": "2026-12-25T15:20:00+09:00",
+      "dateLabel": "12/25 15:20",
+      "desc": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "AI実装",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "date": "2026-12-25T08:30:00+09:00",
+      "dateLabel": "12/25 08:30",
+      "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "date": "2026-12-25T07:00:00+09:00",
+      "dateLabel": "12/25 07:00",
+      "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
       "score": 26
     }
   ]
