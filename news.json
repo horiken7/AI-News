@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T06:45:13.096841+09:00",
-  "generatedLabel": "2026/12/26 06:45",
+  "generatedAt": "2026-12-26T10:55:05.399729+09:00",
+  "generatedLabel": "2026/12/26 10:55",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 55,
+  "candidates": 52,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 17
+      "items": 16
     },
     {
       "source": "CNET Japan",
@@ -63,6 +63,17 @@
   ],
   "articles": [
     {
+      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、拒否応答を抑えた「Muse-Glimmer-1.5-30B-Uncensored」を提供開始",
+      "link": "https://ascii.jp/elem/000/004/464/4464627/?rss",
+      "date": "2026-12-25T19:23:52+09:00",
+      "dateLabel": "12/25 19:23",
+      "desc": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、拒否応答を抑えた「Muse-Glimmer-1.5-30B-Uncensored」を提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
       "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
       "link": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
       "date": "2026-12-25T19:00:00+09:00",
@@ -71,17 +82,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
-      "title": "ゲットワークス、最新GPU「NVIDIA HGX B300」ノードを閉域網「GWX」（PQC対応版）経由で台数限定提供開始。NASサービスとハウジングも拡充",
-      "link": "https://ascii.jp/elem/000/004/464/4464608/?rss",
-      "date": "2026-12-25T18:00:23+09:00",
-      "dateLabel": "12/25 18:00",
-      "desc": "ゲットワークス、最新GPU「NVIDIA HGX B300」ノードを閉域網「GWX」（PQC対応版）経由で台数限定提供開始。NASサービスとハウジングも拡充",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "半導体/GPU",
       "score": 50
     },
     {
@@ -151,39 +151,6 @@
       "score": 42
     },
     {
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "date": "2026-12-25T10:38:45+09:00",
-      "dateLabel": "12/25 10:38",
-      "desc": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "date": "2026-12-25T10:04:20+09:00",
-      "dateLabel": "12/25 10:04",
-      "desc": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
-      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-      "date": "2026-12-25T09:10:01+09:00",
-      "dateLabel": "12/25 09:10",
-      "desc": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 42
-    },
-    {
       "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
       "date": "2026-12-24T12:21:42+09:00",
@@ -217,48 +184,59 @@
       "score": 34
     },
     {
-      "title": "トランプ大統領が半導体輸出規制法案に懸念を示しつつ署名する方針",
-      "link": "https://gigazine.net/news/20261225-trump-will-sign-export-control-bill/",
-      "date": "2026-12-25T11:35:00+09:00",
-      "dateLabel": "12/25 11:35",
-      "desc": "成立に必要なドナルド・トランプ大統領の署名を残すのみとなっているアメリカの対中輸出規制強化法案「2026年輸出規制近代化法」について、トランプ大統領が署名の意向を示しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "アメリカと中国が貿易休戦を6カ月延長することで合意、半導体輸出規制法案とは無関係か",
-      "link": "https://gigazine.net/news/20261225-us-china-trade-truce-by-six-months/",
-      "date": "2026-12-25T11:30:00+09:00",
-      "dateLabel": "12/25 11:30",
-      "desc": "アメリカと中国が貿易休戦に関する合意を6カ月延長しました。アメリカでは議会が半導体の対中輸出規制を厳格化する法案を両院とも全会一致で可決し、これに対して中国が対抗措置を示唆していたところで、衝突を避ける意図があるとみられますが政府高官は「合意延長と法案は無関係」という見解を示しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-      "date": "2026-12-25T08:30:00+09:00",
-      "dateLabel": "12/25 08:30",
-      "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-      "date": "2026-12-25T07:00:00+09:00",
-      "dateLabel": "12/25 07:00",
-      "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "date": "2026-12-25T10:38:45+09:00",
+      "dateLabel": "12/25 10:38",
+      "desc": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 34
+    },
+    {
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "date": "2026-12-25T10:04:20+09:00",
+      "dateLabel": "12/25 10:04",
+      "desc": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "date": "2026-12-25T09:10:01+09:00",
+      "dateLabel": "12/25 09:10",
+      "desc": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+      "date": "2026-12-26T09:00:00+09:00",
+      "dateLabel": "12/26 09:00",
+      "desc": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "date": "2026-12-26T08:00:00+09:00",
+      "dateLabel": "12/26 08:00",
+      "desc": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 26
     },
     {
       "title": "27型の液晶一体型PCが11万7000円！ Ryzen 5・メモリ16GB搭載のレノボ製モデル",
@@ -280,6 +258,28 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+      "link": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+      "date": "2026-12-25T18:10:00+09:00",
+      "dateLabel": "12/25 18:10",
+      "desc": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
+      "link": "https://gigazine.net/news/20261225-pangram-4-2/",
+      "date": "2026-12-25T12:31:00+09:00",
+      "dateLabel": "12/25 12:31",
+      "desc": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI実装",
       "score": 26
     }
   ]
