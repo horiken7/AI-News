@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T23:38:17.900129+09:00",
-  "generatedLabel": "2026/12/26 23:38",
+  "generatedAt": "2026-12-27T04:12:35.546869+09:00",
+  "generatedLabel": "2026/12/27 04:12",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 50,
+  "candidates": 49,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 15
+      "items": 14
     },
     {
       "source": "CNET Japan",
@@ -151,17 +151,6 @@
       "score": 34
     },
     {
-      "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
-      "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
-      "date": "2026-12-25T12:25:00+09:00",
-      "dateLabel": "12/25 12:25",
-      "desc": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
       "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
       "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
       "date": "2026-12-25T10:38:45+09:00",
@@ -280,6 +269,17 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "date": "2026-12-24T09:40:42+09:00",
+      "dateLabel": "12/24 09:40",
+      "desc": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
       "score": 26
     }
   ]
