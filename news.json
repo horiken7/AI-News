@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:13:36.904790+09:00",
-  "generatedLabel": "2026/12/27 08:13",
+  "generatedAt": "2026-12-27T12:23:31.454062+09:00",
+  "generatedLabel": "2026/12/27 12:23",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 48,
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 18
+      "items": 19
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 13
+      "items": 11
     },
     {
       "source": "CNET Japan",
@@ -63,17 +63,6 @@
   ],
   "articles": [
     {
-      "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-      "link": "https://ascii.jp/elem/000/004/464/4464668/?rss",
-      "date": "2026-12-26T15:00:00+09:00",
-      "dateLabel": "12/26 15:00",
-      "desc": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
       "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
       "link": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
       "date": "2026-12-25T19:00:00+09:00",
@@ -96,17 +85,6 @@
       "score": 42
     },
     {
-      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-      "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-      "date": "2026-12-25T12:49:00+09:00",
-      "dateLabel": "12/25 12:49",
-      "desc": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
       "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
       "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
       "date": "2026-12-24T12:21:42+09:00",
@@ -115,18 +93,7 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
-      "link": "https://ascii.jp/elem/000/004/464/4464669/?rss",
-      "date": "2026-12-26T15:00:00+09:00",
-      "dateLabel": "12/26 15:00",
-      "desc": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
+      "score": 36
     },
     {
       "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
@@ -137,17 +104,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
-      "link": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
-      "date": "2026-12-25T13:19:00+09:00",
-      "dateLabel": "12/25 13:19",
-      "desc": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -184,6 +140,72 @@
       "score": 34
     },
     {
+      "title": "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショップを開催",
+      "link": "https://ascii.jp/elem/000/004/464/4464692/?rss",
+      "date": "2026-12-27T09:00:00+09:00",
+      "dateLabel": "12/27 09:00",
+      "desc": "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショップを開催",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
+      "link": "https://ascii.jp/elem/000/004/464/4464687/?rss",
+      "date": "2026-12-27T09:00:00+09:00",
+      "dateLabel": "12/27 09:00",
+      "desc": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "date": "2026-12-27T08:00:00+09:00",
+      "dateLabel": "12/27 08:00",
+      "desc": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "date": "2026-12-27T08:00:00+09:00",
+      "dateLabel": "12/27 08:00",
+      "desc": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "date": "2026-12-27T08:00:00+09:00",
+      "dateLabel": "12/27 08:00",
+      "desc": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "半導体/GPU",
+      "score": 26
+    },
+    {
+      "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
+      "link": "https://ascii.jp/elem/000/004/464/4464685/?rss",
+      "date": "2026-12-26T18:00:00+09:00",
+      "dateLabel": "12/26 18:00",
+      "desc": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 26
+    },
+    {
       "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
       "link": "https://gigazine.net/news/20261226-pomerado/",
       "date": "2026-12-26T18:00:00+09:00",
@@ -192,17 +214,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
-      "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
-      "date": "2026-12-26T09:00:00+09:00",
-      "dateLabel": "12/26 09:00",
-      "desc": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AI全般",
       "score": 26
     },
     {
@@ -258,17 +269,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "date": "2026-12-24T09:40:42+09:00",
-      "dateLabel": "12/24 09:40",
-      "desc": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
       "score": 26
     },
     {
