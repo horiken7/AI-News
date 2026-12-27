@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T19:49:18.354282+09:00",
-  "generatedLabel": "2026/12/27 19:49",
+  "generatedAt": "2026-12-28T02:10:55.412984+09:00",
+  "generatedLabel": "2026/12/28 02:10",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 50,
+  "candidates": 49,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "source": "PC Watch",
@@ -63,6 +63,17 @@
   ],
   "articles": [
     {
+      "title": "ゲーミングPCの購入はGPUの性能に注目？ いや、CPUやメモリーも大事です",
+      "link": "https://ascii.jp/elem/000/004/462/4462995/?rss",
+      "date": "2026-12-27T20:00:00+09:00",
+      "dateLabel": "12/27 20:00",
+      "desc": "ゲーミングPCを購入する際、どうしてもGPUの性能に目が行きがちだが、CPUやメモリー、電源なども含めたトータルでのスペックにも注目しておきたい。",
+      "img": "https://ascii.jp/img/2026/12/22/4568975/s/ee507e353239aa33.png",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 42
+    },
+    {
       "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
       "link": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
       "date": "2026-12-25T19:00:00+09:00",
@@ -71,17 +82,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
-      "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
-      "date": "2026-12-25T15:30:00+09:00",
-      "dateLabel": "12/25 15:30",
-      "desc": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
@@ -94,6 +94,17 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 36
+    },
+    {
+      "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
+      "link": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/",
+      "date": "2026-12-27T21:31:00+09:00",
+      "dateLabel": "12/27 21:31",
+      "desc": "韓国の半導体大手・SKハイニックスが32Gbit DRAMを8枚積層した32GB容量の高帯域幅メモリ(HBM)「HBM4E」の開発を完了して量産を開始したと発表しました。当初は12層製品の市場投入を目指していましたが、需要集中のため8層製品の量産スケジュールを前倒しした形です。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "半導体/GPU",
+      "score": 34
     },
     {
       "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
@@ -162,6 +173,17 @@
       "score": 34
     },
     {
+      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+      "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+      "date": "2026-12-27T22:10:00+09:00",
+      "dateLabel": "12/27 22:10",
+      "desc": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
       "title": "カードキーすら不要でサクサク動く！ 3列6人乗りSUV「モデルY L」で試したテスラアプリの快適さと“日本ならではの制限”",
       "link": "https://ascii.jp/elem/000/004/462/4462971/?rss",
       "date": "2026-12-27T15:00:00+09:00",
@@ -189,28 +211,6 @@
       "date": "2026-12-27T11:00:00+09:00",
       "dateLabel": "12/27 11:00",
       "desc": "【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショップを開催",
-      "link": "https://ascii.jp/elem/000/004/464/4464692/?rss",
-      "date": "2026-12-27T09:00:00+09:00",
-      "dateLabel": "12/27 09:00",
-      "desc": "【2027年1月開講】AIを「使う」から「任せる」へ！自分専用の「AI社員」を60分で構築する実践型オンラインワークショップを開催",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
-      "link": "https://ascii.jp/elem/000/004/464/4464687/?rss",
-      "date": "2026-12-27T09:00:00+09:00",
-      "dateLabel": "12/27 09:00",
-      "desc": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
@@ -250,17 +250,6 @@
       "score": 26
     },
     {
-      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
-      "link": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
-      "date": "2026-12-25T15:20:00+09:00",
-      "dateLabel": "12/25 15:20",
-      "desc": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
       "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
       "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
       "date": "2026-12-25T08:30:00+09:00",
@@ -281,6 +270,17 @@
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
       "score": 26
+    },
+    {
+      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
+      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
+      "date": "2026-12-14T01:53:39+09:00",
+      "dateLabel": "12/14 01:53",
+      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 24
     }
   ]
 }
