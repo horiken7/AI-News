@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T06:40:59.023048+09:00",
-  "generatedLabel": "2026/12/28 06:40",
+  "generatedAt": "2026-12-28T10:49:09.475938+09:00",
+  "generatedLabel": "2026/12/28 10:49",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 49,
+  "candidates": 53,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 17
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 3
+      "items": 9
     },
     {
       "source": "PC Watch",
@@ -63,14 +63,91 @@
   ],
   "articles": [
     {
-      "title": "ゲーミングPCの購入はGPUの性能に注目？ いや、CPUやメモリーも大事です",
-      "link": "https://ascii.jp/elem/000/004/462/4462995/?rss",
-      "date": "2026-12-27T20:00:00+09:00",
-      "dateLabel": "12/27 20:00",
-      "desc": "ゲーミングPCを購入する際、どうしてもGPUの性能に目が行きがちだが、CPUやメモリー、電源なども含めたトータルでのスペックにも注目しておきたい。",
-      "img": "https://ascii.jp/img/2026/12/22/4568975/s/ee507e353239aa33.png",
+      "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
+      "link": "https://ascii.jp/elem/000/004/464/4464613/?rss",
+      "date": "2026-12-28T09:00:00+09:00",
+      "dateLabel": "12/28 09:00",
+      "desc": "生成AIを単なるチャットツールにとどめず、社内の業務システムと直接つないで実務を任せるための標準規格「MCP（Model Context Protocol）」が急速に広がっている。2024年11月にAnthropicがMCPを公開して以降、ClaudeやChatGPT、Microsoft CopilotといったAIツールから各種SaaSやデータベースへ直接接",
+      "img": "https://ascii.jp/img/2026/12/25/4571316/s/cf2fb9a729e3c752.jpg",
       "src": "ASCII.jp",
-      "cat": "半導体/GPU",
+      "cat": "AIエージェント/業務",
+      "score": 66
+    },
+    {
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "date": "2026-12-28T07:58:56+09:00",
+      "dateLabel": "12/28 07:58",
+      "desc": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 50
+    },
+    {
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 50
+    },
+    {
+      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 50
+    },
+    {
+      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+      "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察して",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 50
+    },
+    {
+      "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充",
+      "link": "https://ascii.jp/elem/000/004/464/4464732/?rss",
+      "date": "2026-12-28T07:40:00+09:00",
+      "dateLabel": "12/28 07:40",
+      "desc": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
+      "link": "https://ascii.jp/elem/000/004/464/4464733/?rss",
+      "date": "2026-12-28T07:20:00+09:00",
+      "dateLabel": "12/28 07:20",
+      "desc": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "イラストそっくりの3DキャラがAIで作れる驚き 2027年は3Dアニメ制作が大きく変わりそうだ",
+      "link": "https://ascii.jp/elem/000/004/464/4464708/?rss",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "Claude Opus 5.6で2Dイラストから3人の3Dアバターを制作し、360度動画を参照して顔や髪を調整。完成したモデルやドラマ、MVを無料アプリで公開し、AIと人間の創作における役割を考える。",
+      "img": "https://ascii.jp/img/2026/12/28/4572014/s/b00e74f1982dca2b.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
       "score": 42
     },
     {
@@ -85,15 +162,37 @@
       "score": 42
     },
     {
-      "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-      "date": "2026-12-24T12:21:42+09:00",
-      "dateLabel": "12/24 12:21",
-      "desc": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "date": "2026-12-28T08:00:00+09:00",
+      "dateLabel": "12/28 08:00",
+      "desc": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 36
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "パソコン工房、白いゲーミングノートPCに32GB・最大2TBモデル追加",
+      "link": "https://ascii.jp/elem/000/004/464/4464712/?rss",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "ユニットコムは12月24日、ミルキーホワイトのゲーミングノートPC「LEVELθ」に32GBメモリ搭載モデル、最大2TBストレージ搭載モデル、スターターキット付きモデルを追加発売した。GeForce RTX 3050 Laptop GPUと15.6型フルHDディスプレイを搭載。価格は16万3700円～25万4800円。",
+      "img": "https://ascii.jp/img/2026/12/28/4572034/s/161f24b22cba81ca.jpg",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "【anau｜あなう】株式会社Esection Partner協賛、Esection Partnerが「予定 × 占術 × AIコンシェルジュ」を融合した新サービス『anau（あなう）』を正式リリース",
+      "link": "https://ascii.jp/elem/000/004/464/4464735/?rss",
+      "date": "2026-12-28T05:48:01+09:00",
+      "dateLabel": "12/28 05:48",
+      "desc": "【anau｜あなう】株式会社Esection Partner協賛、Esection Partnerが「予定 × 占術 × AIコンシェルジュ」を融合した新サービス『anau（あなう）』を正式リリース",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
@@ -140,147 +239,48 @@
       "score": 34
     },
     {
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "date": "2026-12-25T10:38:45+09:00",
-      "dateLabel": "12/25 10:38",
-      "desc": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "date": "2026-12-25T10:04:20+09:00",
-      "dateLabel": "12/25 10:04",
-      "desc": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-      "date": "2026-12-25T09:10:01+09:00",
-      "dateLabel": "12/25 09:10",
-      "desc": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 34
-    },
-    {
-      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
-      "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
-      "date": "2026-12-27T22:10:00+09:00",
-      "dateLabel": "12/27 22:10",
-      "desc": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "カードキーすら不要でサクサク動く！ 3列6人乗りSUV「モデルY L」で試したテスラアプリの快適さと“日本ならではの制限”",
-      "link": "https://ascii.jp/elem/000/004/462/4462971/?rss",
-      "date": "2026-12-27T15:00:00+09:00",
-      "dateLabel": "12/27 15:00",
-      "desc": "テスラのコネクテッド機能を、3列6人乗りSUV「モデルY L」で試したレポートです。デジタルキーやApple Watch連携、車載カメラのリアルタイム確認、AI相談や点検決済まで5つの機能を紹介します。反応の良さや日本車との違い、約6mに制限されるサモン機能の現状も解説します。",
-      "img": "https://ascii.jp/img/2026/12/22/4568839/s/05716405d5394bff.jpg",
+      "title": "10のグラフで振り返るAIの2026年／今年「やらかした」テクノロジー6選",
+      "link": "https://ascii.jp/elem/000/004/464/4464710/?rss",
+      "date": "2026-12-28T09:00:00+09:00",
+      "dateLabel": "12/28 09:00",
+      "desc": "世界最先端のテクノロジー情報をお届けするグローバルメディア「MITテクノロジーレビュー」から、ビジネスに役立つ注目のテック企業の最新動向、イノベーションにつながる最新の研究内容をピックアップして紹介します。",
+      "img": "https://ascii.jp/img/2026/12/28/4572033/s/09543be476512417.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
-      "link": "https://gigazine.net/news/20261227-sculta/",
-      "date": "2026-12-27T15:00:00+09:00",
-      "dateLabel": "12/27 15:00",
-      "desc": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳格",
+      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+      "link": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
+      "date": "2026-12-28T09:00:00+09:00",
+      "dateLabel": "12/28 09:00",
+      "desc": "ホテルやカフェの公衆Wi-FiにノートPCをつないで仕事をするときには通信の安全性が気になりますが、そんな時に役立つのが通信を暗号化できるVPNです。以前iPhoneとAndroidで使ってみた「AdGuard VPN」はWindowsやMacでも使用できるということで、今回はWindows版とMac版の使い方と広告をブロックするための設定をまとめました。 ",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "半導体/GPU",
+      "cat": "規制/安全",
       "score": 26
     },
     {
-      "title": "【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍",
-      "link": "https://ascii.jp/elem/000/004/464/4464696/?rss",
-      "date": "2026-12-27T11:00:00+09:00",
-      "dateLabel": "12/27 11:00",
-      "desc": "【国の補助金3つの採択15,934件を調査】事業計画名にAIの語があるのは1,213件（7.6%）。AIの使い道は事務・管理が最多で、東京都は24.5%と東京都以外の4.9倍",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "date": "2026-12-28T08:00:00+09:00",
+      "dateLabel": "12/28 08:00",
+      "desc": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+      "img": "",
+      "src": "ITmedia AI+",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-      "date": "2026-12-27T08:00:00+09:00",
-      "dateLabel": "12/27 08:00",
-      "desc": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "date": "2026-12-28T08:00:00+09:00",
+      "dateLabel": "12/28 08:00",
+      "desc": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
+      "cat": "AI全般",
       "score": 26
-    },
-    {
-      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-      "date": "2026-12-27T08:00:00+09:00",
-      "dateLabel": "12/27 08:00",
-      "desc": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
-      "date": "2026-12-27T08:00:00+09:00",
-      "dateLabel": "12/27 08:00",
-      "desc": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-      "date": "2026-12-25T08:30:00+09:00",
-      "dateLabel": "12/25 08:30",
-      "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "半導体/GPU",
-      "score": 26
-    },
-    {
-      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-      "date": "2026-12-25T07:00:00+09:00",
-      "dateLabel": "12/25 07:00",
-      "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
-      "link": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
-      "date": "2026-12-14T01:53:39+09:00",
-      "dateLabel": "12/14 01:53",
-      "desc": "マルチエージェントとは、役割の異なる複数のAIエージェントが連携し、1つの目標に向けて作業を分担する仕組みです。最近はClaude CodeやCopilot Studioなど、身近な業務ツールにも搭載が進んでいます。 提... The post マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説 first appeared on AI専",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 24
     }
   ]
 }
