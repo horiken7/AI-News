@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T19:14:17.142613+09:00",
-  "generatedLabel": "2026/12/29 19:14",
+  "generatedAt": "2026-12-30T03:25:37.340409+09:00",
+  "generatedLabel": "2026/12/30 03:25",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 58,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 9
+      "items": 6
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "CNET Japan",
@@ -74,15 +74,15 @@
       "score": 50
     },
     {
-      "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-      "link": "https://gigazine.net/news/20261228-amazon-instinct/",
-      "date": "2026-12-28T21:15:00+09:00",
-      "dateLabel": "12/28 21:15",
-      "desc": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
+      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+      "link": "https://gigazine.net/news/20261229-openbot/",
+      "date": "2026-12-29T23:00:00+09:00",
+      "dateLabel": "12/29 23:00",
+      "desc": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenB",
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 50
+      "score": 42
     },
     {
       "title": "AIにどこまで権限を与えていいのか Mistral AIで情報流出の可能性",
@@ -96,14 +96,14 @@
       "score": 42
     },
     {
-      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-      "link": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-      "date": "2026-12-28T21:00:00+09:00",
-      "dateLabel": "12/28 21:00",
-      "desc": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
+      "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+      "link": "https://gigazine.net/news/20261228-amazon-instinct/",
+      "date": "2026-12-28T21:15:00+09:00",
+      "dateLabel": "12/28 21:15",
+      "desc": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
+      "cat": "AIエージェント/業務",
       "score": 42
     },
     {
@@ -206,6 +206,17 @@
       "score": 34
     },
     {
+      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+      "link": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+      "date": "2026-12-28T21:00:00+09:00",
+      "dateLabel": "12/28 21:00",
+      "desc": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 34
+    },
+    {
       "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
       "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
       "date": "2026-12-28T11:00:00+09:00",
@@ -215,6 +226,39 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
+    },
+    {
+      "title": "Human in the Loopとは？AIエージェントの承認の決め方と手順を解説",
+      "link": "https://ainow.ai/2026/12/29/278776/?utm_source=rss&utm_medium=rss&utm_campaign=human-in-the-loop%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e6%2589%25bf%25e8%25aa%258d%25e3%2581%25ae%25e6%25b1%25ba%25e3%2582%2581%25e6%2596%25b9%25e3%2581%25a8%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2592",
+      "date": "2026-12-29T23:41:37+09:00",
+      "dateLabel": "12/29 23:41",
+      "desc": "AIエージェントに仕事を任せたいものの、誤ったメールの送信やデータの削除が心配で、踏み切れない会社は少なくありません。本記事では、AIの操作に人の承認を挟む基準と手順を2026年12月時点の情報で解説します。 Human... The post Human in the Loopとは？AIエージェントの承認の決め方と手順を解説 first appeared ",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
+      "link": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
+      "date": "2026-12-29T23:24:34+09:00",
+      "dateLabel": "12/29 23:24",
+      "desc": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門",
+      "img": "",
+      "src": "AINOW",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+      "link": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+      "date": "2026-12-29T22:00:00+09:00",
+      "dateLabel": "12/29 22:00",
+      "desc": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
     },
     {
       "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
@@ -236,50 +280,6 @@
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "生成AI/マルチモーダル",
-      "score": 26
-    },
-    {
-      "title": "あなたの会社に、月給0円の用心棒！迷惑広告を10種類の武器で撃退する猫のAI社員「広告打男（こうこくうちお）」が誕生！先着100社限定で無料配属",
-      "link": "https://ascii.jp/elem/000/004/465/4465117/?rss",
-      "date": "2026-12-29T15:00:41+09:00",
-      "dateLabel": "12/29 15:00",
-      "desc": "あなたの会社に、月給0円の用心棒！迷惑広告を10種類の武器で撃退する猫のAI社員「広告打男（こうこくうちお）」が誕生！先着100社限定で無料配属",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "「AI分身の作り方」講演に161名がお申込み。Uravation代表・佐藤傑がSBイノベンチャー「イノベンチャーラボ」で、新刊『AI分身仕事術』をもとに90分のオンライン講演",
-      "link": "https://ascii.jp/elem/000/004/465/4465107/?rss",
-      "date": "2026-12-29T14:00:00+09:00",
-      "dateLabel": "12/29 14:00",
-      "desc": "「AI分身の作り方」講演に161名がお申込み。Uravation代表・佐藤傑がSBイノベンチャー「イノベンチャーラボ」で、新刊『AI分身仕事術』をもとに90分のオンライン講演",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "AssistBnBがAirbnb Partners ホストEXPO 2026に出展 約80%を自動返信するメッセージ対応AIを実演",
-      "link": "https://ascii.jp/elem/000/004/465/4465111/?rss",
-      "date": "2026-12-29T12:38:25+09:00",
-      "dateLabel": "12/29 12:38",
-      "desc": "AssistBnBがAirbnb Partners ホストEXPO 2026に出展 約80%を自動返信するメッセージ対応AIを実演",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "【RebotAi楽天市場店新登場】子ども向け10インチタブレット「RebotAi K101」が新店オープン記念で7,000円OFF！クーポン利用で11,999円に、手触り感シリコンケース付属",
-      "link": "https://ascii.jp/elem/000/004/465/4465125/?rss",
-      "date": "2026-12-29T12:36:06+09:00",
-      "dateLabel": "12/29 12:36",
-      "desc": "【RebotAi楽天市場店新登場】子ども向け10インチタブレット「RebotAi K101」が新店オープン記念で7,000円OFF！クーポン利用で11,999円に、手触り感シリコンケース付属",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 26
     }
   ]
