@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T04:52:33.469260+09:00",
-  "generatedLabel": "2026/12/29 04:52",
+  "generatedAt": "2026-12-29T11:41:59.761696+09:00",
+  "generatedLabel": "2026/12/29 11:41",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 61,
+  "candidates": 62,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 6
+      "items": 10
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 23
+      "items": 20
     },
     {
       "source": "CNET Japan",
@@ -85,48 +85,15 @@
       "score": 50
     },
     {
-      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "date": "2026-12-28T07:58:56+09:00",
-      "dateLabel": "12/28 07:58",
-      "desc": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "規制/安全",
-      "score": 50
-    },
-    {
-      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
-      "date": "2026-12-28T07:00:00+09:00",
-      "dateLabel": "12/28 07:00",
-      "desc": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 50
-    },
-    {
-      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-      "date": "2026-12-28T07:00:00+09:00",
-      "dateLabel": "12/28 07:00",
-      "desc": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
-      "img": "",
-      "src": "ITmedia AI+",
+      "title": "「ChatGPTのお店」ができる？ OpenAIがハードウェア販売に向けて人材募集",
+      "link": "https://ascii.jp/elem/000/004/465/4465005/?rss",
+      "date": "2026-12-29T07:00:00+09:00",
+      "dateLabel": "12/29 07:00",
+      "desc": "OpenAIが米国や日本、韓国で消費者向けハードウェアの販売に向けた人材を募集している。Googleの旗艦店やMetaの体験イベントを例に、AI企業が実店舗を通じてユーザーとの接点を持つ意味を考える。",
+      "img": "https://ascii.jp/img/2026/12/28/4572545/s/338a81281619c9f8.png",
+      "src": "ASCII.jp",
       "cat": "LLM/モデル",
-      "score": 50
-    },
-    {
-      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
-      "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
-      "date": "2026-12-28T07:00:00+09:00",
-      "dateLabel": "12/28 07:00",
-      "desc": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察して",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
+      "score": 42
     },
     {
       "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
@@ -140,36 +107,91 @@
       "score": 42
     },
     {
-      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-      "date": "2026-12-28T11:00:00+09:00",
-      "dateLabel": "12/28 11:00",
-      "desc": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "date": "2026-12-28T07:58:56+09:00",
+      "dateLabel": "12/28 07:58",
+      "desc": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "date": "2026-12-28T07:00:00+09:00",
+      "dateLabel": "12/28 07:00",
+      "desc": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 42
     },
     {
-      "title": "36万円台の14型ThinkPadが19万円台に！ 年末年始限定44％オフ",
-      "link": "https://ascii.jp/elem/000/004/464/4464896/?rss",
-      "date": "2026-12-28T20:00:00+09:00",
-      "dateLabel": "12/28 20:00",
-      "desc": "Copilot+ PC対応の14型ノートPC「ThinkPad T14s Gen 6 ILL」が年末年始初売りで44％オフ。Core Ultra 5やWi-Fi 7、Thunderbolt 4などを備え、19万9870円で販売中です。",
-      "img": "https://ascii.jp/img/2026/12/28/4572333/s/3d149d1ae6123aba.jpg",
+      "title": "20万円切りで、最新スペックのノートPC これは正真正銘の「これで十分」だ",
+      "link": "https://ascii.jp/elem/000/004/465/4465042/?rss",
+      "date": "2026-12-29T10:30:00+09:00",
+      "dateLabel": "12/29 10:30",
+      "desc": "ノートPCが値上がり中の現在、有機ELディスプレー搭載で1kg以下、しかもCopilot＋ PCという超お買い得モバイルノートPCが登場。それが、日本エイサーの「Acer Swift Air 14 SFA14-61M-A56Y」です！",
+      "img": "https://ascii.jp/img/2026/11/21/4555031/s/010bba62a4f68936.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
       "score": 34
     },
     {
-      "title": "DJIがAIとLiDAR内蔵アーム搭載の最上位スマートロボット掃除機「ROMO P2」を発表",
-      "link": "https://ascii.jp/elem/000/004/464/4464067/?rss",
-      "date": "2026-12-28T20:00:00+09:00",
-      "dateLabel": "12/28 20:00",
-      "desc": "ROMO P2はドローン開発で培った高度な認識技術を搭載しミリメートル単位の障害物検知とAIによる最適な掃除モード切り替えを実現しています",
-      "img": "https://ascii.jp/img/2026/12/25/4570595/s/0ce7714281486b81.jpg",
+      "title": "【2027年1月開催】プログラミング知識ゼロから自社専用のAIエージェントを構築！「AI時代のエージェント構築ワークショップ」を全国向けに開催",
+      "link": "https://ascii.jp/elem/000/004/465/4465054/?rss",
+      "date": "2026-12-29T09:00:00+09:00",
+      "dateLabel": "12/29 09:00",
+      "desc": "【2027年1月開催】プログラミング知識ゼロから自社専用のAIエージェントを構築！「AI時代のエージェント構築ワークショップ」を全国向けに開催",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "AI実装",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "【1kg以下ノートPCでイチオシ】やっぱりVAIO！ 見た目も性能もバッチリな1台を詳しくチェック",
+      "link": "https://ascii.jp/elem/000/004/465/4465039/?rss",
+      "date": "2026-12-29T09:00:00+09:00",
+      "dateLabel": "12/29 09:00",
+      "desc": "VAIOのモバイルノートPC「VAIO S13」が、ついに1kgを切る軽量ボディへと進化を遂げました。13.3型の見やすい16:10ディスプレイを搭載しながら、最軽量構成では約900g台を実現しています。",
+      "img": "https://ascii.jp/img/2026/11/27/4557727/s/0546158a374a1f1a.png",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "「スマホ農場」って何か説明できる？ 2026年の流行語候補に選ばれた意外なIT用語",
+      "link": "https://ascii.jp/elem/000/004/464/4464711/?rss",
+      "date": "2026-12-29T07:00:00+09:00",
+      "dateLabel": "12/29 07:00",
+      "desc": "2026年の新語・流行語大賞は“りくりゅう”でしたが、候補語としてAI暴走やデータセンターなどと一緒に「スマホ農場」なる単語がノミネートされていたことをご存知でしょうか？",
+      "img": "https://ascii.jp/img/2026/12/28/4572032/s/bcbaea83bb3338be.png",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 34
+    },
+    {
+      "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+      "link": "https://ascii.jp/elem/000/004/465/4465062/?rss",
+      "date": "2026-12-29T00:59:41+09:00",
+      "dateLabel": "12/29 00:59",
+      "desc": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
       "score": 34
     },
     {
@@ -217,69 +239,47 @@
       "score": 34
     },
     {
-      "title": "日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み",
-      "link": "https://gigazine.net/news/20261228-llm-jp-live-v1/",
-      "date": "2026-12-28T11:19:00+09:00",
-      "dateLabel": "12/28 11:19",
-      "desc": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)が同時双方向音声対話モデル「LLM-jp-Live-v1」を2026年12月25日に公開しました。ユーザーの音声を80ミリ秒ごとに聞き取りつつ、応答テキストと音声を80ミリ秒ごとに生成することが可能。ユーザーの発話の区切りを待つことなく相づちや話し直しなどに対応することもできます。 続きを読む..",
+      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+      "date": "2026-12-28T11:00:00+09:00",
+      "dateLabel": "12/28 11:00",
+      "desc": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
       "img": "",
-      "src": "GIGAZINE",
+      "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 34
     },
     {
-      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-      "date": "2026-12-28T08:00:00+09:00",
-      "dateLabel": "12/28 08:00",
-      "desc": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "title": "【不動産会社向け】秘書を雇わずに、毎日の段取りはAIに。朝のToDo整理から会議後の資料づくり、お礼メールの下書きまで進める「社内AI秘書」をシクミが自社で試行",
+      "link": "https://ascii.jp/elem/000/004/465/4465056/?rss",
+      "date": "2026-12-29T09:00:00+09:00",
+      "dateLabel": "12/29 09:00",
+      "desc": "【不動産会社向け】秘書を雇わずに、毎日の段取りはAIに。朝のToDo整理から会議後の資料づくり、お礼メールの下書きまで進める「社内AI秘書」をシクミが自社で試行",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "いらないものが多すぎる 2027年は「断捨離力」が問われる",
+      "link": "https://ascii.jp/elem/000/004/464/4464617/?rss",
+      "date": "2026-12-29T09:00:00+09:00",
+      "dateLabel": "12/29 09:00",
+      "desc": "AIの攻撃はもはや防ぎきれない。今こそシステムの断捨離力が必要だ。",
+      "img": "https://ascii.jp/img/2026/12/28/4572671/s/9b27448baf99f838.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "date": "2026-12-29T08:00:00+09:00",
+      "dateLabel": "12/29 08:00",
+      "desc": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIエージェントの評価方法を5ステップで解説！見るべき指標と合格基準の決め方",
-      "link": "https://ainow.ai/2026/12/29/278752/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e8%25a9%2595%25e4%25be%25a1%25e6%2596%25b9%25e6%25b3%2595%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e8%25a6%258b",
-      "date": "2026-12-29T03:30:30+09:00",
-      "dateLabel": "12/29 03:30",
-      "desc": "AIエージェントを試すと、うまく動く日と失敗する日があり、本番で使えるか迷うものです。本記事では、AIエージェントの評価方法と合格基準の決め方を、2026年12月時点の情報で解説します。 AIエージェントの評価では、最後... The post AIエージェントの評価方法を5ステップで解説！見るべき指標と合格基準の決め方 first appeared on ",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
-      "link": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
-      "date": "2026-12-28T23:00:00+09:00",
-      "dateLabel": "12/28 23:00",
-      "desc": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキル",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "8.8型に9000mAhバッテリー！ Snapdragon 8 Elite Gen 5搭載のレノボ製タブレット「Legion Tab」が11万円切り",
-      "link": "https://ascii.jp/elem/000/004/464/4464746/?rss",
-      "date": "2026-12-28T22:30:00+09:00",
-      "dateLabel": "12/28 22:30",
-      "desc": "レノボの8.8型タブレット「Legion Tab」がAmazonのタイムセール対象。参考価格159,500円から32％オフの108,800円で販売中。Snapdragon 8 Elite Gen 5と12GBメモリーを搭載し、3040×1904ドットの高解像度液晶を採用。重量約360gながら9000mAhのバッテリーを備え、約23時間の駆動が可能だ。",
-      "img": "https://ascii.jp/img/2026/12/28/4572111/s/a98505967ca74fff.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "14型VAIOが最大3万5000円オフ！ 年末年始キャンペーンでハイスペック構成もお得に",
-      "link": "https://ascii.jp/elem/000/004/464/4464927/?rss",
-      "date": "2026-12-28T20:00:00+09:00",
-      "dateLabel": "12/28 20:00",
-      "desc": "VAIOの14型モバイルノートPC「VAIO SX14」が年末年始キャンペーンで本体2万円オフ。Core 7や32GBメモリーの追加値引きもあり、最大3万5000円オフで購入できます。",
-      "img": "https://ascii.jp/img/2026/12/28/4572398/s/d6bead3a750e4abf.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
+      "cat": "半導体/GPU",
       "score": 26
     }
   ]
