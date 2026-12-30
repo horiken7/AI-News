@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T14:35:22.875777+09:00",
-  "generatedLabel": "2026/12/30 14:35",
+  "generatedAt": "2026-12-30T22:23:16.349174+09:00",
+  "generatedLabel": "2026/12/30 22:23",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 60,
+  "candidates": 55,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 6
+      "items": 3
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 19
+      "items": 17
     },
     {
       "source": "CNET Japan",
@@ -62,17 +62,6 @@
     }
   ],
   "articles": [
-    {
-      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-      "link": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
-      "date": "2026-12-29T19:00:00+09:00",
-      "dateLabel": "12/29 19:00",
-      "desc": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 50
-    },
     {
       "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
       "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
@@ -118,6 +107,17 @@
       "score": 42
     },
     {
+      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+      "link": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
+      "date": "2026-12-29T19:00:00+09:00",
+      "dateLabel": "12/29 19:00",
+      "desc": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 42
+    },
+    {
       "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
       "link": "https://gigazine.net/news/20261228-amazon-instinct/",
       "date": "2026-12-28T21:15:00+09:00",
@@ -127,28 +127,6 @@
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 42
-    },
-    {
-      "title": "社内資料のAI検索、気になる一文を選んで追加質問。「CodeSense」が新機能を提供予定",
-      "link": "https://ascii.jp/elem/000/004/465/4465162/?rss",
-      "date": "2026-12-30T10:00:00+09:00",
-      "dateLabel": "12/30 10:00",
-      "desc": "社内資料のAI検索、気になる一文を選んで追加質問。「CodeSense」が新機能を提供予定",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた",
-      "link": "https://ascii.jp/elem/000/004/465/4465130/?rss",
-      "date": "2026-12-30T09:30:00+09:00",
-      "dateLabel": "12/30 09:30",
-      "desc": "Androidユーザー必見の「Google Pixel Watch 5」レビューです。FeliCa対応で手首決済が可能になり、手首を上げて話すだけでAI（Gemini）が起動するなど使い勝手が大幅進化。AI補正でGPS精度が2倍に向上した点も魅力ですが、2日は持たないバッテリーやiPhone非対応には注意が必要です。",
-      "img": "https://ascii.jp/img/2026/09/12/4525032/s/3f81a553a3ba5001.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 34
     },
     {
       "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
@@ -162,17 +140,6 @@
       "score": 34
     },
     {
-      "title": "フィジカルAI、企業はどう備える AI白書が1月12日に会員セミナー [PR]",
-      "link": "https://ascii.jp/elem/000/004/465/4465135/?rss",
-      "date": "2026-12-30T07:30:26+09:00",
-      "dateLabel": "12/30 07:30",
-      "desc": "ロボットなど現実の世界で動く「フィジカルAI」に、投資と期待が集まっている。『AI白書』は1月12日、日本ロボット学会のオープンフォーラムで共同オーガナイザーを務めたABEJAの藤本敬介氏を講師に、会員限定セミナーをオンラインで開く。いまから会員に登録すれば参加できる。",
-      "img": "https://ascii.jp/img/2019/11/06/1510916/s/ed8de61ce6796246.png",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 34
-    },
-    {
       "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
       "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
       "date": "2026-12-30T07:29:31+09:00",
@@ -181,17 +148,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-      "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
-      "date": "2026-12-29T14:48:00+09:00",
-      "dateLabel": "12/29 14:48",
-      "desc": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -217,11 +173,44 @@
       "score": 34
     },
     {
-      "title": "Wondershare、「TOKYO DIGICONX 2027」に出展！Filmora 16をはじめ、AI動画制作を支える3製品を紹介",
-      "link": "https://ascii.jp/elem/000/004/465/4465166/?rss",
-      "date": "2026-12-30T10:00:00+09:00",
-      "dateLabel": "12/30 10:00",
-      "desc": "Wondershare、「TOKYO DIGICONX 2027」に出展！Filmora 16をはじめ、AI動画制作を支える3製品を紹介",
+      "title": "Switch 2を装着しながらプレイできる多機能収納ケースが超便利！ AirTagにも対応で2899円",
+      "link": "https://ascii.jp/elem/000/004/465/4465139/?rss",
+      "date": "2026-12-30T17:15:00+09:00",
+      "dateLabel": "12/30 17:15",
+      "desc": "Amazon.co.jpにて、ASTARの「Nintendo Switch 2 多機能収納ケース」が販売中だ。価格は2899円。携帯モード・テーブルモードを利用できる設計やケーブルや関連アクセサリーなどを収納できる大容量ポケットなどが特徴。",
+      "img": "https://ascii.jp/img/2026/12/30/4572806/s/9de48da738ab6c68.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 26
+    },
+    {
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "date": "2026-12-30T16:35:00+09:00",
+      "dateLabel": "12/30 16:35",
+      "desc": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "「秋葉原ロボットほこ天2027」を4月10日に秋葉原UDXで開催 出展者と協賛企業を2月末まで募集",
+      "link": "https://ascii.jp/elem/000/004/465/4465180/?rss",
+      "date": "2026-12-30T14:00:00+09:00",
+      "dateLabel": "12/30 14:00",
+      "desc": "「秋葉原ロボットほこ天2027」を4月10日に秋葉原UDXで開催 出展者と協賛企業を2月末まで募集",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 26
+    },
+    {
+      "title": "AI検索対策に必要なデータをまとめて計測する「イチマンAEO計測ツール」の提供を開始",
+      "link": "https://ascii.jp/elem/000/004/465/4465173/?rss",
+      "date": "2026-12-30T12:00:00+09:00",
+      "dateLabel": "12/30 12:00",
+      "desc": "AI検索対策に必要なデータをまとめて計測する「イチマンAEO計測ツール」の提供を開始",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
@@ -250,28 +239,6 @@
       "score": 26
     },
     {
-      "title": "【2027年1月開催】AI導入をPoCで終わらせない。「AI時代のFDE人材活用ワークショップ」をオンラインで開催",
-      "link": "https://ascii.jp/elem/000/004/465/4465148/?rss",
-      "date": "2026-12-30T09:00:00+09:00",
-      "dateLabel": "12/30 09:00",
-      "desc": "【2027年1月開催】AI導入をPoCで終わらせない。「AI時代のFDE人材活用ワークショップ」をオンラインで開催",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
-      "link": "https://ascii.jp/elem/000/004/465/4465147/?rss",
-      "date": "2026-12-30T09:00:00+09:00",
-      "dateLabel": "12/30 09:00",
-      "desc": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
       "title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
       "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
       "date": "2026-12-30T07:00:00+09:00",
@@ -279,6 +246,39 @@
       "desc": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
       "img": "",
       "src": "ITmedia AI+",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "Human in the Loopとは？AIエージェントの承認の決め方と手順を解説",
+      "link": "https://ainow.ai/2026/12/29/278776/?utm_source=rss&utm_medium=rss&utm_campaign=human-in-the-loop%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e6%2589%25bf%25e8%25aa%258d%25e3%2581%25ae%25e6%25b1%25ba%25e3%2582%2581%25e6%2596%25b9%25e3%2581%25a8%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2592",
+      "date": "2026-12-29T23:41:37+09:00",
+      "dateLabel": "12/29 23:41",
+      "desc": "AIエージェントに仕事を任せたいものの、誤ったメールの送信やデータの削除が心配で、踏み切れない会社は少なくありません。本記事では、AIの操作に人の承認を挟む基準と手順を2026年12月時点の情報で解説します。 Human... The post Human in the Loopとは？AIエージェントの承認の決め方と手順を解説 first appeared ",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
+      "link": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
+      "date": "2026-12-29T23:24:34+09:00",
+      "dateLabel": "12/29 23:24",
+      "desc": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、ローカルLLMの意味と、自社に合うかを判断する方法を2026年12月時点の情報で解説します。 ローカルLLMとは、自社... The post ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！ first appeared on AI専門",
+      "img": "",
+      "src": "AINOW",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
+      "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
+      "date": "2026-12-29T14:48:00+09:00",
+      "dateLabel": "12/29 14:48",
+      "desc": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 26
     }
