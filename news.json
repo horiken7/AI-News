@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T09:00:36.014886+09:00",
-  "generatedLabel": "2026/12/30 09:00",
+  "generatedAt": "2026-12-30T14:35:22.875777+09:00",
+  "generatedLabel": "2026/12/30 14:35",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 59,
+  "candidates": 60,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -13,12 +13,12 @@
     {
       "source": "ITmedia AI+",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 20
+      "items": 19
     },
     {
       "source": "CNET Japan",
@@ -118,17 +118,6 @@
       "score": 42
     },
     {
-      "title": "AIにどこまで権限を与えていいのか Mistral AIで情報流出の可能性",
-      "link": "https://ascii.jp/elem/000/004/465/4465014/?rss",
-      "date": "2026-12-29T17:00:00+09:00",
-      "dateLabel": "12/29 17:00",
-      "desc": "Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受けた。ソースコードや会話履歴が流出した可能性がある。AIに権限を与えるリスクと、開発企業の情報公開のあり方を考える。",
-      "img": "https://ascii.jp/img/2026/12/28/4572548/s/8906be0d57d585ba.jpg",
-      "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
-      "score": 42
-    },
-    {
       "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
       "link": "https://gigazine.net/news/20261228-amazon-instinct/",
       "date": "2026-12-28T21:15:00+09:00",
@@ -140,15 +129,26 @@
       "score": 42
     },
     {
-      "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
-      "link": "https://gigazine.net/news/20261228-arc-agi-3/",
-      "date": "2026-12-28T13:40:00+09:00",
-      "dateLabel": "12/28 13:40",
-      "desc": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 42
+      "title": "社内資料のAI検索、気になる一文を選んで追加質問。「CodeSense」が新機能を提供予定",
+      "link": "https://ascii.jp/elem/000/004/465/4465162/?rss",
+      "date": "2026-12-30T10:00:00+09:00",
+      "dateLabel": "12/30 10:00",
+      "desc": "社内資料のAI検索、気になる一文を選んで追加質問。「CodeSense」が新機能を提供予定",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた",
+      "link": "https://ascii.jp/elem/000/004/465/4465130/?rss",
+      "date": "2026-12-30T09:30:00+09:00",
+      "dateLabel": "12/30 09:30",
+      "desc": "Androidユーザー必見の「Google Pixel Watch 5」レビューです。FeliCa対応で手首決済が可能になり、手首を上げて話すだけでAI（Gemini）が起動するなど使い勝手が大幅進化。AI補正でGPS精度が2倍に向上した点も魅力ですが、2日は持たないバッテリーやiPhone非対応には注意が必要です。",
+      "img": "https://ascii.jp/img/2026/09/12/4525032/s/3f81a553a3ba5001.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 34
     },
     {
       "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
@@ -184,28 +184,6 @@
       "score": 34
     },
     {
-      "title": "AIの安全は誰が守るのか？ 中国のAI法案から見えてくる日本の課題",
-      "link": "https://ascii.jp/elem/000/004/465/4465007/?rss",
-      "date": "2026-12-29T17:00:00+09:00",
-      "dateLabel": "12/29 17:00",
-      "desc": "中国で初の包括的なAI法の草案が審議入りした。安全確保の義務を怠った場合の法的責任を明確にする内容だ。AIが社会インフラとなったいま、日本でも、国が主導して安全性を高める仕組みが必要ではないだろうか。",
-      "img": "https://ascii.jp/img/2026/12/28/4572547/s/ba0279541254dff4.jpg",
-      "src": "ASCII.jp",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "帰省したら親のパソコンをチェック！ Windows 10をまだ使っていたら要注意",
-      "link": "https://ascii.jp/elem/000/004/465/4465003/?rss",
-      "date": "2026-12-29T17:00:00+09:00",
-      "dateLabel": "12/29 17:00",
-      "desc": "年末年始に自分や家族のパソコンの安全性を確認しよう。Windows 10の延長サポートへの登録方法やWindows 11の更新手順、偽の警告画面を使ったサポート詐欺への対策、買い替えの目安を紹介する。",
-      "img": "https://ascii.jp/img/2026/12/28/4572543/s/2fce6d5cacaeba09.png",
-      "src": "ASCII.jp",
-      "cat": "規制/安全",
-      "score": 34
-    },
-    {
       "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
       "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
       "date": "2026-12-29T14:48:00+09:00",
@@ -214,28 +192,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-      "date": "2026-12-29T12:00:00+09:00",
-      "dateLabel": "12/29 12:00",
-      "desc": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
-    },
-    {
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "date": "2026-12-29T11:54:02+09:00",
-      "dateLabel": "12/29 11:54",
-      "desc": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
       "score": 34
     },
     {
@@ -261,6 +217,61 @@
       "score": 34
     },
     {
+      "title": "Wondershare、「TOKYO DIGICONX 2027」に出展！Filmora 16をはじめ、AI動画制作を支える3製品を紹介",
+      "link": "https://ascii.jp/elem/000/004/465/4465166/?rss",
+      "date": "2026-12-30T10:00:00+09:00",
+      "dateLabel": "12/30 10:00",
+      "desc": "Wondershare、「TOKYO DIGICONX 2027」に出展！Filmora 16をはじめ、AI動画制作を支える3製品を紹介",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+      "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+      "date": "2026-12-30T10:00:00+09:00",
+      "dateLabel": "12/30 10:00",
+      "desc": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "規制/安全",
+      "score": 26
+    },
+    {
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "date": "2026-12-30T09:00:20+09:00",
+      "dateLabel": "12/30 09:00",
+      "desc": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
+      "title": "【2027年1月開催】AI導入をPoCで終わらせない。「AI時代のFDE人材活用ワークショップ」をオンラインで開催",
+      "link": "https://ascii.jp/elem/000/004/465/4465148/?rss",
+      "date": "2026-12-30T09:00:00+09:00",
+      "dateLabel": "12/30 09:00",
+      "desc": "【2027年1月開催】AI導入をPoCで終わらせない。「AI時代のFDE人材活用ワークショップ」をオンラインで開催",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
+      "link": "https://ascii.jp/elem/000/004/465/4465147/?rss",
+      "date": "2026-12-30T09:00:00+09:00",
+      "dateLabel": "12/30 09:00",
+      "desc": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
       "title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
       "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
       "date": "2026-12-30T07:00:00+09:00",
@@ -268,17 +279,6 @@
       "desc": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
       "img": "",
       "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "Human in the Loopとは？AIエージェントの承認の決め方と手順を解説",
-      "link": "https://ainow.ai/2026/12/29/278776/?utm_source=rss&utm_medium=rss&utm_campaign=human-in-the-loop%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e6%2589%25bf%25e8%25aa%258d%25e3%2581%25ae%25e6%25b1%25ba%25e3%2582%2581%25e6%2596%25b9%25e3%2581%25a8%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2592",
-      "date": "2026-12-29T23:41:37+09:00",
-      "dateLabel": "12/29 23:41",
-      "desc": "AIエージェントに仕事を任せたいものの、誤ったメールの送信やデータの削除が心配で、踏み切れない会社は少なくありません。本記事では、AIの操作に人の承認を挟む基準と手順を2026年12月時点の情報で解説します。 Human... The post Human in the Loopとは？AIエージェントの承認の決め方と手順を解説 first appeared ",
-      "img": "",
-      "src": "AINOW",
       "cat": "AIエージェント/業務",
       "score": 26
     }
