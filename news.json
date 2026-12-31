@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T01:53:25.273575+09:00",
-  "generatedLabel": "2027/01/01 01:53",
+  "generatedAt": "2027-01-01T07:25:52.456253+09:00",
+  "generatedLabel": "2027/01/01 07:25",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 59,
+  "candidates": 57,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 11
+      "items": 10
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 13
+      "items": 12
     },
     {
       "source": "CNET Japan",
@@ -126,17 +126,6 @@
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "株式会社Gen AI Beans、事務の仕事ひとつからAI社員に任せる「AI置き換え戦略室」を正式提供開始 ―― お客さまへの送信や登録の前に、必ず人が確認",
-      "link": "https://ascii.jp/elem/000/004/465/4465250/?rss",
-      "date": "2026-12-31T12:46:43+09:00",
-      "dateLabel": "12/31 12:46",
-      "desc": "株式会社Gen AI Beans、事務の仕事ひとつからAI社員に任せる「AI置き換え戦略室」を正式提供開始 ―― お客さまへの送信や登録の前に、必ず人が確認",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -280,6 +269,17 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "date": "2026-12-30T07:29:31+09:00",
+      "dateLabel": "12/30 07:29",
+      "desc": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
       "score": 26
     }
   ]
