@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T08:21:52.240211+09:00",
-  "generatedLabel": "2026/12/31 08:21",
+  "generatedAt": "2026-12-31T10:26:03.454537+09:00",
+  "generatedLabel": "2026/12/31 10:26",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 54,
+  "candidates": 52,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 17
+      "items": 16
     },
     {
       "source": "CNET Japan",
@@ -151,6 +151,17 @@
       "score": 34
     },
     {
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "date": "2026-12-31T08:00:00+09:00",
+      "dateLabel": "12/31 08:00",
+      "desc": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 26
+    },
+    {
       "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
       "link": "https://gigazine.net/news/20261230-open-notebook/",
       "date": "2026-12-30T23:00:00+09:00",
@@ -180,39 +191,6 @@
       "desc": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "「秋葉原ロボットほこ天2027」を4月10日に秋葉原UDXで開催 出展者と協賛企業を2月末まで募集",
-      "link": "https://ascii.jp/elem/000/004/465/4465180/?rss",
-      "date": "2026-12-30T14:00:00+09:00",
-      "dateLabel": "12/30 14:00",
-      "desc": "「秋葉原ロボットほこ天2027」を4月10日に秋葉原UDXで開催 出展者と協賛企業を2月末まで募集",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 26
-    },
-    {
-      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-      "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
-      "date": "2026-12-30T10:00:00+09:00",
-      "dateLabel": "12/30 10:00",
-      "desc": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 26
-    },
-    {
-      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
-      "date": "2026-12-30T09:00:20+09:00",
-      "dateLabel": "12/30 09:00",
-      "desc": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
-      "img": "",
-      "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 26
     },
@@ -281,6 +259,28 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 26
+    },
+    {
+      "title": "ChatGPTのAIエージェントとは？使い方やdots、料金を解説",
+      "link": "https://ainow.ai/2026/12/25/278731/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt%25e3%2581%25aeai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2584dots%25e3%2580%2581%25e6%2596%2599%25e9%2587%2591%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac",
+      "date": "2026-12-25T01:06:54+09:00",
+      "dateLabel": "12/25 01:06",
+      "desc": "ChatGPTのAIエージェントを使ってみたいものの、記事ごとに機能名や手順が違い、どれが最新なのかわからない。本記事では、現在の使い方と常駐型の「dots」を、2026年12月時点の情報をもとに解説します。 ChatG... The post ChatGPTのAIエージェントとは？使い方やdots、料金を解説 first appeared on AI専門ニ",
+      "img": "",
+      "src": "AINOW",
+      "cat": "AIエージェント/業務",
+      "score": 20
+    },
+    {
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "date": "2026-12-31T09:23:52+09:00",
+      "dateLabel": "12/31 09:23",
+      "desc": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI全般",
+      "score": 18
     }
   ]
 }
