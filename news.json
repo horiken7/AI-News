@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T10:26:03.454537+09:00",
-  "generatedLabel": "2026/12/31 10:26",
+  "generatedAt": "2026-12-31T17:46:51.654875+09:00",
+  "generatedLabel": "2026/12/31 17:46",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 52,
+  "candidates": 60,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 1
+      "items": 9
     },
     {
       "source": "PC Watch",
@@ -63,6 +63,17 @@
   ],
   "articles": [
     {
+      "title": "GoogleのAI「Gemini」のコードが盗まれた 何がどこまで流出したのか",
+      "link": "https://ascii.jp/elem/000/004/465/4465256/?rss",
+      "date": "2026-12-31T16:00:00+09:00",
+      "dateLabel": "12/31 16:00",
+      "desc": "Googleは、AI「Gemini」の2モデルのコードが盗まれたと発表した。学習済みのパラメーターが含まれるかは不明だ。AIの開発競争が激化するなか、技術の流出や犯罪への悪用をどう防ぐべきかを考える。",
+      "img": "https://ascii.jp/img/2026/12/31/4573044/s/ecf64fe899a71873.jpg",
+      "src": "ASCII.jp",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
       "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
       "link": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
       "date": "2026-12-29T19:00:00+09:00",
@@ -83,6 +94,61 @@
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
       "score": 42
+    },
+    {
+      "title": "筋トレもAIに教わる時代に バーベルを持ち上げる速度で次の重量まで提案",
+      "link": "https://ascii.jp/elem/000/004/465/4465257/?rss",
+      "date": "2026-12-31T15:00:00+09:00",
+      "dateLabel": "12/31 15:00",
+      "desc": "米Velocity AIは、筋トレ用のウェアラブル端末「Velocity Sensor」をCES 2027で正式発表する。バーベルを持ち上げる速度をもとに、AIが次のセットの重量や休憩時間を提案する。",
+      "img": "https://ascii.jp/img/2026/12/31/4573045/s/5a45b102fc73a1bb.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始",
+      "link": "https://ascii.jp/elem/000/004/465/4465248/?rss",
+      "date": "2026-12-31T13:00:00+09:00",
+      "dateLabel": "12/31 13:00",
+      "desc": "リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 34
+    },
+    {
+      "title": "株式会社Gen AI Beans、事務の仕事ひとつからAI社員に任せる「AI置き換え戦略室」を正式提供開始 ―― お客さまへの送信や登録の前に、必ず人が確認",
+      "link": "https://ascii.jp/elem/000/004/465/4465250/?rss",
+      "date": "2026-12-31T12:46:43+09:00",
+      "dateLabel": "12/31 12:46",
+      "desc": "株式会社Gen AI Beans、事務の仕事ひとつからAI社員に任せる「AI置き換え戦略室」を正式提供開始 ―― お客さまへの送信や登録の前に、必ず人が確認",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "2027年統一地方選挙に向け、新サービス「AI選挙区情勢分析」を2027年1月18日より提供開始",
+      "link": "https://ascii.jp/elem/000/004/465/4465240/?rss",
+      "date": "2026-12-31T12:31:41+09:00",
+      "dateLabel": "12/31 12:31",
+      "desc": "2027年統一地方選挙に向け、新サービス「AI選挙区情勢分析」を2027年1月18日より提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "date": "2026-12-31T12:00:00+09:00",
+      "dateLabel": "12/31 12:00",
+      "desc": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 34
     },
     {
       "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
@@ -140,15 +206,59 @@
       "score": 34
     },
     {
-      "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-      "date": "2026-12-28T11:00:00+09:00",
-      "dateLabel": "12/28 11:00",
-      "desc": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
+      "title": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？",
+      "link": "https://ascii.jp/elem/000/004/465/4465258/?rss",
+      "date": "2026-12-31T17:00:00+09:00",
+      "dateLabel": "12/31 17:00",
+      "desc": "第63回文藝賞の応募総数は、前年より約33％多い過去最多の2607作に上った。生成AIが小説の執筆を手助けする時代、作品を選ぶ側もAIを活用するのか。選考のあり方と人間の想像力の価値について考える。",
+      "img": "https://ascii.jp/img/2026/12/31/4573046/s/5d40d2eeb8948973.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 26
+    },
+    {
+      "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査",
+      "link": "https://ascii.jp/elem/000/004/465/4465255/?rss",
+      "date": "2026-12-31T15:00:00+09:00",
+      "dateLabel": "12/31 15:00",
+      "desc": "NTTドコモ モバイル社会研究所の調査によると、私用で生成AIの有料版を使う人は前年比2ポイント増の7.7％だった。低価格プランが登場するなか、有料版のメリットをどう伝えるかが普及のカギになりそうだ。",
+      "img": "https://ascii.jp/img/2026/12/31/4573043/s/83f48ec2e23b6bc4.jpg",
+      "src": "ASCII.jp",
+      "cat": "生成AI/マルチモーダル",
+      "score": 26
+    },
+    {
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "link": "https://gigazine.net/news/20261231-crawl4ai/",
+      "date": "2026-12-31T15:00:00+09:00",
+      "dateLabel": "12/31 15:00",
+      "desc": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Go",
       "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 34
+      "src": "GIGAZINE",
+      "cat": "AIエージェント/業務",
+      "score": 26
+    },
+    {
+      "title": "AIが24時間いつでも問診、医師からLINEでオーダーメイドに返事が届く健康相談を1月開始。健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録",
+      "link": "https://ascii.jp/elem/000/004/465/4465247/?rss",
+      "date": "2026-12-31T13:10:00+09:00",
+      "dateLabel": "12/31 13:10",
+      "desc": "AIが24時間いつでも問診、医師からLINEでオーダーメイドに返事が届く健康相談を1月開始。健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "中小企業の仕組み全体をAIとDXで見直す、オーダーメイド開発を1月に開始。要件定義とデモは一定の範囲まで無料、決めた範囲の開発費は途中で上げない",
+      "link": "https://ascii.jp/elem/000/004/465/4465249/?rss",
+      "date": "2026-12-31T12:57:24+09:00",
+      "dateLabel": "12/31 12:57",
+      "desc": "中小企業の仕組み全体をAIとDXで見直す、オーダーメイド開発を1月に開始。要件定義とデモは一定の範囲まで無料、決めた範囲の開発費は途中で上げない",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
     },
     {
       "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
@@ -171,116 +281,6 @@
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
       "score": 26
-    },
-    {
-      "title": "Switch 2を装着しながらプレイできる多機能収納ケースが超便利！ AirTagにも対応で2899円",
-      "link": "https://ascii.jp/elem/000/004/465/4465139/?rss",
-      "date": "2026-12-30T17:15:00+09:00",
-      "dateLabel": "12/30 17:15",
-      "desc": "Amazon.co.jpにて、ASTARの「Nintendo Switch 2 多機能収納ケース」が販売中だ。価格は2899円。携帯モード・テーブルモードを利用できる設計やケーブルや関連アクセサリーなどを収納できる大容量ポケットなどが特徴。",
-      "img": "https://ascii.jp/img/2026/12/30/4572806/s/9de48da738ab6c68.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI実装",
-      "score": 26
-    },
-    {
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "date": "2026-12-30T16:35:00+09:00",
-      "dateLabel": "12/30 16:35",
-      "desc": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
-      "date": "2026-12-30T08:00:00+09:00",
-      "dateLabel": "12/30 08:00",
-      "desc": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "date": "2026-12-30T07:29:31+09:00",
-      "dateLabel": "12/30 07:29",
-      "desc": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-      "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
-      "date": "2026-12-29T14:48:00+09:00",
-      "dateLabel": "12/29 14:48",
-      "desc": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-      "date": "2026-12-29T12:00:00+09:00",
-      "dateLabel": "12/29 12:00",
-      "desc": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "date": "2026-12-29T11:54:02+09:00",
-      "dateLabel": "12/29 11:54",
-      "desc": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "date": "2026-12-28T14:05:51+09:00",
-      "dateLabel": "12/28 14:05",
-      "desc": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AI",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
-      "score": 26
-    },
-    {
-      "title": "ChatGPTのAIエージェントとは？使い方やdots、料金を解説",
-      "link": "https://ainow.ai/2026/12/25/278731/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt%25e3%2581%25aeai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2584dots%25e3%2580%2581%25e6%2596%2599%25e9%2587%2591%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac",
-      "date": "2026-12-25T01:06:54+09:00",
-      "dateLabel": "12/25 01:06",
-      "desc": "ChatGPTのAIエージェントを使ってみたいものの、記事ごとに機能名や手順が違い、どれが最新なのかわからない。本記事では、現在の使い方と常駐型の「dots」を、2026年12月時点の情報をもとに解説します。 ChatG... The post ChatGPTのAIエージェントとは？使い方やdots、料金を解説 first appeared on AI専門ニ",
-      "img": "",
-      "src": "AINOW",
-      "cat": "AIエージェント/業務",
-      "score": 20
-    },
-    {
-      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
-      "date": "2026-12-31T09:23:52+09:00",
-      "dateLabel": "12/31 09:23",
-      "desc": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "AI全般",
-      "score": 18
     }
   ]
 }
