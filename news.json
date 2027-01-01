@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T07:25:52.456253+09:00",
-  "generatedLabel": "2027/01/01 07:25",
+  "generatedAt": "2027-01-01T12:24:48.169228+09:00",
+  "generatedLabel": "2027/01/01 12:24",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 57,
+  "candidates": 53,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -18,7 +18,7 @@
     {
       "source": "ASCII.jp",
       "ok": true,
-      "items": 10
+      "items": 8
     },
     {
       "source": "PC Watch",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 12
+      "items": 10
     },
     {
       "source": "CNET Japan",
@@ -63,80 +63,47 @@
   ],
   "articles": [
     {
-      "title": "Claudeが知らぬ間にPCの情報を収集 ウイルス対策ソフトやVPNの利用状況まで",
-      "link": "https://ascii.jp/elem/000/004/465/4465259/?rss",
-      "date": "2026-12-31T18:00:00+09:00",
-      "dateLabel": "12/31 18:00",
-      "desc": "米Anthropicは、Claudeのデスクトップアプリで利用者に事前に知らせず端末情報を収集していた。不正利用対策のテストだったと説明し、該当機能を削除した。AIサービスに求められる透明性を考える。",
-      "img": "https://ascii.jp/img/2026/12/31/4573047/s/64d0757f3242e935.png",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "GoogleのAI「Gemini」のコードが盗まれた 何がどこまで流出したのか",
-      "link": "https://ascii.jp/elem/000/004/465/4465256/?rss",
-      "date": "2026-12-31T16:00:00+09:00",
-      "dateLabel": "12/31 16:00",
-      "desc": "Googleは、AI「Gemini」の2モデルのコードが盗まれたと発表した。学習済みのパラメーターが含まれるかは不明だ。AIの開発競争が激化するなか、技術の流出や犯罪への悪用をどう防ぐべきかを考える。",
-      "img": "https://ascii.jp/img/2026/12/31/4573044/s/ecf64fe899a71873.jpg",
-      "src": "ASCII.jp",
-      "cat": "LLM/モデル",
-      "score": 42
-    },
-    {
-      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-      "link": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
-      "date": "2026-12-29T19:00:00+09:00",
-      "dateLabel": "12/29 19:00",
-      "desc": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "規制/安全",
-      "score": 42
-    },
-    {
-      "title": "「AIの曲は3曲ぐらい聴くとわかっちゃう」TMNETWORKが語る音作りの本質、iPhone Duo、38年ぶりの紅白",
-      "link": "https://ascii.jp/elem/000/004/465/4465195/?rss",
-      "date": "2026-12-31T18:00:00+09:00",
-      "dateLabel": "12/31 18:00",
-      "desc": "38年ぶりに紅白出場するTMNETWORKと、公開収録を企画したKDDI担当者のインタビューです。16chテープ時代からの音作りやAI楽曲に抱く違和感、iPhone Duoの印象、「Get Wild」1億回再生への思いを語ります。配信全盛期に「空気感」を届けるPontaパスの狙いも解説します。",
-      "img": "https://ascii.jp/img/2026/12/30/4572974/s/efc71aaf1ccfc319.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "筋トレもAIに教わる時代に バーベルを持ち上げる速度で次の重量まで提案",
-      "link": "https://ascii.jp/elem/000/004/465/4465257/?rss",
-      "date": "2026-12-31T15:00:00+09:00",
-      "dateLabel": "12/31 15:00",
-      "desc": "米Velocity AIは、筋トレ用のウェアラブル端末「Velocity Sensor」をCES 2027で正式発表する。バーベルを持ち上げる速度をもとに、AIが次のセットの重量や休憩時間を提案する。",
-      "img": "https://ascii.jp/img/2026/12/31/4573045/s/5a45b102fc73a1bb.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始",
-      "link": "https://ascii.jp/elem/000/004/465/4465248/?rss",
-      "date": "2026-12-31T13:00:00+09:00",
-      "dateLabel": "12/31 13:00",
-      "desc": "リーガルアクセス、既存の業務環境に「AI法務部員」を迎え入れる個社専用の法務AIエージェントの提供を開始",
+      "title": "COOD、「2026年 海外AI検索（AIO・LLMO）総まとめ」を公開 検索1位のクリック率は日本でも約6割減、AIに“正しく引用される”企業が選ばれる時代へ",
+      "link": "https://ascii.jp/elem/000/004/465/4465293/?rss",
+      "date": "2026-12-31T23:38:06+09:00",
+      "dateLabel": "12/31 23:38",
+      "desc": "COOD、「2026年 海外AI検索（AIO・LLMO）総まとめ」を公開 検索1位のクリック率は日本でも約6割減、AIに“正しく引用される”企業が選ばれる時代へ",
       "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "AIエージェント/業務",
+      "cat": "LLM/モデル",
+      "score": 42
+    },
+    {
+      "title": "6.8インチ大型スマホ「Pixel 11 Pro XL」を使い倒して、大画面ってやっぱりいい！と思った",
+      "link": "https://ascii.jp/elem/000/004/465/4465276/?rss",
+      "date": "2027-01-01T10:30:00+09:00",
+      "dateLabel": "01/01 10:30",
+      "desc": "グーグルの最上位スマホ「Pixel 11 Pro XL」の実機レビューです。6.8型の大画面は明るく見やすく、226gの重さもすぐに慣れると評価。Tensor G6による高速なローカルAI処理や、全レンズ高画素で最大120倍ズーム対応のカメラなど、妥協のないスペックを解説します。",
+      "img": "https://ascii.jp/img/2026/09/04/4521976/s/ed8281bc263c6c2d.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
       "score": 34
     },
     {
-      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
-      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
-      "date": "2026-12-31T12:00:00+09:00",
-      "dateLabel": "12/31 12:00",
-      "desc": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
-      "img": "",
-      "src": "ITmedia AI+",
-      "cat": "LLM/モデル",
+      "title": "これが今のスマホ界の頂点だ！ iPhoneすら相手にならない史上最高のアンドロイド",
+      "link": "https://ascii.jp/elem/000/004/465/4465275/?rss",
+      "date": "2027-01-01T10:00:00+09:00",
+      "dateLabel": "01/01 10:00",
+      "desc": "Galaxy S26 Ultraは、性能・カメラ・AI・Sペンなどすべてが最高レベルでまとまった最上位スマホです。のぞき見防止機能など実用性も高く、価格は高額ながら長く使える1台として有力な選択肢です。",
+      "img": "https://ascii.jp/img/2026/03/28/4442617/s/e21eaccc66e6d052.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
+    },
+    {
+      "title": "Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始",
+      "link": "https://ascii.jp/elem/000/004/465/4465296/?rss",
+      "date": "2026-12-31T22:42:00+09:00",
+      "dateLabel": "12/31 22:42",
+      "desc": "Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
       "score": 34
     },
     {
@@ -184,36 +151,47 @@
       "score": 34
     },
     {
-      "title": "視界に地図や会話の字幕をフルカラー表示 重さ55gのAIグラスが登場へ",
-      "link": "https://ascii.jp/elem/000/004/465/4465267/?rss",
-      "date": "2026-12-31T19:00:00+09:00",
-      "dateLabel": "12/31 19:00",
-      "desc": "中国のRokidは、両眼にフルカラーで情報を表示できる新型AIグラス「Rokid Color」をCES 2027に出展する。重さは鼻パッドを除いて55g。地図や会話の字幕などを視界に重ねて表示できる。",
-      "img": "https://ascii.jp/img/2026/12/31/4573055/s/2e0b8e3391c8ebc7.jpg",
+      "title": "Galaxy Z Fold8はどんな人に向いているのか？ 買ってから後悔しないために知っておきたい最適解",
+      "link": "https://ascii.jp/elem/000/004/465/4465274/?rss",
+      "date": "2027-01-01T09:30:00+09:00",
+      "dateLabel": "01/01 09:30",
+      "desc": "「Galaxy Z Fold8」は、電子書籍や動画が見やすい4:3のメイン画面とパスポートサイズの持ちやすさが魅力です。上位機Ultraと同じ最高峰のチップやGalaxy AIを搭載する一方、カメラは2眼でフレックスモードには非対応。コンテンツ閲覧を重視する人におすすめのモデルです。",
+      "img": "https://ascii.jp/img/2026/10/28/4545402/s/56d0d31275ba473d.jpg",
       "src": "ASCII.jp",
       "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？",
-      "link": "https://ascii.jp/elem/000/004/465/4465258/?rss",
-      "date": "2026-12-31T17:00:00+09:00",
-      "dateLabel": "12/31 17:00",
-      "desc": "第63回文藝賞の応募総数は、前年より約33％多い過去最多の2607作に上った。生成AIが小説の執筆を手助けする時代、作品を選ぶ側もAIを活用するのか。選考のあり方と人間の想像力の価値について考える。",
-      "img": "https://ascii.jp/img/2026/12/31/4573046/s/5d40d2eeb8948973.jpg",
+      "title": "AIに相談できる時代、上司だからこそ返せる言葉は？ 豊橋の人材育成ワークショップで回答者15人全員が好評価",
+      "link": "https://ascii.jp/elem/000/004/465/4465289/?rss",
+      "date": "2027-01-01T00:00:00+09:00",
+      "dateLabel": "01/01 00:00",
+      "desc": "AIに相談できる時代、上司だからこそ返せる言葉は？ 豊橋の人材育成ワークショップで回答者15人全員が好評価",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "生成AI/マルチモーダル",
+      "cat": "AI全般",
       "score": 26
     },
     {
-      "title": "生成AIに毎月いくら払える？ 約8割が「0円」と回答 ドコモ調査",
-      "link": "https://ascii.jp/elem/000/004/465/4465255/?rss",
-      "date": "2026-12-31T15:00:00+09:00",
-      "dateLabel": "12/31 15:00",
-      "desc": "NTTドコモ モバイル社会研究所の調査によると、私用で生成AIの有料版を使う人は前年比2ポイント増の7.7％だった。低価格プランが登場するなか、有料版のメリットをどう伝えるかが普及のカギになりそうだ。",
-      "img": "https://ascii.jp/img/2026/12/31/4573043/s/83f48ec2e23b6bc4.jpg",
+      "title": "キャリアボット、面接練習ができるミニロボットを2027年度に全国の大学キャリアセンターへ提供",
+      "link": "https://ascii.jp/elem/000/004/465/4465292/?rss",
+      "date": "2026-12-31T23:50:00+09:00",
+      "dateLabel": "12/31 23:50",
+      "desc": "キャリアボット、面接練習ができるミニロボットを2027年度に全国の大学キャリアセンターへ提供",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
       "src": "ASCII.jp",
-      "cat": "生成AI/マルチモーダル",
+      "cat": "AI実装",
+      "score": 26
+    },
+    {
+      "title": "注文書の打ち直しなど、どの作業をAIに任せるかを一緒に決める相談役を開始 愛媛の製造業向け・月5万円（税別）、最初の30分は無料",
+      "link": "https://ascii.jp/elem/000/004/465/4465295/?rss",
+      "date": "2026-12-31T22:50:36+09:00",
+      "dateLabel": "12/31 22:50",
+      "desc": "注文書の打ち直しなど、どの作業をAIに任せるかを一緒に決める相談役を開始 愛媛の製造業向け・月5万円（税別）、最初の30分は無料",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
       "score": 26
     },
     {
@@ -228,33 +206,11 @@
       "score": 26
     },
     {
-      "title": "AIが24時間いつでも問診、医師からLINEでオーダーメイドに返事が届く健康相談を1月開始。健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録",
-      "link": "https://ascii.jp/elem/000/004/465/4465247/?rss",
-      "date": "2026-12-31T13:10:00+09:00",
-      "dateLabel": "12/31 13:10",
-      "desc": "AIが24時間いつでも問診、医師からLINEでオーダーメイドに返事が届く健康相談を1月開始。健康管理アプリ「URカルテ」が、国の「デジタル化・AI導入補助金2026」の対象ITツールに登録",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "中小企業の仕組み全体をAIとDXで見直す、オーダーメイド開発を1月に開始。要件定義とデモは一定の範囲まで無料、決めた範囲の開発費は途中で上げない",
-      "link": "https://ascii.jp/elem/000/004/465/4465249/?rss",
-      "date": "2026-12-31T12:57:24+09:00",
-      "dateLabel": "12/31 12:57",
-      "desc": "中小企業の仕組み全体をAIとDXで見直す、オーダーメイド開発を1月に開始。要件定義とデモは一定の範囲まで無料、決めた範囲の開発費は途中で上げない",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
-      "date": "2026-12-31T08:00:00+09:00",
-      "dateLabel": "12/31 08:00",
-      "desc": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "date": "2026-12-31T12:00:00+09:00",
+      "dateLabel": "12/31 12:00",
+      "desc": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
       "img": "",
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
@@ -281,6 +237,50 @@
       "src": "ITmedia AI+",
       "cat": "LLM/モデル",
       "score": 26
+    },
+    {
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "date": "2026-12-29T12:00:00+09:00",
+      "dateLabel": "12/29 12:00",
+      "desc": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 20
+    },
+    {
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "date": "2026-12-29T11:54:02+09:00",
+      "dateLabel": "12/29 11:54",
+      "desc": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 20
+    },
+    {
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "date": "2027-01-01T08:00:00+09:00",
+      "dateLabel": "01/01 08:00",
+      "desc": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "AI全般",
+      "score": 18
+    },
+    {
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "date": "2026-12-31T08:00:00+09:00",
+      "dateLabel": "12/31 08:00",
+      "desc": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+      "img": "",
+      "src": "ITmedia AI+",
+      "cat": "LLM/モデル",
+      "score": 18
     }
   ]
 }
