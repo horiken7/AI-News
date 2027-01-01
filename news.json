@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T20:58:14.200337+09:00",
-  "generatedLabel": "2027/01/01 20:58",
+  "generatedAt": "2027-01-02T04:27:17.206552+09:00",
+  "generatedLabel": "2027/01/02 04:27",
   "feedOk": 6,
   "feedNg": 5,
-  "candidates": 52,
+  "candidates": 50,
   "status": [
     {
       "source": "ITmedia NEWS",
@@ -28,7 +28,7 @@
     {
       "source": "GIGAZINE",
       "ok": true,
-      "items": 12
+      "items": 10
     },
     {
       "source": "CNET Japan",
@@ -137,17 +137,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "規制/安全",
-      "score": 34
-    },
-    {
-      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-      "link": "https://gigazine.net/news/20261229-openbot/",
-      "date": "2026-12-29T23:00:00+09:00",
-      "dateLabel": "12/29 23:00",
-      "desc": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenB",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "AIエージェント/業務",
       "score": 34
     },
     {
@@ -277,6 +266,17 @@
       "date": "2026-12-30T23:00:00+09:00",
       "dateLabel": "12/30 23:00",
       "desc": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロ",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "LLM/モデル",
+      "score": 18
+    },
+    {
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "date": "2026-12-30T16:35:00+09:00",
+      "dateLabel": "12/30 16:35",
+      "desc": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
