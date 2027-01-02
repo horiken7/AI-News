@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T09:59:10.583888+09:00",
-  "generatedLabel": "2027/01/02 09:59",
+  "generatedAt": "2027-01-02T16:32:37.725385+09:00",
+  "generatedLabel": "2027/01/02 16:32",
   "feedOk": 6,
   "feedNg": 5,
   "candidates": 49,
@@ -71,7 +71,40 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
-      "score": 66
+      "score": 58
+    },
+    {
+      "title": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集",
+      "link": "https://ascii.jp/elem/000/004/465/4465363/?rss",
+      "date": "2027-01-02T10:00:00+09:00",
+      "dateLabel": "01/02 10:00",
+      "desc": "120B級のAIモデルすらローカルで動作する“ゲームチェンジャー”として登場したNVIDIAのRTX Spark。見た目は普通のノートPCなのにローカルAI環境という注目アーキテクチャのAI処理性能と実力をベンチマークテストで詳しくチェックする。",
+      "img": "https://ascii.jp/img/2027/01/01/4573162/s/cf9d01b9f334179f.png",
+      "src": "ASCII.jp",
+      "cat": "半導体/GPU",
+      "score": 50
+    },
+    {
+      "title": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+      "link": "https://ascii.jp/elem/000/004/465/4465366/?rss",
+      "date": "2027-01-01T23:11:46+09:00",
+      "dateLabel": "01/01 23:11",
+      "desc": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AIエージェント/業務",
+      "score": 42
+    },
+    {
+      "title": "将来、日の丸を背負って活躍を目指す、若きスポーツ選手へ。弥栄AION、動画でフォームと球の速さの目安を確かめるWindows 11用ソフト「フォームノート」を無償公開 野球など4競技に対応。",
+      "link": "https://ascii.jp/elem/000/004/465/4465378/?rss",
+      "date": "2027-01-02T09:20:00+09:00",
+      "dateLabel": "01/02 09:20",
+      "desc": "将来、日の丸を背負って活躍を目指す、若きスポーツ選手へ。弥栄AION、動画でフォームと球の速さの目安を確かめるWindows 11用ソフト「フォームノート」を無償公開 野球など4競技に対応。",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 34
     },
     {
       "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
@@ -82,28 +115,6 @@
       "img": "",
       "src": "GIGAZINE",
       "cat": "AIエージェント/業務",
-      "score": 34
-    },
-    {
-      "title": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
-      "link": "https://ascii.jp/elem/000/004/465/4465334/?rss",
-      "date": "2027-01-01T12:00:00+09:00",
-      "dateLabel": "01/01 12:00",
-      "desc": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 34
-    },
-    {
-      "title": "6.8インチ大型スマホ「Pixel 11 Pro XL」を使い倒して、大画面ってやっぱりいい！と思った",
-      "link": "https://ascii.jp/elem/000/004/465/4465276/?rss",
-      "date": "2027-01-01T10:30:00+09:00",
-      "dateLabel": "01/01 10:30",
-      "desc": "グーグルの最上位スマホ「Pixel 11 Pro XL」の実機レビューです。6.8型の大画面は明るく見やすく、226gの重さもすぐに慣れると評価。Tensor G6による高速なローカルAI処理や、全レンズ高画素で最大120倍ズーム対応のカメラなど、妥協のないスペックを解説します。",
-      "img": "https://ascii.jp/img/2026/09/04/4521976/s/ed8281bc263c6c2d.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 34
     },
     {
@@ -129,6 +140,39 @@
       "score": 28
     },
     {
+      "title": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か",
+      "link": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
+      "date": "2027-01-02T16:12:00+09:00",
+      "dateLabel": "01/02 16:12",
+      "desc": "AIボイスレコーダーの「Plaud」が、不正アクセスにより一部録音データが流出した可能性があると発表しました。 続きを読む...",
+      "img": "",
+      "src": "GIGAZINE",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "あの人気シリーズの全部入りアンドロイドが登場！ 2026年モデルもしっかりいいか確認",
+      "link": "https://ascii.jp/elem/000/004/465/4465372/?rss",
+      "date": "2027-01-02T14:30:00+09:00",
+      "dateLabel": "01/02 14:30",
+      "desc": "OPPO「Reno15 A」は、約8mmの薄型ボディに7000mAh大容量バッテリーを備えた全部入りミドルスマホです。最高等級IP69の防水防塵、AI編集対応の5000万画素カメラ、おサイフケータイを網羅。実売5万円以下でも買える、普段使いに最適な1台です。",
+      "img": "https://ascii.jp/img/2026/07/27/4505452/s/aa118d866400b8e3.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI全般",
+      "score": 26
+    },
+    {
+      "title": "Roborock、ロボット掃除機「Q10P+」を新春特別価格14,800円で販売！",
+      "link": "https://ascii.jp/elem/000/004/465/4465384/?rss",
+      "date": "2027-01-02T10:00:00+09:00",
+      "dateLabel": "01/02 10:00",
+      "desc": "Roborock、ロボット掃除機「Q10P+」を新春特別価格14,800円で販売！",
+      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+      "src": "ASCII.jp",
+      "cat": "AI実装",
+      "score": 26
+    },
+    {
       "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
       "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
       "date": "2027-01-02T08:00:00+09:00",
@@ -148,39 +192,6 @@
       "img": "",
       "src": "ITmedia AI+",
       "cat": "AIエージェント/業務",
-      "score": 26
-    },
-    {
-      "title": "探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売",
-      "link": "https://ascii.jp/elem/000/004/465/4465339/?rss",
-      "date": "2027-01-01T13:00:00+09:00",
-      "dateLabel": "01/01 13:00",
-      "desc": "探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "【年頭所感】Akamaiの「超分散プラットフォーム」が支えるAI時代のビジネス変革",
-      "link": "https://ascii.jp/elem/000/004/465/4465344/?rss",
-      "date": "2027-01-01T12:00:00+09:00",
-      "dateLabel": "01/01 12:00",
-      "desc": "【年頭所感】Akamaiの「超分散プラットフォーム」が支えるAI時代のビジネス変革",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
-      "score": 26
-    },
-    {
-      "title": "櫻坂46・日向坂46 応援【公式】音楽アプリ『UNI'S ON AIR』で「UNI’S ON AIR 26⊿27」が開催中！",
-      "link": "https://ascii.jp/elem/000/004/465/4465340/?rss",
-      "date": "2027-01-01T12:00:00+09:00",
-      "dateLabel": "01/01 12:00",
-      "desc": "櫻坂46・日向坂46 応援【公式】音楽アプリ『UNI'S ON AIR』で「UNI’S ON AIR 26⊿27」が開催中！",
-      "img": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-      "src": "ASCII.jp",
-      "cat": "AI全般",
       "score": 26
     },
     {
@@ -266,17 +277,6 @@
       "date": "2026-12-30T23:00:00+09:00",
       "dateLabel": "12/30 23:00",
       "desc": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロ",
-      "img": "",
-      "src": "GIGAZINE",
-      "cat": "LLM/モデル",
-      "score": 18
-    },
-    {
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "date": "2026-12-30T16:35:00+09:00",
-      "dateLabel": "12/30 16:35",
-      "desc": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
       "img": "",
       "src": "GIGAZINE",
       "cat": "LLM/モデル",
